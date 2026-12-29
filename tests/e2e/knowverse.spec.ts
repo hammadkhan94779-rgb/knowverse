@@ -174,4 +174,57 @@ test.describe('Knowverse E2E, Accessibility & Responsive Suite', () => {
     const serious = axe.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious');
     expect(serious, JSON.stringify(serious, null, 2)).toEqual([]);
   });
+
+  test('relativity & GPS Cosmic Editorial page, scientific visual, and simulator work on desktop & mobile', async ({
+    page,
+  }) => {
+    const errors: string[] = [];
+    page.on('pageerror', (err) => errors.push(err.message));
+
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto('/concepts/relativity-and-gps');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Relativity & GPS Timing');
+    await expect(page.locator('#heading-key-insight')).toContainText('about +38');
+    await expect(page.locator('#sim-gr-value')).toContainText('+45.72');
+    await expect(page.locator('#sim-sr-value')).toContainText('−7.21');
+    await expect(page.locator('#sim-net-value')).toContainText('+38.51');
+
+    // Preset: Earth surface
+    await page.click('#sim-preset-earth-surface');
+    await expect(page.locator('#sim-net-value')).toContainText('0.00');
+
+    // Preset: Faster hypothetical orbit
+    await page.click('#sim-preset-fast-orbit');
+    await expect(page.locator('#sim-net-value')).toContainText('+25.42');
+
+    // Reset back to GPS example
+    await page.click('#sim-reset-btn');
+    await expect(page.locator('#sim-net-value')).toContainText('+38.51');
+
+    // Desktop screenshot & axe check
+    await page.screenshot({ path: `${SCREENSHOT_DIR}/cosmic-relativity-desktop.png`, fullPage: false });
+    await page.locator('#simulator').scrollIntoViewIfNeeded();
+    await page.screenshot({ path: `${SCREENSHOT_DIR}/cosmic-simulator-desktop.png`, fullPage: false });
+
+    const axe = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+      .analyze();
+    const serious = axe.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious');
+    expect(serious, JSON.stringify(serious, null, 2)).toEqual([]);
+
+    // Mobile & small mobile overflow checks
+    for (const width of [320, 390, 768]) {
+      await page.setViewportSize({ width, height: 844 });
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth > window.innerWidth + 1,
+      );
+      expect(overflow, `Relativity page overflowed at ${width}px`).toBe(false);
+    }
+
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/concepts/relativity-and-gps');
+    await page.screenshot({ path: `${SCREENSHOT_DIR}/cosmic-relativity-mobile.png`, fullPage: false });
+
+    expect(errors).toEqual([]);
+  });
 });

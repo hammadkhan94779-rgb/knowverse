@@ -5,6 +5,7 @@ import './styles/tokens.css';
 import './styles/global.css';
 import './styles/layout.css';
 import './styles/pages.css';
+import './styles/cosmic.css';
 import { AppRoot } from './app/AppRoot';
 
 const baseUrl = import.meta.env.BASE_URL || '/';
@@ -19,10 +20,21 @@ const app = (
   </StrictMode>
 );
 
-// Use hydrateRoot when serving build-time prerendered HTML, otherwise clean client mount
-if (rootEl.hasChildNodes() && !rootEl.innerHTML.includes('<!--ssr-outlet-->')) {
+// Only hydrate when the served prerendered HTML matches the active route (prevents #418 on SPA fallbacks)
+const rawPath = window.location.pathname;
+const stripped =
+  basename && rawPath.startsWith(basename) ? rawPath.slice(basename.length) : rawPath;
+const normalizedPath = stripped === '' || stripped === '/' ? '/' : stripped.replace(/\/+$/, '');
+const ssrRoute = rootEl.dataset.ssrRoute;
+const canHydrate =
+  rootEl.hasChildNodes() &&
+  !rootEl.innerHTML.includes('<!--ssr-outlet-->') &&
+  (!ssrRoute || ssrRoute === normalizedPath);
+
+if (canHydrate) {
   hydrateRoot(rootEl, app);
 } else {
+  rootEl.innerHTML = '';
   createRoot(rootEl).render(app);
 }
 

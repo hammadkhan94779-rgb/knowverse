@@ -1,25 +1,27 @@
-/* Knowverse Design System — Midnight Knowledge Tokens (PRD Section 6) */
+/* Knowverse Design System — Cosmic Editorial Tokens */
 
 :root {
-  /* Core Palette */
-  --bg: #0b0d14;
-  --surface: #121622;
-  --surface-subtle: #0f131d;
-  --elevated: #1a2030;
-  --border: #272e40;
-  --border-strong: #374059;
-  --primary: #9185f7;
-  --primary-hover: #a59bf9;
-  --primary-muted: rgba(145, 133, 247, 0.14);
-  --secondary: #b2a9ff;
-  --text: #f3f2fa;
-  --text-secondary: #c9cde0;
-  --muted: #9298aa;
+  /* Core Palette (Cosmic Editorial Specification §1.1) */
+  --bg: #080b12;
+  --bg-secondary: #0e1420;
+  --surface: #141c2b;
+  --surface-subtle: #0e1420;
+  --elevated: #1a2435;
+  --border: #252d3d;
+  --border-strong: #333e54;
+  --primary: #9b8cff;
+  --primary-hover: #b0a4ff;
+  --primary-muted: rgba(155, 140, 255, 0.14);
+  --secondary: #61c8e8;
+  --secondary-muted: rgba(97, 200, 232, 0.14);
+  --text: #f3f3f8;
+  --text-secondary: #c5ccdb;
+  --muted: #929bad;
   --success: #62c6a5;
   --warning: #e8b66d;
   --error: #e47e91;
 
-  /* Domain Colors (PRD Section 5.2) */
+  /* Domain Colors (§1.3) */
   --domain-science: #9185f7;
   --domain-technology: #65a9e8;
   --domain-mathematics: #58bdae;
@@ -31,15 +33,15 @@
   --domain-art-culture: #d995b8;
   --domain-nature: #69bfa0;
 
-  /* Typography */
+  /* Typography (§1.2) */
   --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --text-hero: clamp(2.375rem, 5vw, 4rem);
-  --text-page: clamp(1.875rem, 3.6vw, 2.5rem);
-  --text-section: clamp(1.4375rem, 2.4vw, 1.625rem);
-  --text-card: clamp(1.0625rem, 1.5vw, 1.125rem);
+  --text-hero: clamp(2.35rem, 5.2vw, 4.1rem);
+  --text-page: clamp(1.95rem, 3.8vw, 2.75rem);
+  --text-section: clamp(1.4rem, 2.4vw, 1.7rem);
+  --text-card: clamp(1.0625rem, 1.5vw, 1.15rem);
   --text-body: 1rem;
   --text-sm: 0.875rem;
   --text-meta: 0.75rem;
@@ -58,25 +60,25 @@
   --space-20: 5rem;
 
   --container-max: 1280px;
-  --article-max: 72ch;
+  --article-max: 68ch;
   --header-height: 64px;
   --bottom-nav-height: 64px;
 
-  /* Radii */
+  /* Radii (restrained set) */
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
-  --radius-xl: 18px;
+  --radius-xl: 16px;
   --radius-full: 9999px;
 
-  /* Elevation (restrained editorial shadows) */
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
-  --shadow-md: 0 8px 28px rgba(0, 0, 0, 0.42);
-  --shadow-lg: 0 20px 56px rgba(0, 0, 0, 0.56);
+  /* Elevation (subtle editorial elevation) */
+  --shadow-sm: 0 2px 10px rgba(4, 6, 12, 0.34);
+  --shadow-md: 0 10px 30px rgba(4, 6, 12, 0.46);
+  --shadow-lg: 0 20px 56px rgba(4, 6, 12, 0.58);
 
-  /* Motion (PRD Section 8) */
+  /* Motion (§6) */
   --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
-  --dur-press: 100ms;
+  --dur-press: 120ms;
   --dur-bookmark: 150ms;
   --dur-hover: 160ms;
   --dur-fast: 180ms;

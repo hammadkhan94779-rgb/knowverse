@@ -19,6 +19,8 @@ import { ConceptDiagram } from '../components/concepts/ConceptDiagram';
 import { GlossaryStrip } from '../components/concepts/GlossaryText';
 import { ConceptNotes } from '../components/concepts/ConceptNotes';
 import { SuggestCorrectionModal } from '../components/concepts/SuggestCorrectionModal';
+import { SatelliteOrbitVisualization } from '../components/concepts/SatelliteOrbitVisualization';
+import { RelativitySimulator } from '../components/concepts/RelativitySimulator';
 import { NotFoundPage } from './NotFoundPage';
 
 export const ConceptDetailPage: React.FC = () => {
@@ -60,9 +62,22 @@ export const ConceptDetailPage: React.FC = () => {
 
   if (!concept) return <NotFoundPage />;
 
+  const isRelativityGps = concept.slug === 'relativity-and-gps';
+
+  const readingMinutes = Math.max(
+    1,
+    Math.ceil(
+      `${concept.summary} ${concept.beginnerExplanation} ${concept.detailedExplanation} ${concept.howItWorks ?? ''} ${concept.examples.join(' ')} ${concept.applications.join(' ')}`.split(
+        /\s+/,
+      ).length / 200,
+    ),
+  );
+
   const tocItems = [
+    ...(isRelativityGps ? [{ id: 'key-insight', label: 'Key insight' }] : []),
     { id: 'overview', label: 'Simple explanation' },
     { id: 'details', label: 'Detailed explanation' },
+    ...(isRelativityGps ? [{ id: 'simulator', label: 'Relativity simulator' }] : []),
     ...(concept.howItWorks ? [{ id: 'how-it-works', label: 'How it works' }] : []),
     { id: 'examples', label: 'Examples & applications' },
     ...(concept.historicalContext ? [{ id: 'history', label: 'Historical context' }] : []),
@@ -99,51 +114,48 @@ export const ConceptDetailPage: React.FC = () => {
           items={[
             { label: 'Domains', to: '/domains' },
             ...(domain ? [{ label: domain.name, to: `/domains/${domain.slug}` }] : []),
+            ...(subdomain ? [{ label: subdomain.name }] : []),
             { label: concept.title },
           ]}
         />
 
         <div className="concept-layout">
           <article className="concept-article">
-            <header>
-              <div className="row-wrap" style={{ marginBottom: '0.875rem' }}>
-                {domain && <DomainBadge domain={domain} />}
-                {subdomain && <span className="badge">{subdomain.name}</span>}
-                <span className="badge">{concept.difficulty}</span>
-                {concept.lastReviewed && (
-                  <span className="mono-meta">Reviewed {concept.lastReviewed}</span>
-                )}
+            <header className={`concept-hero-grid${isRelativityGps ? ' has-visual' : ''}`}>
+              <div>
+                <div className="row-wrap" style={{ marginBottom: '0.875rem' }}>
+                  {domain && <DomainBadge domain={domain} />}
+                  {subdomain && <span className="badge">{subdomain.name}</span>}
+                  <span className="badge">{concept.difficulty}</span>
+                  <span className="mono-meta tabular-nums">{readingMinutes} min read</span>
+                  {concept.lastReviewed && (
+                    <span className="mono-meta">Reviewed {concept.lastReviewed}</span>
+                  )}
+                </div>
+
+                <h1 className="concept-hero-title">{concept.title}</h1>
+                <p className="concept-hero-summary">{concept.summary}</p>
+
+                <div className="concept-action-bar">
+                  <BookmarkButton conceptId={concept.id} conceptTitle={concept.title} />
+                  <CollectionPickerModal conceptId={concept.id} conceptTitle={concept.title} />
+                  <ShareButton
+                    title={concept.title}
+                    description={concept.summary}
+                    canonicalPath={`/concepts/${concept.slug}`}
+                  />
+                  <Link
+                    to="/universe"
+                    className="btn btn-ghost"
+                    onClick={() => updateGraphState({ selectedConceptId: concept.id })}
+                  >
+                    <Network size={16} aria-hidden="true" />
+                    <span>View in graph</span>
+                  </Link>
+                </div>
               </div>
 
-              <h1>{concept.title}</h1>
-              <p
-                style={{
-                  marginTop: '1rem',
-                  fontSize: '1.125rem',
-                  lineHeight: 1.6,
-                  color: 'var(--text-secondary)',
-                }}
-              >
-                {concept.summary}
-              </p>
-
-              <div className="concept-action-bar">
-                <BookmarkButton conceptId={concept.id} conceptTitle={concept.title} />
-                <CollectionPickerModal conceptId={concept.id} conceptTitle={concept.title} />
-                <ShareButton
-                  title={concept.title}
-                  description={concept.summary}
-                  canonicalPath={`/concepts/${concept.slug}`}
-                />
-                <Link
-                  to="/universe"
-                  className="btn btn-ghost"
-                  onClick={() => updateGraphState({ selectedConceptId: concept.id })}
-                >
-                  <Network size={16} aria-hidden="true" />
-                  <span>View in graph</span>
-                </Link>
-              </div>
+              {isRelativityGps && <SatelliteOrbitVisualization variant="hero" />}
             </header>
 
             {/* Mobile collapsible TOC */}
@@ -163,6 +175,70 @@ export const ConceptDetailPage: React.FC = () => {
               </nav>
             </details>
 
+            {/* Key Insight Callout (Reference template for Relativity & GPS) */}
+            {isRelativityGps && (
+              <section id="key-insight" className="key-insight" aria-labelledby="heading-key-insight">
+                <span className="mono-meta" style={{ color: 'var(--primary)' }}>
+                  Key insight · Approximate net relativistic effect
+                </span>
+                <div className="key-insight-headline">
+                  <h2 id="heading-key-insight" className="key-insight-stat tabular-nums">
+                    about +38
+                  </h2>
+                  <span className="key-insight-unit">microseconds / day</span>
+                </div>
+                <p style={{ marginTop: '0.625rem', fontSize: '0.95rem', lineHeight: 1.6 }}>
+                  Under a simplified reference model relative to stationary clocks on Earth&apos;s
+                  surface, atomic clocks aboard GPS satellites tick faster by roughly 38 μs each
+                  day before additional system and engineering adjustments.
+                </p>
+
+                <div className="insight-table-wrap">
+                  <table className="insight-table">
+                    <thead>
+                      <tr>
+                        <th scope="col">Effect</th>
+                        <th scope="col">Approx. daily effect</th>
+                        <th scope="col">Meaning</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>General relativity</td>
+                        <td className="insight-table-val tabular-nums" style={{ color: '#9B8CFF' }}>
+                          +45 μs/day
+                        </td>
+                        <td>Satellite clocks tick faster because they sit higher in Earth&apos;s gravitational potential.</td>
+                      </tr>
+                      <tr>
+                        <td>Special relativity</td>
+                        <td className="insight-table-val tabular-nums" style={{ color: '#E8B66D' }}>
+                          −7 μs/day
+                        </td>
+                        <td>Satellite clocks tick slower due to their orbital motion.</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Combined</strong></td>
+                        <td className="insight-table-val tabular-nums" style={{ color: 'var(--secondary)' }}>
+                          about +38 μs/day
+                        </td>
+                        <td>Approximate net effect before other system and engineering details.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <p className="muted-text" style={{ marginTop: '0.75rem', fontSize: '0.8rem' }}>
+                  These figures are illustrative approximations—not exact constants for every
+                  satellite or operating condition. See{' '}
+                  <a href="#sources" className="prose-link">
+                    NIST &amp; Living Reviews in Relativity sources
+                  </a>{' '}
+                  below.
+                </p>
+              </section>
+            )}
+
             {/* Beginner explanation callout */}
             <section id="overview" className="callout-beginner" aria-labelledby="heading-overview">
               <span className="mono-meta" style={{ color: 'var(--secondary)' }}>
@@ -180,11 +256,25 @@ export const ConceptDetailPage: React.FC = () => {
             <section id="details" className="concept-article-section" aria-labelledby="heading-details">
               <h2 id="heading-details">Detailed explanation</h2>
               <p style={{ lineHeight: 1.75 }}>{concept.detailedExplanation}</p>
+              {isRelativityGps && (
+                <blockquote className="editorial-pullquote">
+                  Because light travels roughly 30 centimeters every nanosecond, leaving a
+                  relativistic clock offset uncorrected would quickly turn microsecond timing
+                  errors into kilometers of positioning drift.
+                </blockquote>
+              )}
               <GlossaryStrip
                 text={`${concept.summary} ${concept.beginnerExplanation} ${concept.detailedExplanation} ${concept.howItWorks ?? ''}`}
               />
-              <ConceptDiagram conceptId={concept.id} />
+              {isRelativityGps ? (
+                <SatelliteOrbitVisualization variant="figure" />
+              ) : (
+                <ConceptDiagram conceptId={concept.id} />
+              )}
             </section>
+
+            {/* Interactive Educational Simulator (Relativity & GPS) */}
+            {isRelativityGps && <RelativitySimulator />}
 
             {/* How it works */}
             {concept.howItWorks && (

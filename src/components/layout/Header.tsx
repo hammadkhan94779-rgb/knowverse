@@ -29,19 +29,19 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
             fill="none"
             aria-hidden="true"
           >
-            <rect width="32" height="32" rx="8" fill="#121622" stroke="#272E40" />
+            <rect width="32" height="32" rx="8" fill="#0E1420" stroke="#252D3D" />
             <path
               d="M9 11L16 16M23 10L16 16M16 16L10 22M16 16L22.5 22M9 11L23 10"
-              stroke="#9185F7"
+              stroke="#9B8CFF"
               strokeOpacity="0.72"
               strokeWidth="1.5"
               strokeLinecap="round"
             />
-            <circle cx="16" cy="16" r="3.4" fill="#9185F7" />
-            <circle cx="9" cy="11" r="2.1" fill="#65A9E8" />
+            <circle cx="16" cy="16" r="3.4" fill="#9B8CFF" />
+            <circle cx="9" cy="11" r="2.1" fill="#61C8E8" />
             <circle cx="23" cy="10" r="1.9" fill="#58BDAE" />
             <circle cx="10" cy="22" r="1.9" fill="#DB8B86" />
-            <circle cx="22.5" cy="22" r="2.1" fill="#B2A9FF" />
+            <circle cx="22.5" cy="22" r="2.1" fill="#B6A2E8" />
           </svg>
           <span>Knowverse</span>
         </Link>

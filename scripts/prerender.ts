@@ -238,16 +238,16 @@ function generateOgSvg(title: string, subtitle: string, accent: string): string 
   const safeTitle = escapeXml(title.slice(0, 48));
   const safeSub = escapeXml(subtitle.slice(0, 86));
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#0B0D14"/>
-  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#121622" stroke="#272E40" stroke-width="2"/>
+  <rect width="1200" height="630" fill="#080B12"/>
+  <rect x="48" y="48" width="1104" height="534" rx="20" fill="#141C2B" stroke="#252D3D" stroke-width="2"/>
   <circle cx="1040" cy="180" r="88" fill="${accent}" fill-opacity="0.16"/>
   <circle cx="1040" cy="180" r="22" fill="${accent}"/>
-  <circle cx="960" cy="260" r="10" fill="#B2A9FF"/>
+  <circle cx="960" cy="260" r="10" fill="#61C8E8"/>
   <line x1="960" y1="260" x2="1040" y2="180" stroke="${accent}" stroke-width="2.5" stroke-opacity="0.65"/>
   <text x="96" y="140" fill="${accent}" font-family="IBM Plex Mono, monospace" font-size="22" letter-spacing="2">KNOWVERSE</text>
-  <text x="96" y="290" fill="#F3F2FA" font-family="Space Grotesk, sans-serif" font-size="56" font-weight="700">${safeTitle}</text>
-  <text x="96" y="365" fill="#9298AA" font-family="Inter, sans-serif" font-size="28">${safeSub}</text>
-  <text x="96" y="510" fill="#C9CDE0" font-family="IBM Plex Mono, monospace" font-size="20">Explore ideas · Discover connections · Understand the world</text>
+  <text x="96" y="290" fill="#F3F3F8" font-family="Space Grotesk, sans-serif" font-size="56" font-weight="700">${safeTitle}</text>
+  <text x="96" y="365" fill="#929BAD" font-family="Inter, sans-serif" font-size="28">${safeSub}</text>
+  <text x="96" y="510" fill="#C5CCDB" font-family="IBM Plex Mono, monospace" font-size="20">Explore ideas · Discover connections · Understand the world</text>
 </svg>
 `;
 }
@@ -297,7 +297,10 @@ async function run() {
         `<meta name="description" content="${item.meta.description.replace(/"/g, '&quot;')}" />`,
       )
       .replace('<!--ssr-head-->', headTags)
-      .replace('<!--ssr-outlet-->', appHtml);
+      .replace(
+        '<div id="root"><!--ssr-outlet--></div>',
+        `<div id="root" data-ssr-route="${item.route}">${appHtml}</div>`,
+      );
 
     const outPath = path.join(distDir, item.outFile);
     fs.mkdirSync(path.dirname(outPath), { recursive: true });

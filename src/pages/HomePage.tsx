@@ -34,15 +34,15 @@ const HeroGraphPreview: React.FC = () => (
     >
       <defs>
         <radialGradient id="kvGlow" cx="50%" cy="48%" r="45%">
-          <stop offset="0%" stopColor="#9185F7" stopOpacity="0.16" />
-          <stop offset="100%" stopColor="#0B0D14" stopOpacity="0" />
+          <stop offset="0%" stopColor="#9B8CFF" stopOpacity="0.16" />
+          <stop offset="100%" stopColor="#080B12" stopOpacity="0" />
         </radialGradient>
       </defs>
-      <rect width="560" height="360" fill="#0B0D14" />
+      <rect width="560" height="360" fill="#080B12" />
       <rect width="560" height="360" fill="url(#kvGlow)" />
 
       {/* Verified cross-disciplinary edges */}
-      <g stroke="#4A5778" strokeWidth="1.75">
+      <g stroke="#3F4D6B" strokeWidth="1.6">
         <line x1="110" y1="95" x2="275" y2="115" />
         <line x1="110" y1="95" x2="145" y2="235" />
         <line x1="275" y1="115" x2="430" y2="95" />
@@ -59,26 +59,26 @@ const HeroGraphPreview: React.FC = () => (
 
       {/* Nodes */}
       <g>
-        <circle cx="110" cy="95" r="14" fill="#D8B477" stroke="#0B0D14" strokeWidth="3" />
-        <text x="110" y="128" fill="#E4E6F2" fontSize="11.5" fontFamily="Inter, sans-serif" textAnchor="middle">Formal Logic</text>
+        <circle cx="110" cy="95" r="14" fill="#D8B477" stroke="#080B12" strokeWidth="3" />
+        <text x="110" y="128" fill="#C5CCDB" fontSize="11.5" fontFamily="Inter, sans-serif" textAnchor="middle">Formal Logic</text>
 
-        <circle cx="275" cy="115" r="21" fill="#65A9E8" stroke="#0B0D14" strokeWidth="3" />
-        <text x="275" y="154" fill="#F3F2FA" fontSize="12.5" fontWeight="600" fontFamily="Space Grotesk, sans-serif" textAnchor="middle">Artificial Intelligence</text>
+        <circle cx="275" cy="115" r="21" fill="#65A9E8" stroke="#080B12" strokeWidth="3" />
+        <text x="275" y="154" fill="#F3F3F8" fontSize="12.5" fontWeight="600" fontFamily="Space Grotesk, sans-serif" textAnchor="middle">Artificial Intelligence</text>
 
-        <circle cx="430" cy="95" r="15" fill="#B6A2E8" stroke="#0B0D14" strokeWidth="3" />
-        <text x="430" y="128" fill="#E4E6F2" fontSize="11.5" fontFamily="Inter, sans-serif" textAnchor="middle">Working Memory</text>
+        <circle cx="430" cy="95" r="15" fill="#B6A2E8" stroke="#080B12" strokeWidth="3" />
+        <text x="430" y="128" fill="#C5CCDB" fontSize="11.5" fontFamily="Inter, sans-serif" textAnchor="middle">Working Memory</text>
 
-        <circle cx="145" cy="235" r="16" fill="#65A9E8" stroke="#0B0D14" strokeWidth="3" />
-        <text x="145" y="270" fill="#E4E6F2" fontSize="11.5" fontFamily="Inter, sans-serif" textAnchor="middle">Boolean Logic</text>
+        <circle cx="145" cy="235" r="16" fill="#65A9E8" stroke="#080B12" strokeWidth="3" />
+        <text x="145" y="270" fill="#C5CCDB" fontSize="11.5" fontFamily="Inter, sans-serif" textAnchor="middle">Boolean Logic</text>
 
-        <circle cx="365" cy="220" r="16" fill="#65A9E8" stroke="#0B0D14" strokeWidth="3" />
-        <text x="365" y="254" fill="#E4E6F2" fontSize="11.5" fontFamily="Inter, sans-serif" textAnchor="middle">Transformers</text>
+        <circle cx="365" cy="220" r="16" fill="#65A9E8" stroke="#080B12" strokeWidth="3" />
+        <text x="365" y="254" fill="#C5CCDB" fontSize="11.5" fontFamily="Inter, sans-serif" textAnchor="middle">Transformers</text>
 
-        <circle cx="265" cy="285" r="17" fill="#58BDAE" stroke="#0B0D14" strokeWidth="3" />
-        <text x="265" y="320" fill="#E4E6F2" fontSize="11.5" fontFamily="Inter, sans-serif" textAnchor="middle">Information Theory</text>
+        <circle cx="265" cy="285" r="17" fill="#58BDAE" stroke="#080B12" strokeWidth="3" />
+        <text x="265" y="320" fill="#C5CCDB" fontSize="11.5" fontFamily="Inter, sans-serif" textAnchor="middle">Information Theory</text>
 
-        <circle cx="475" cy="215" r="14" fill="#DB8B86" stroke="#0B0D14" strokeWidth="3" />
-        <text x="475" y="248" fill="#E4E6F2" fontSize="11.5" fontFamily="Inter, sans-serif" textAnchor="middle">Birth of the Web</text>
+        <circle cx="475" cy="215" r="14" fill="#DB8B86" stroke="#080B12" strokeWidth="3" />
+        <text x="475" y="248" fill="#C5CCDB" fontSize="11.5" fontFamily="Inter, sans-serif" textAnchor="middle">Birth of the Web</text>
       </g>
     </svg>
     <div className="hero-preview-footer">
@@ -150,6 +150,9 @@ export const HomePage: React.FC = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.22 }}
           >
+            <span className="mono-meta" style={{ color: 'var(--secondary)', display: 'inline-block', marginBottom: '0.875rem' }}>
+              Cosmic Editorial · Knowledge Atlas
+            </span>
             <h1 className="hero-title">Everything is connected. Discover how.</h1>
             <p className="hero-subtitle">
               Explore ideas, discoveries, and verified relationships that shape our understanding.
@@ -157,7 +160,7 @@ export const HomePage: React.FC = () => {
             </p>
             <div className="hero-actions">
               <Link to="/universe" className="btn btn-primary" id="hero-explore-cta">
-                Explore the Universe
+                Explore Universe
                 <ArrowRight size={17} aria-hidden="true" />
               </Link>
               <Link to="/discover" className="btn btn-secondary" id="hero-discover-cta">
@@ -165,24 +168,13 @@ export const HomePage: React.FC = () => {
                 Discover Something
               </Link>
             </div>
-            <div className="hero-stats" aria-label="Published content counts">
-              <div>
-                <div className="hero-stat-value">{stats.concepts}</div>
-                <div className="hero-stat-label">Reviewed concepts</div>
-              </div>
-              <div>
-                <div className="hero-stat-value">{stats.relationships}</div>
-                <div className="hero-stat-label">Typed relationships</div>
-              </div>
-              <div>
-                <div className="hero-stat-value">{stats.sources}</div>
-                <div className="hero-stat-label">Verified sources</div>
-              </div>
-              <div>
-                <div className="hero-stat-value">{stats.activeDomains}/{stats.totalDomains}</div>
-                <div className="hero-stat-label">Active domains</div>
-              </div>
-            </div>
+            <p className="hero-editorial-note">
+              {stats.concepts} reviewed concepts · {stats.relationships} sourced connections across{' '}
+              {stats.activeDomains} domains · Featured study:{' '}
+              <Link to="/concepts/relativity-and-gps" className="prose-link">
+                Relativity &amp; GPS Timing
+              </Link>
+            </p>
           </motion.div>
 
           <motion.div

@@ -30,8 +30,8 @@
   top: 0;
   z-index: var(--z-header);
   height: var(--header-height);
-  background: rgba(11, 13, 20, 0.92);
-  backdrop-filter: blur(10px);
+  background: rgba(8, 11, 18, 0.92);
+  backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
 
@@ -165,7 +165,7 @@
   z-index: var(--z-bottom-nav);
   height: calc(var(--bottom-nav-height) + env(safe-area-inset-bottom, 0px));
   padding-bottom: env(safe-area-inset-bottom, 0px);
-  background: rgba(11, 13, 20, 0.96);
+  background: rgba(8, 11, 18, 0.96);
   backdrop-filter: blur(12px);
   border-top: 1px solid var(--border);
   display: grid;
