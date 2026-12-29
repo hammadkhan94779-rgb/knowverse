@@ -1,0 +1,352 @@
+[
+  {
+    "id": "ch-guess-dns",
+    "type": "guess-concept",
+    "difficulty": "beginner",
+    "question": "Which hierarchical, distributed directory translates human-readable domain names into IP addresses?",
+    "options": [
+      "Transmission Control Protocol (TCP)",
+      "Domain Name System (DNS)",
+      "Transport Layer Security (TLS)",
+      "Relational Database"
+    ],
+    "correctAnswer": "Domain Name System (DNS)",
+    "explanation": "Standardized in RFC 1035 (1987), DNS resolves names across root, top-level, and authoritative nameservers and caches results according to each record's TTL.",
+    "conceptIds": [
+      "domain-name-system"
+    ],
+    "sources": [
+      "src-rfc-1035"
+    ]
+  },
+  {
+    "id": "ch-find-conn-ml-bayes",
+    "type": "find-connection",
+    "difficulty": "intermediate",
+    "question": "How is Bayes' Theorem most precisely connected to Machine Learning in Knowverse's knowledge graph?",
+    "options": [
+      "It contrasts with Machine Learning because probability cannot model data",
+      "Machine Learning depends on Bayes' Theorem for updating beliefs about parameters and classes as evidence arrives",
+      "Bayes' Theorem is a hardware switching circuit used inside GPUs",
+      "It replaces the need for training data entirely"
+    ],
+    "correctAnswer": "Machine Learning depends on Bayes' Theorem for updating beliefs about parameters and classes as evidence arrives",
+    "explanation": "Bayes' Theorem gives a principled formula—P(H | E) = P(E | H) · P(H) / P(E)—used across probabilistic machine learning and classification.",
+    "conceptIds": [
+      "machine-learning",
+      "bayes-theorem"
+    ],
+    "sources": [
+      "src-sep-bayes",
+      "src-goodfellow-dl-2016"
+    ]
+  },
+  {
+    "id": "ch-choose-expl-relativity-gps",
+    "type": "choose-explanation",
+    "difficulty": "intermediate",
+    "question": "Why must GPS satellite atomic clocks be corrected for Einstein's theories of relativity?",
+    "options": [
+      "Because satellite clocks run roughly 38 microseconds per day faster than Earth clocks when special and general relativity are combined",
+      "Because radio waves slow down drastically in outer space",
+      "Because satellites lose exactly 1 full second every day from solar wind",
+      "Because Earth's magnetic field reverses the direction of time in orbit"
+    ],
+    "correctAnswer": "Because satellite clocks run roughly 38 microseconds per day faster than Earth clocks when special and general relativity are combined",
+    "explanation": "As documented by NIST, orbital speed slows GPS clocks by ~7 µs/day (special relativity) while weaker gravity speeds them up by ~45 µs/day (general relativity), for a net +38 µs/day offset.",
+    "conceptIds": [
+      "relativity-and-gps"
+    ],
+    "sources": [
+      "src-nist-gps-relativity",
+      "src-nih-gps-relativity"
+    ]
+  },
+  {
+    "id": "ch-order-ai-milestones",
+    "type": "order-discoveries",
+    "difficulty": "intermediate",
+    "question": "Which chronological order correctly sequences these primary-source publications from earliest to latest?",
+    "options": [
+      "Turing (1936) → Shannon (1948) → Backpropagation (1986) → Transformer (2017)",
+      "Shannon (1948) → Turing (1936) → Transformer (2017) → Backpropagation (1986)",
+      "Turing (1936) → Backpropagation (1986) → Shannon (1948) → Transformer (2017)",
+      "Backpropagation (1986) → Turing (1936) → Shannon (1948) → Transformer (2017)"
+    ],
+    "correctAnswer": "Turing (1936) → Shannon (1948) → Backpropagation (1986) → Transformer (2017)",
+    "explanation": "On Computable Numbers appeared in 1936, Shannon's Mathematical Theory of Communication in 1948, Rumelhart–Hinton–Williams' Nature backpropagation paper in 1986, and Attention Is All You Need in 2017.",
+    "conceptIds": [
+      "turing-machine",
+      "information-theory",
+      "backpropagation",
+      "transformer-architecture"
+    ],
+    "sources": [
+      "src-turing-1936",
+      "src-shannon-1948",
+      "src-rumelhart-1986",
+      "src-vaswani-2017"
+    ]
+  },
+  {
+    "id": "ch-match-protocol-role",
+    "type": "match-concepts",
+    "difficulty": "beginner",
+    "question": "Which pairing correctly matches an internet protocol with its primary responsibility?",
+    "options": [
+      "IP — encrypts browser passwords with certificates",
+      "TCP — turns best-effort IP packets into a reliable, ordered byte stream",
+      "TLS — assigns numeric addresses to routers worldwide",
+      "HTTP — stores permanent SQL database tables on disk"
+    ],
+    "correctAnswer": "TCP — turns best-effort IP packets into a reliable, ordered byte stream",
+    "explanation": "RFC 9293 defines TCP as providing reliable, ordered, error-checked byte-stream delivery over IP's connectionless packet layer.",
+    "conceptIds": [
+      "transmission-control-protocol",
+      "internet-protocol",
+      "transport-layer-security",
+      "http-and-the-web"
+    ],
+    "sources": [
+      "src-rfc-9293"
+    ]
+  },
+  {
+    "id": "ch-guess-backprop",
+    "type": "guess-concept",
+    "difficulty": "intermediate",
+    "question": "Which algorithm applies the chain rule in reverse across a neural network to compute how every weight affected prediction error?",
+    "options": [
+      "Binary search",
+      "Backpropagation",
+      "Diffie-Hellman key exchange",
+      "Longest-prefix matching"
+    ],
+    "correctAnswer": "Backpropagation",
+    "explanation": "Popularized by Rumelhart, Hinton, and Williams (1986), backpropagation calculates exact gradients of the loss with respect to all network weights in one backward pass.",
+    "conceptIds": [
+      "backpropagation",
+      "neural-networks"
+    ],
+    "sources": [
+      "src-rumelhart-1986"
+    ]
+  },
+  {
+    "id": "ch-choose-expl-transformer",
+    "type": "choose-explanation",
+    "difficulty": "advanced",
+    "question": "What key architectural change did 'Attention Is All You Need' (2017) introduce?",
+    "options": [
+      "It relied solely on attention mechanisms, dispensing with recurrence and convolutions for sequence transduction",
+      "It replaced all neural weights with hand-coded SQL queries",
+      "It limited networks to reading strictly one word per second",
+      "It eliminated the need for backpropagation during training"
+    ],
+    "correctAnswer": "It relied solely on attention mechanisms, dispensing with recurrence and convolutions for sequence transduction",
+    "explanation": "Vaswani et al. (2017) demonstrated that multi-head self-attention allows parallel processing of entire sequences while capturing long-range dependencies.",
+    "conceptIds": [
+      "transformer-architecture"
+    ],
+    "sources": [
+      "src-vaswani-2017"
+    ]
+  },
+  {
+    "id": "ch-find-conn-llm-shannon",
+    "type": "find-connection",
+    "difficulty": "advanced",
+    "question": "Which mathematical principle links Claude Shannon's 1948 Information Theory directly to modern Large Language Models?",
+    "options": [
+      "Both require physical relays wired in series",
+      "LLMs are trained using cross-entropy loss, which measures surprise between predicted token probabilities and observed text",
+      "Shannon invented the World Wide Web in 1948 to gather training data",
+      "LLMs cannot process digital bits"
+    ],
+    "correctAnswer": "LLMs are trained using cross-entropy loss, which measures surprise between predicted token probabilities and observed text",
+    "explanation": "Cross-entropy is derived directly from Shannon's entropy formula, guiding LLMs to assign higher probability to the actual next token.",
+    "conceptIds": [
+      "information-theory",
+      "large-language-models"
+    ],
+    "sources": [
+      "src-shannon-1948",
+      "src-brown-gpt3-2020"
+    ]
+  },
+  {
+    "id": "ch-match-memory-chunking",
+    "type": "match-concepts",
+    "difficulty": "beginner",
+    "question": "According to George Miller's 1956 paper, what mental strategy helps humans overcome tight immediate memory limits?",
+    "options": [
+      "Increasing CPU clock frequency",
+      "Recoding items into meaningful 'chunks'",
+      "Applying three-way handshakes",
+      "Using 128-bit encryption keys"
+    ],
+    "correctAnswer": "Recoding items into meaningful 'chunks'",
+    "explanation": "Miller observed immediate memory holds roughly 7 ± 2 discrete items (often fewer without rehearsal in later reviews), and grouping facts into chunks packs far more information per slot.",
+    "conceptIds": [
+      "working-memory-limits"
+    ],
+    "sources": [
+      "src-miller-1956",
+      "src-miller-retrospect-2015"
+    ]
+  },
+  {
+    "id": "ch-guess-web-year",
+    "type": "guess-concept",
+    "difficulty": "beginner",
+    "question": "Which 1989 CERN proposal introduced the foundation for linked hypertext documents across the Internet?",
+    "options": [
+      "RFC 791 (Internet Protocol)",
+      "Information Management: A Proposal (Birth of the World Wide Web)",
+      "FIPS 197 (Advanced Encryption Standard)",
+      "A Relational Model of Data"
+    ],
+    "correctAnswer": "Information Management: A Proposal (Birth of the World Wide Web)",
+    "explanation": "Tim Berners-Lee drafted 'Information Management: A Proposal' in March 1989 at CERN, and CERN placed the Web software into the public domain on 30 April 1993.",
+    "conceptIds": [
+      "birth-of-the-web",
+      "http-and-the-web"
+    ],
+    "sources": [
+      "src-berners-lee-1989",
+      "src-cern-web-history"
+    ]
+  },
+  {
+    "id": "ch-dna-pairing",
+    "type": "guess-concept",
+    "difficulty": "beginner",
+    "question": "Which molecule stores hereditary instructions using complementary base pairs (A–T and C–G) along antiparallel helical strands?",
+    "options": [
+      "DNA Double Helix",
+      "Harmonic Series",
+      "Greenhouse Gas",
+      "Public-Key Pair"
+    ],
+    "correctAnswer": "DNA Double Helix",
+    "explanation": "DNA encodes hereditary data across four chemical bases, pairing adenine with thymine and cytosine with guanine.",
+    "conceptIds": [
+      "dna-double-helix"
+    ],
+    "sources": [
+      "src-nhgri-dna-1953"
+    ]
+  },
+  {
+    "id": "ch-calculus-backprop",
+    "type": "find-connection",
+    "difficulty": "intermediate",
+    "question": "Which mathematical branch enables backpropagation to compute exact weight gradients across deep neural networks?",
+    "options": [
+      "Plate tectonics",
+      "Differential calculus (specifically the chain rule)",
+      "Pythagorean tuning",
+      "Domain name resolution"
+    ],
+    "correctAnswer": "Differential calculus (specifically the chain rule)",
+    "explanation": "Backpropagation applies the chain rule of calculus in reverse across computational graphs.",
+    "conceptIds": [
+      "backpropagation",
+      "calculus"
+    ],
+    "sources": [
+      "src-mit-1801",
+      "src-rumelhart-1986"
+    ]
+  },
+  {
+    "id": "ch-biases-bayes",
+    "type": "choose-explanation",
+    "difficulty": "intermediate",
+    "question": "How do heuristics studied by Tversky & Kahneman (1974) relate to Bayes' Theorem?",
+    "options": [
+      "Heuristics can produce predictable biases such as neglecting prior base rates",
+      "Heuristics always equal exact Bayesian posteriors",
+      "Tversky and Kahneman proved probability theory is false",
+      "Bayes' theorem only works on musical strings"
+    ],
+    "correctAnswer": "Heuristics can produce predictable biases such as neglecting prior base rates",
+    "explanation": "Availability, anchoring, and representativeness are fast shortcuts that can diverge sharply from Bayesian probability updating.",
+    "conceptIds": [
+      "cognitive-biases",
+      "bayes-theorem"
+    ],
+    "sources": [
+      "src-tversky-kahneman-1974",
+      "src-sep-bayes"
+    ]
+  },
+  {
+    "id": "ch-greenhouse-mech",
+    "type": "choose-explanation",
+    "difficulty": "beginner",
+    "question": "How does the greenhouse effect warm Earth's surface?",
+    "options": [
+      "Greenhouse gases absorb and re-emit outgoing thermal infrared radiation back toward Earth",
+      "Clouds reflect 100% of sunlight permanently underground",
+      "Tectonic plates radiate visible sunlight",
+      "Nitrogen blocks gravity from cooling the oceans"
+    ],
+    "correctAnswer": "Greenhouse gases absorb and re-emit outgoing thermal infrared radiation back toward Earth",
+    "explanation": "As NASA Science explains, CO2, methane, nitrous oxide, and water vapor trap outgoing heat near Earth's surface.",
+    "conceptIds": [
+      "greenhouse-effect"
+    ],
+    "sources": [
+      "src-nasa-greenhouse"
+    ]
+  },
+  {
+    "id": "ch-press-web",
+    "type": "find-connection",
+    "difficulty": "beginner",
+    "question": "What shared principle connects Gutenberg's printing press and the Birth of the World Wide Web?",
+    "options": [
+      "Both drastically lowered the cost of reproducing and distributing knowledge",
+      "Both used electric TCP packets",
+      "Both rely on X-ray diffraction",
+      "Both measure sound harmonics"
+    ],
+    "correctAnswer": "Both drastically lowered the cost of reproducing and distributing knowledge",
+    "explanation": "Mechanized printing (15th c.) and the open Web (1989–1993) each triggered major expansions in accessible information.",
+    "conceptIds": [
+      "printing-press",
+      "birth-of-the-web"
+    ],
+    "sources": [
+      "src-loc-gutenberg",
+      "src-cern-web-history"
+    ]
+  },
+  {
+    "id": "ch-order-knowledge-history",
+    "type": "order-discoveries",
+    "difficulty": "beginner",
+    "question": "Arrange these verified historical milestones from earliest to latest:",
+    "options": [
+      "Printing Press (c. 1450s) → Origin of Species (1859) → DNA Double Helix (1953) → World Wide Web proposal (1989)",
+      "Origin of Species (1859) → Printing Press (c. 1450s) → World Wide Web proposal (1989) → DNA Double Helix (1953)",
+      "DNA Double Helix (1953) → Origin of Species (1859) → Printing Press (c. 1450s) → World Wide Web proposal (1989)",
+      "Printing Press (c. 1450s) → DNA Double Helix (1953) → Origin of Species (1859) → World Wide Web proposal (1989)"
+    ],
+    "correctAnswer": "Printing Press (c. 1450s) → Origin of Species (1859) → DNA Double Helix (1953) → World Wide Web proposal (1989)",
+    "explanation": "Gutenberg's press emerged in the 1450s, Darwin published in 1859, DNA's double helix was modeled in 1953, and Tim Berners-Lee drafted the Web proposal in March 1989.",
+    "conceptIds": [
+      "printing-press",
+      "evolution-by-natural-selection",
+      "dna-double-helix",
+      "birth-of-the-web"
+    ],
+    "sources": [
+      "src-loc-gutenberg",
+      "src-britannica-origin-1859",
+      "src-nhgri-dna-1953",
+      "src-berners-lee-1989"
+    ]
+  }
+]

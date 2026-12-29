@@ -1,0 +1,214 @@
+[
+  {
+    "id": "technology",
+    "slug": "technology",
+    "name": "Technology",
+    "description": "Computing architectures, algorithms, networks, cryptography, and artificial intelligence systems that power modern infrastructure.",
+    "color": "#65A9E8",
+    "icon": "cpu",
+    "subdomains": [
+      {
+        "id": "computing-foundations",
+        "name": "Computing Foundations",
+        "description": "Logical representation, computability, algorithms, data structures, operating systems, and structured storage."
+      },
+      {
+        "id": "networks-security",
+        "name": "Networks & Security",
+        "description": "Layered internet protocols, naming systems, web standards, and cryptographic mechanisms protecting communication."
+      },
+      {
+        "id": "artificial-intelligence",
+        "name": "Artificial Intelligence",
+        "description": "Machine learning, artificial neural networks, optimization methods, transformers, and large language models."
+      }
+    ],
+    "featuredConceptIds": [
+      "artificial-intelligence",
+      "transformer-architecture",
+      "public-key-cryptography",
+      "http-and-the-web"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "mathematics",
+    "slug": "mathematics",
+    "name": "Mathematics",
+    "description": "Formal structures of quantity, uncertainty, information, and inference that underpin science and engineering.",
+    "color": "#58BDAE",
+    "icon": "sigma",
+    "subdomains": [
+      {
+        "id": "information-probability",
+        "name": "Information & Probability",
+        "description": "Quantifying uncertainty, conditional updating, compression, and reliable communication over noisy channels."
+      }
+    ],
+    "featuredConceptIds": [
+      "information-theory",
+      "bayes-theorem",
+      "calculus"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "science",
+    "slug": "science",
+    "name": "Science",
+    "description": "Empirical inquiry into the physical universe, from spacetime geometry and atomic clocks to living systems.",
+    "color": "#9185F7",
+    "icon": "atom",
+    "subdomains": [
+      {
+        "id": "physics",
+        "name": "Physics",
+        "description": "Fundamental laws governing space, time, gravity, and motion across astronomical and engineering scales."
+      }
+    ],
+    "featuredConceptIds": [
+      "relativity-and-gps",
+      "quantum-wave-particle-duality"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "philosophy",
+    "slug": "philosophy",
+    "name": "Philosophy",
+    "description": "Critical examination of logic, knowledge, reasoning, ethics, and the societal implications of intelligent systems.",
+    "color": "#D8B477",
+    "icon": "scale",
+    "subdomains": [
+      {
+        "id": "logic-ethics",
+        "name": "Logic & Ethics",
+        "description": "Formal consequence, symbolic reasoning, epistemology, and responsible governance of technology."
+      }
+    ],
+    "featuredConceptIds": [
+      "formal-logic",
+      "ai-ethics-and-epistemology"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "psychology",
+    "slug": "psychology",
+    "name": "Psychology",
+    "description": "Scientific study of mind, perception, memory, learning, and human information-processing capacity.",
+    "color": "#B6A2E8",
+    "icon": "brain",
+    "subdomains": [
+      {
+        "id": "cognition-memory",
+        "name": "Cognition & Memory",
+        "description": "Immediate memory limits, chunking, attention, and how humans organize complex concepts."
+      }
+    ],
+    "featuredConceptIds": [
+      "working-memory-limits",
+      "cognitive-biases"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "history",
+    "slug": "history",
+    "name": "History",
+    "description": "Documented origins, pivotal milestones, and cultural transformations across human civilizations and inventions.",
+    "color": "#DB8B86",
+    "icon": "landmark",
+    "subdomains": [
+      {
+        "id": "history-of-inventions",
+        "name": "History of Inventions",
+        "description": "Primary-source histories of landmark technologies and scientific breakthroughs."
+      }
+    ],
+    "featuredConceptIds": [
+      "birth-of-the-web",
+      "printing-press"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "geography",
+    "slug": "geography",
+    "name": "Geography",
+    "description": "Earth systems, atmospheric radiation, climate processes, and tectonic dynamics shaping our planet.",
+    "color": "#82B98D",
+    "icon": "globe",
+    "subdomains": [
+      {
+        "id": "earth-systems",
+        "name": "Earth Systems",
+        "description": "Atmospheric, oceanic, and geological systems (planned)."
+      }
+    ],
+    "featuredConceptIds": [
+      "greenhouse-effect",
+      "plate-tectonics"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "economics",
+    "slug": "economics",
+    "name": "Economics",
+    "description": "Markets, price discovery, strategic interaction, and incentives across individuals and institutions.",
+    "color": "#7BB9CF",
+    "icon": "trending-up",
+    "subdomains": [
+      {
+        "id": "markets-trade",
+        "name": "Markets & Trade",
+        "description": "Price discovery, incentives, and international exchange (planned)."
+      }
+    ],
+    "featuredConceptIds": [
+      "supply-and-demand",
+      "game-theory"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "art-culture",
+    "slug": "art-culture",
+    "name": "Art & Culture",
+    "description": "Music, acoustics, structural ratios, architecture, and human creative expression across traditions.",
+    "color": "#D995B8",
+    "icon": "palette",
+    "subdomains": [
+      {
+        "id": "music-architecture",
+        "name": "Music & Architecture",
+        "description": "Acoustic principles, structural design, and artistic movements (planned)."
+      }
+    ],
+    "featuredConceptIds": [
+      "harmonic-series-music"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "nature",
+    "slug": "nature",
+    "name": "Nature",
+    "description": "Genetics, biodiversity, adaptation, and evolutionary processes across the living world.",
+    "color": "#69BFA0",
+    "icon": "leaf",
+    "subdomains": [
+      {
+        "id": "ecosystems-evolution",
+        "name": "Ecosystems & Evolution",
+        "description": "Interdependent habitats and natural selection (planned)."
+      }
+    ],
+    "featuredConceptIds": [
+      "dna-double-helix",
+      "evolution-by-natural-selection"
+    ],
+    "status": "published"
+  }
+]

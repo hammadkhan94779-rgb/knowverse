@@ -1,0 +1,113 @@
+/* Knowverse Design System — Midnight Knowledge Tokens (PRD Section 6) */
+
+:root {
+  /* Core Palette */
+  --bg: #0b0d14;
+  --surface: #121622;
+  --surface-subtle: #0f131d;
+  --elevated: #1a2030;
+  --border: #272e40;
+  --border-strong: #374059;
+  --primary: #9185f7;
+  --primary-hover: #a59bf9;
+  --primary-muted: rgba(145, 133, 247, 0.14);
+  --secondary: #b2a9ff;
+  --text: #f3f2fa;
+  --text-secondary: #c9cde0;
+  --muted: #9298aa;
+  --success: #62c6a5;
+  --warning: #e8b66d;
+  --error: #e47e91;
+
+  /* Domain Colors (PRD Section 5.2) */
+  --domain-science: #9185f7;
+  --domain-technology: #65a9e8;
+  --domain-mathematics: #58bdae;
+  --domain-history: #db8b86;
+  --domain-psychology: #b6a2e8;
+  --domain-philosophy: #d8b477;
+  --domain-geography: #82b98d;
+  --domain-economics: #7bb9cf;
+  --domain-art-culture: #d995b8;
+  --domain-nature: #69bfa0;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-hero: clamp(2.375rem, 5vw, 4rem);
+  --text-page: clamp(1.875rem, 3.6vw, 2.5rem);
+  --text-section: clamp(1.4375rem, 2.4vw, 1.625rem);
+  --text-card: clamp(1.0625rem, 1.5vw, 1.125rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-meta: 0.75rem;
+
+  /* Spacing & Sizing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  --container-max: 1280px;
+  --article-max: 72ch;
+  --header-height: 64px;
+  --bottom-nav-height: 64px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* Elevation (restrained editorial shadows) */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 8px 28px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 20px 56px rgba(0, 0, 0, 0.56);
+
+  /* Motion (PRD Section 8) */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-press: 100ms;
+  --dur-bookmark: 150ms;
+  --dur-hover: 160ms;
+  --dur-fast: 180ms;
+  --dur-panel: 200ms;
+  --dur-page: 220ms;
+
+  /* Z-index layers */
+  --z-base: 0;
+  --z-header: 40;
+  --z-bottom-nav: 45;
+  --z-sheet: 50;
+  --z-modal: 70;
+  --z-toast: 90;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-press: 0ms;
+    --dur-bookmark: 0ms;
+    --dur-hover: 0ms;
+    --dur-fast: 0ms;
+    --dur-panel: 0ms;
+    --dur-page: 0ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

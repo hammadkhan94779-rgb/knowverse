@@ -1,0 +1,485 @@
+[
+  {
+    "id": "src-boole-1854",
+    "title": "An Investigation of the Laws of Thought (1854)",
+    "publisher": "Project Gutenberg / George Boole",
+    "url": "https://www.gutenberg.org/ebooks/15114",
+    "tier": "A",
+    "sourceType": "Primary treatise",
+    "publicationDate": "1854",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-turing-1936",
+    "title": "On Computable Numbers, with an Application to the Entscheidungsproblem (1936)",
+    "publisher": "Proceedings of the London Mathematical Society / Oxford Academic",
+    "url": "https://academic.oup.com/plms/article-abstract/s2-42/1/230/1491926",
+    "tier": "A",
+    "sourceType": "Peer-reviewed paper",
+    "publicationDate": "1936-11-30",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-shannon-1938",
+    "title": "A Symbolic Analysis of Relay and Switching Circuits (1938)",
+    "publisher": "DSpace@MIT (Master's Thesis)",
+    "url": "https://dspace.mit.edu/entities/publication/2dffdeb7-2862-4575-8a8e-b29fb59319e5",
+    "tier": "A",
+    "sourceType": "Primary thesis",
+    "publicationDate": "1938",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-mcculloch-pitts-1943",
+    "title": "A Logical Calculus of the Ideas Immanent in Nervous Activity (1943)",
+    "publisher": "PubMed / Bulletin of Mathematical Biophysics",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2185863/",
+    "tier": "A",
+    "sourceType": "Peer-reviewed paper",
+    "publicationDate": "1943",
+    "accessedAt": "2026-12-29",
+    "notes": "PubMed record indexes the 1990 Bulletin of Mathematical Biophysics reprint of the original 1943 paper."
+  },
+  {
+    "id": "src-shannon-1948",
+    "title": "A Mathematical Theory of Communication (1948)",
+    "publisher": "Bell System Technical Journal (archived at Harvard Math)",
+    "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+    "tier": "A",
+    "sourceType": "Primary paper",
+    "publicationDate": "1948-07",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-turing-1950",
+    "title": "Computing Machinery and Intelligence (1950)",
+    "publisher": "Mind / Oxford Academic",
+    "url": "https://academic.oup.com/mind/article/LIX/236/433/986238",
+    "tier": "A",
+    "sourceType": "Peer-reviewed paper",
+    "publicationDate": "1950-10-01",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-miller-1956",
+    "title": "The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing Information (1956)",
+    "publisher": "Psychological Review (archived at UT Austin)",
+    "url": "https://labs.la.utexas.edu/gilden/files/2016/04/MagicNumberSeven-Miller1956.pdf",
+    "tier": "A",
+    "sourceType": "Peer-reviewed paper",
+    "publicationDate": "1956",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-miller-retrospect-2015",
+    "title": "George Miller's Magical Number of Immediate Memory in Retrospect",
+    "publisher": "National Library of Medicine / PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4486516/",
+    "tier": "B",
+    "sourceType": "Peer-reviewed review",
+    "publicationDate": "2015-03-09",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-codd-1970",
+    "title": "A Relational Model of Data for Large Shared Data Banks (1970)",
+    "publisher": "IBM Research / Communications of the ACM",
+    "url": "https://research.ibm.com/publications/a-relational-model-of-data-for-large-shared-data-banks",
+    "tier": "A",
+    "sourceType": "Peer-reviewed paper",
+    "publicationDate": "1970-06-01",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-diffie-hellman-1976",
+    "title": "New Directions in Cryptography (1976)",
+    "publisher": "IEEE Transactions on Information Theory (Stanford archive)",
+    "url": "https://ee.stanford.edu/~hellman/publications/24.pdf",
+    "tier": "A",
+    "sourceType": "Peer-reviewed paper",
+    "publicationDate": "1976-11",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-rsa-1978",
+    "title": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems (1978)",
+    "publisher": "MIT CSAIL / Communications of the ACM",
+    "url": "https://people.csail.mit.edu/rivest/Rsapaper.pdf",
+    "tier": "A",
+    "sourceType": "Peer-reviewed paper",
+    "publicationDate": "1978-02",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-rfc-791",
+    "title": "RFC 791: Internet Protocol (IPv4)",
+    "publisher": "IETF / RFC Editor",
+    "url": "https://www.rfc-editor.org/info/rfc791/",
+    "tier": "A",
+    "sourceType": "Technical standard",
+    "publicationDate": "1981-09",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-rumelhart-1986",
+    "title": "Learning representations by back-propagating errors (1986)",
+    "publisher": "Nature (indexed by MIT Press Direct)",
+    "url": "https://direct.mit.edu/books/edited-volume/5431/chapter/3958547/1986-David-E-Rumelhart-Geoffrey-E-Hinton-and",
+    "tier": "A",
+    "sourceType": "Peer-reviewed paper",
+    "publicationDate": "1986-10-09",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-rfc-1035",
+    "title": "RFC 1035: Domain Names — Implementation and Specification",
+    "publisher": "IETF / RFC Editor",
+    "url": "https://www.rfc-editor.org/info/rfc1035/",
+    "tier": "A",
+    "sourceType": "Technical standard",
+    "publicationDate": "1987-11",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-berners-lee-1989",
+    "title": "Information Management: A Proposal (March 1989, May 1990)",
+    "publisher": "W3C Archive / CERN",
+    "url": "https://www.w3.org/History/1989/proposal.html",
+    "tier": "A",
+    "sourceType": "Primary archive",
+    "publicationDate": "1989-03",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-cern-web-history",
+    "title": "The Birth of the Web",
+    "publisher": "CERN",
+    "url": "https://home.cern/science/computing/the-birth-of-the-web/",
+    "tier": "A",
+    "sourceType": "Institutional history",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-nist-aes-197",
+    "title": "FIPS 197 (upd. 1): Advanced Encryption Standard (AES)",
+    "publisher": "NIST",
+    "url": "https://csrc.nist.gov/pubs/fips/197/final",
+    "tier": "A",
+    "sourceType": "Technical standard",
+    "publicationDate": "2023-05-09",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-he-resnet-2015",
+    "title": "Deep Residual Learning for Image Recognition",
+    "publisher": "arXiv (1512.03385)",
+    "url": "https://arxiv.org/abs/1512.03385",
+    "tier": "A",
+    "sourceType": "Research preprint",
+    "publicationDate": "2015-12-10",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-goodfellow-dl-2016",
+    "title": "Deep Learning (MIT Press textbook)",
+    "publisher": "MIT Press / deeplearningbook.org",
+    "url": "https://www.deeplearningbook.org/",
+    "tier": "B",
+    "sourceType": "Academic textbook",
+    "publicationDate": "2016",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-vaswani-2017",
+    "title": "Attention Is All You Need (Transformer architecture)",
+    "publisher": "arXiv (1706.03762)",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "tier": "A",
+    "sourceType": "Research paper",
+    "publicationDate": "2017-06-12",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-rfc-8446",
+    "title": "RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3",
+    "publisher": "IETF / RFC Editor",
+    "url": "https://www.rfc-editor.org/info/rfc8446",
+    "tier": "A",
+    "sourceType": "Technical standard",
+    "publicationDate": "2018-08",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-ostep-2018",
+    "title": "Operating Systems: Three Easy Pieces",
+    "publisher": "University of Wisconsin–Madison (Arpaci-Dusseau)",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+    "tier": "B",
+    "sourceType": "University textbook",
+    "publicationDate": "2018",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-brown-gpt3-2020",
+    "title": "Language Models are Few-Shot Learners",
+    "publisher": "arXiv (2005.14165)",
+    "url": "https://arxiv.org/abs/2005.14165",
+    "tier": "A",
+    "sourceType": "Research paper",
+    "publicationDate": "2020-05-28",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-mit-6006-2020",
+    "title": "MIT 6.006: Introduction to Algorithms (Spring 2020)",
+    "publisher": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+    "tier": "B",
+    "sourceType": "University courseware",
+    "publicationDate": "2020",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-rfc-9110",
+    "title": "RFC 9110: HTTP Semantics",
+    "publisher": "IETF / RFC Editor",
+    "url": "https://www.rfc-editor.org/info/rfc9110/",
+    "tier": "A",
+    "sourceType": "Technical standard",
+    "publicationDate": "2022-06",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-rfc-9293",
+    "title": "RFC 9293: Transmission Control Protocol (TCP)",
+    "publisher": "IETF / RFC Editor",
+    "url": "https://www.rfc-editor.org/info/rfc9293/",
+    "tier": "A",
+    "sourceType": "Technical standard",
+    "publicationDate": "2022-08",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-nist-ai-rmf",
+    "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+    "publisher": "NIST",
+    "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10",
+    "tier": "A",
+    "sourceType": "Institutional framework",
+    "publicationDate": "2023-01-26",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-mdn-http",
+    "title": "Overview of HTTP",
+    "publisher": "MDN Web Docs / Mozilla",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+    "tier": "B",
+    "sourceType": "Reference documentation",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-postgres-docs",
+    "title": "PostgreSQL Official Documentation",
+    "publisher": "PostgreSQL Global Development Group",
+    "url": "https://www.postgresql.org/docs/current/index.html",
+    "tier": "A",
+    "sourceType": "Official documentation",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-linux-kernel-docs",
+    "title": "The Linux Kernel Documentation",
+    "publisher": "kernel.org",
+    "url": "https://docs.kernel.org/",
+    "tier": "A",
+    "sourceType": "Official documentation",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-sep-ai",
+    "title": "Artificial Intelligence",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/artificial-intelligence/",
+    "tier": "B",
+    "sourceType": "Peer-reviewed encyclopedia",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-sep-logic-classical",
+    "title": "Classical Logic",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/logic-classical/",
+    "tier": "B",
+    "sourceType": "Peer-reviewed encyclopedia",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-sep-bayes",
+    "title": "Bayes' Theorem",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/bayes-theorem/",
+    "tier": "B",
+    "sourceType": "Peer-reviewed encyclopedia",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-sep-ethics-ai",
+    "title": "Ethics of Artificial Intelligence and Robotics",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/ethics-ai/",
+    "tier": "B",
+    "sourceType": "Peer-reviewed encyclopedia",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-sep-epistemology-ai",
+    "title": "Epistemology of Artificial Intelligence",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/epistemology-ai/",
+    "tier": "B",
+    "sourceType": "Peer-reviewed encyclopedia",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-nist-gps-relativity",
+    "title": "Putting Einstein to the Test With the World's Most Accurate Clocks",
+    "publisher": "NIST",
+    "url": "https://www.nist.gov/blogs/taking-measure/putting-einstein-test-worlds-most-accurate-clocks",
+    "tier": "B",
+    "sourceType": "Institutional science article",
+    "publicationDate": "2026-02-25",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-nih-gps-relativity",
+    "title": "Relativity in the Global Positioning System",
+    "publisher": "National Library of Medicine / PMC (Living Reviews in Relativity)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/",
+    "tier": "A",
+    "sourceType": "Peer-reviewed review",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-w3c-wcag22",
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+    "publisher": "W3C",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "tier": "A",
+    "sourceType": "Technical standard",
+    "publicationDate": "2024-12-12",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-mit-1801",
+    "title": "MIT 18.01SC: Single Variable Calculus",
+    "publisher": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "tier": "B",
+    "sourceType": "University courseware",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-nist-double-slit",
+    "title": "Time-resolved double-slit interference pattern measurement of entangled photons",
+    "publisher": "NIST",
+    "url": "https://www.nist.gov/publications/time-resolved-double-slit-interference-pattern-measurement-entangled-photons",
+    "tier": "A",
+    "sourceType": "Peer-reviewed publication",
+    "publicationDate": "2014-04-28",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-nhgri-dna-1953",
+    "title": "1953: DNA Double Helix",
+    "publisher": "National Human Genome Research Institute (NIH)",
+    "url": "https://www.genome.gov/25520255/online-education-kit-1953-dna-double-helix",
+    "tier": "A",
+    "sourceType": "Institutional reference",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-britannica-origin-1859",
+    "title": "On the Origin of Species",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Origin-of-Species",
+    "tier": "B",
+    "sourceType": "Reference encyclopedia",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-nasa-greenhouse",
+    "title": "What Is the Greenhouse Effect?",
+    "publisher": "NASA Science",
+    "url": "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/",
+    "tier": "A",
+    "sourceType": "Institutional science guide",
+    "publicationDate": "2024-10-23",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-usgs-plate-tectonics",
+    "title": "This Dynamic Earth: The Story of Plate Tectonics",
+    "publisher": "U.S. Geological Survey (USGS)",
+    "url": "https://pubs.usgs.gov/gip/dynamic/dynamic.html",
+    "tier": "A",
+    "sourceType": "Institutional geology reference",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-imf-supply-demand",
+    "title": "Supply and Demand: Why Markets Tick",
+    "publisher": "International Monetary Fund (IMF)",
+    "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/supply-and-demand",
+    "tier": "A",
+    "sourceType": "Institutional economics primer",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-stlouisfed-sd",
+    "title": "The Science of Supply and Demand",
+    "publisher": "Federal Reserve Bank of St. Louis",
+    "url": "https://www.stlouisfed.org/publications/page-one-economics/2021/03/01/the-science-of-supply-and-demand",
+    "tier": "A",
+    "sourceType": "Institutional publication",
+    "publicationDate": "2021-03-01",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-sep-game-theory",
+    "title": "Game Theory",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/game-theory/",
+    "tier": "B",
+    "sourceType": "Peer-reviewed encyclopedia",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-britannica-harmonic",
+    "title": "Harmonic Series (Music)",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/art/harmonic-series-music",
+    "tier": "B",
+    "sourceType": "Reference encyclopedia",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-tversky-kahneman-1974",
+    "title": "Judgment under Uncertainty: Heuristics and Biases (1974)",
+    "publisher": "Science (archived at MIT)",
+    "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Tversky_Kahneman_Heuristics_and_Biases.pdf",
+    "tier": "A",
+    "sourceType": "Peer-reviewed paper",
+    "publicationDate": "1974",
+    "accessedAt": "2026-12-29"
+  },
+  {
+    "id": "src-loc-gutenberg",
+    "title": "The Gutenberg Bible",
+    "publisher": "Library of Congress",
+    "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+    "tier": "A",
+    "sourceType": "Institutional archive",
+    "accessedAt": "2026-12-29"
+  }
+]

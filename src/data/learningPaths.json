@@ -1,0 +1,115 @@
+[
+  {
+    "id": "path-understanding-ai",
+    "slug": "understanding-ai",
+    "title": "Understanding Artificial Intelligence",
+    "summary": "A guided progression from formal logic and probability to neural networks, backpropagation, transformers, modern language models, and responsible AI evaluation.",
+    "objectives": [
+      "Distinguish rule-based symbolic AI from data-driven machine learning.",
+      "Understand how backpropagation trains layered neural networks using gradients.",
+      "Explain why self-attention made Transformer-based language models scalable.",
+      "Evaluate when and why AI outputs require verification and governance."
+    ],
+    "prerequisites": [
+      "Curiosity and basic comfort reading diagrams or everyday math analogies",
+      "No programming experience required"
+    ],
+    "conceptIds": [
+      "formal-logic",
+      "bayes-theorem",
+      "artificial-intelligence",
+      "machine-learning",
+      "neural-networks",
+      "backpropagation",
+      "transformer-architecture",
+      "large-language-models",
+      "ai-ethics-and-epistemology"
+    ],
+    "difficulty": "beginner",
+    "estimatedMinutes": 55,
+    "sources": [
+      "src-turing-1950",
+      "src-rumelhart-1986",
+      "src-vaswani-2017",
+      "src-brown-gpt3-2020",
+      "src-nist-ai-rmf"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "path-computing-and-internet",
+    "slug": "foundations-of-computing-and-the-web",
+    "title": "Foundations of Computing & the Web",
+    "summary": "Trace how two-state Boolean switches scale upward into universal computers, operating systems, databases, packet-switched internet protocols, and encrypted web applications.",
+    "objectives": [
+      "Connect abstract Boolean logic and Turing machines to physical software.",
+      "See how algorithms, data structures, operating systems, and databases fit together.",
+      "Follow a single HTTPS request through DNS, IP, TCP, TLS, and HTTP."
+    ],
+    "prerequisites": [
+      "No prior computer science background required"
+    ],
+    "conceptIds": [
+      "binary-and-boolean-logic",
+      "turing-machine",
+      "algorithms",
+      "data-structures",
+      "operating-systems",
+      "relational-databases",
+      "internet-protocol",
+      "transmission-control-protocol",
+      "domain-name-system",
+      "public-key-cryptography",
+      "transport-layer-security",
+      "http-and-the-web"
+    ],
+    "difficulty": "beginner",
+    "estimatedMinutes": 75,
+    "sources": [
+      "src-shannon-1938",
+      "src-turing-1936",
+      "src-rfc-791",
+      "src-rfc-9293",
+      "src-rfc-8446",
+      "src-rfc-9110"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "path-science-and-systems",
+    "slug": "how-complex-systems-work",
+    "title": "How Complex Systems Work",
+    "summary": "Connect ideas across Earth science, biology, calculus, economics, music, and human judgment to see recurring patterns of information, waves, equilibrium, and adaptation.",
+    "objectives": [
+      "See how information and hereditary coding connect DNA to Shannon entropy.",
+      "Compare equilibria in competitive markets, game theory, and evolution.",
+      "Understand how human heuristics diverge from formal Bayesian reasoning."
+    ],
+    "prerequisites": [
+      "No prior specialist background required"
+    ],
+    "conceptIds": [
+      "calculus",
+      "harmonic-series-music",
+      "quantum-wave-particle-duality",
+      "dna-double-helix",
+      "evolution-by-natural-selection",
+      "plate-tectonics",
+      "greenhouse-effect",
+      "supply-and-demand",
+      "game-theory",
+      "bayes-theorem",
+      "cognitive-biases"
+    ],
+    "difficulty": "beginner",
+    "estimatedMinutes": 65,
+    "sources": [
+      "src-mit-1801",
+      "src-nhgri-dna-1953",
+      "src-nasa-greenhouse",
+      "src-imf-supply-demand",
+      "src-tversky-kahneman-1974"
+    ],
+    "status": "published"
+  }
+]

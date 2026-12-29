@@ -1,0 +1,665 @@
+[
+  {
+    "id": "rel-binary-developed-from-formal-logic",
+    "sourceConceptId": "binary-and-boolean-logic",
+    "targetConceptId": "formal-logic",
+    "type": "developed-from",
+    "explanation": "Claude Shannon's 1938 thesis applied George Boole's symbolic formal logic (1854) directly to physical switching circuits, turning true/false operations into hardware gates.",
+    "sources": [
+      "src-boole-1854",
+      "src-shannon-1938"
+    ],
+    "status": "published",
+    "featured": true
+  },
+  {
+    "id": "rel-turing-depends-on-binary",
+    "sourceConceptId": "turing-machine",
+    "targetConceptId": "binary-and-boolean-logic",
+    "type": "depends-on",
+    "explanation": "While a Turing machine can use any finite alphabet, discrete two-symbol encoding lets digital hardware faithfully implement universal computation.",
+    "sources": [
+      "src-turing-1936",
+      "src-shannon-1938"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-turing-developed-from-formal-logic",
+    "sourceConceptId": "turing-machine",
+    "targetConceptId": "formal-logic",
+    "type": "developed-from",
+    "explanation": "Turing formulated his abstract computing machine specifically to resolve Hilbert's Entscheidungsproblem from formal mathematical logic.",
+    "sources": [
+      "src-turing-1936",
+      "src-sep-logic-classical"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-algorithms-depends-on-turing",
+    "sourceConceptId": "algorithms",
+    "targetConceptId": "turing-machine",
+    "type": "depends-on",
+    "explanation": "Turing machines formalize what counts as an effective, finite algorithmic procedure and establish which problems cannot be decided by any algorithm.",
+    "sources": [
+      "src-turing-1936",
+      "src-mit-6006-2020"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-data-structures-applied-in-algorithms",
+    "sourceConceptId": "data-structures",
+    "targetConceptId": "algorithms",
+    "type": "applied-in",
+    "explanation": "Efficient algorithms rely on matching data structures—such as hash tables, trees, heaps, and graphs—to keep lookup and update costs bounded.",
+    "sources": [
+      "src-mit-6006-2020"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-os-depends-on-binary",
+    "sourceConceptId": "operating-systems",
+    "targetConceptId": "binary-and-boolean-logic",
+    "type": "depends-on",
+    "explanation": "Operating system kernels execute directly as binary machine instructions manipulating registers, flags, and hardware interrupts.",
+    "sources": [
+      "src-ostep-2018",
+      "src-linux-kernel-docs"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-os-depends-on-data-structures",
+    "sourceConceptId": "operating-systems",
+    "targetConceptId": "data-structures",
+    "type": "depends-on",
+    "explanation": "Kernels use run queues, page tables, B-trees, and hash maps internally to schedule processes, translate virtual memory, and index filesystems.",
+    "sources": [
+      "src-ostep-2018",
+      "src-linux-kernel-docs"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-db-depends-on-data-structures",
+    "sourceConceptId": "relational-databases",
+    "targetConceptId": "data-structures",
+    "type": "depends-on",
+    "explanation": "Relational database engines rely on disk-friendly indexes such as B-trees and hash indexes to execute queries rapidly without scanning every row.",
+    "sources": [
+      "src-postgres-docs",
+      "src-mit-6006-2020"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-db-depends-on-algorithms",
+    "sourceConceptId": "relational-databases",
+    "targetConceptId": "algorithms",
+    "type": "depends-on",
+    "explanation": "Query planners use sorting, join algorithms, and cost-estimation heuristics to turn declarative SQL queries into fast execution plans.",
+    "sources": [
+      "src-postgres-docs",
+      "src-codd-1970"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-db-depends-on-os",
+    "sourceConceptId": "relational-databases",
+    "targetConceptId": "operating-systems",
+    "type": "depends-on",
+    "explanation": "Databases rely on operating system file descriptors, memory caching, locking, and fsync durability guarantees to persist committed transactions safely.",
+    "sources": [
+      "src-ostep-2018",
+      "src-postgres-docs"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-db-applied-in-web",
+    "sourceConceptId": "relational-databases",
+    "targetConceptId": "http-and-the-web",
+    "type": "applied-in",
+    "explanation": "Most dynamic web applications serve HTTP API responses backed by relational databases that store users, catalog items, and transactional records.",
+    "sources": [
+      "src-postgres-docs",
+      "src-rfc-9110"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-info-theory-shares-bits-binary",
+    "sourceConceptId": "information-theory",
+    "targetConceptId": "binary-and-boolean-logic",
+    "type": "shares-principle-with",
+    "explanation": "Both fields use the binary unit (bit) as their atomic building block: logic treats bits as truth values, while information theory treats them as measurable reductions in uncertainty.",
+    "sources": [
+      "src-shannon-1938",
+      "src-shannon-1948"
+    ],
+    "status": "published",
+    "featured": true
+  },
+  {
+    "id": "rel-ip-relates-to-info-theory",
+    "sourceConceptId": "internet-protocol",
+    "targetConceptId": "information-theory",
+    "type": "related-to",
+    "explanation": "Physical links beneath IP operate within Shannon's channel-capacity bounds, using coding and error detection to deliver packets over noisy media.",
+    "sources": [
+      "src-shannon-1948",
+      "src-rfc-791"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-tcp-depends-on-ip",
+    "sourceConceptId": "transmission-control-protocol",
+    "targetConceptId": "internet-protocol",
+    "type": "depends-on",
+    "explanation": "TCP runs directly on top of IP's connectionless packet delivery, adding sequence numbers, acknowledgments, retransmission, and congestion control.",
+    "sources": [
+      "src-rfc-9293",
+      "src-rfc-791"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-dns-applied-in-ip",
+    "sourceConceptId": "domain-name-system",
+    "targetConceptId": "internet-protocol",
+    "type": "applied-in",
+    "explanation": "DNS maps human-readable domain names into IPv4 and IPv6 addresses so applications can locate hosts across IP networks.",
+    "sources": [
+      "src-rfc-1035",
+      "src-rfc-791"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-http-depends-on-tcp",
+    "sourceConceptId": "http-and-the-web",
+    "targetConceptId": "transmission-control-protocol",
+    "type": "depends-on",
+    "explanation": "HTTP/1.1 and HTTP/2 rely on TCP's reliable, ordered byte stream (while HTTP/3 runs over QUIC/UDP) to deliver intact hypermedia messages.",
+    "sources": [
+      "src-rfc-9110",
+      "src-rfc-9293"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-http-depends-on-dns",
+    "sourceConceptId": "http-and-the-web",
+    "targetConceptId": "domain-name-system",
+    "type": "depends-on",
+    "explanation": "Before sending an HTTP request to a hostname, browsers resolve that domain name through DNS to discover the origin server's IP address.",
+    "sources": [
+      "src-rfc-9110",
+      "src-rfc-1035"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-http-depends-on-tls",
+    "sourceConceptId": "http-and-the-web",
+    "targetConceptId": "transport-layer-security",
+    "type": "depends-on",
+    "explanation": "HTTPS wraps HTTP semantics inside a TLS connection to guarantee server authentication, confidentiality, and tamper resistance.",
+    "sources": [
+      "src-rfc-9110",
+      "src-rfc-8446"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-http-developed-from-birth-of-web",
+    "sourceConceptId": "http-and-the-web",
+    "targetConceptId": "birth-of-the-web",
+    "type": "developed-from",
+    "explanation": "Modern HTTP semantics (RFC 9110) evolved directly from Tim Berners-Lee's 1989–1991 CERN World Wide Web proposal and open release.",
+    "sources": [
+      "src-berners-lee-1989",
+      "src-cern-web-history",
+      "src-rfc-9110"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-tls-depends-on-pkc",
+    "sourceConceptId": "transport-layer-security",
+    "targetConceptId": "public-key-cryptography",
+    "type": "depends-on",
+    "explanation": "TLS 1.3 relies on asymmetric cryptography for certificate verification and ephemeral Diffie-Hellman key agreement before switching to symmetric encryption.",
+    "sources": [
+      "src-rfc-8446",
+      "src-diffie-hellman-1976",
+      "src-rsa-1978"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-tls-depends-on-tcp",
+    "sourceConceptId": "transport-layer-security",
+    "targetConceptId": "transmission-control-protocol",
+    "type": "depends-on",
+    "explanation": "Standard TLS operates over a reliable, ordered transport stream such as TCP to protect handshake framing and record decryption.",
+    "sources": [
+      "src-rfc-8446",
+      "src-rfc-9293"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-pkc-relates-to-info-theory",
+    "sourceConceptId": "public-key-cryptography",
+    "targetConceptId": "information-theory",
+    "type": "related-to",
+    "explanation": "Modern cryptography pairs information-theoretic notions of entropy and randomness with computational hardness assumptions to protect keys and messages.",
+    "sources": [
+      "src-shannon-1948",
+      "src-diffie-hellman-1976"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-gps-applied-in-networks",
+    "sourceConceptId": "relativity-and-gps",
+    "targetConceptId": "internet-protocol",
+    "type": "applied-in",
+    "explanation": "Relativity-corrected GPS atomic clock signals provide high-precision global timing references widely used to synchronize network and telecommunications infrastructure.",
+    "sources": [
+      "src-nist-gps-relativity",
+      "src-nih-gps-relativity"
+    ],
+    "status": "published",
+    "featured": true
+  },
+  {
+    "id": "rel-ai-influenced-by-turing",
+    "sourceConceptId": "artificial-intelligence",
+    "targetConceptId": "turing-machine",
+    "type": "influences",
+    "explanation": "Alan Turing's 1936 model of universal computation and 1950 'Computing Machinery and Intelligence' essay deeply shaped how AI defines intelligent machine behavior.",
+    "sources": [
+      "src-turing-1936",
+      "src-turing-1950",
+      "src-sep-ai"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-ai-developed-from-formal-logic",
+    "sourceConceptId": "artificial-intelligence",
+    "targetConceptId": "formal-logic",
+    "type": "developed-from",
+    "explanation": "Early symbolic AI grew directly out of mathematical and philosophical logic, representing knowledge declaratively and deriving conclusions via formal inference.",
+    "sources": [
+      "src-sep-ai",
+      "src-sep-logic-classical"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-ml-type-of-ai",
+    "sourceConceptId": "machine-learning",
+    "targetConceptId": "artificial-intelligence",
+    "type": "is-a-type-of",
+    "explanation": "Machine learning is the data-driven subfield of AI focused on algorithms that infer predictive patterns from examples rather than explicit hand-coded rules.",
+    "sources": [
+      "src-goodfellow-dl-2016",
+      "src-sep-ai"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-ml-contrasts-with-algorithms",
+    "sourceConceptId": "machine-learning",
+    "targetConceptId": "algorithms",
+    "type": "contrasts-with",
+    "explanation": "Traditional deterministic algorithms encode explicit problem-solving rules directly; machine learning algorithms optimize model parameters from data to discover decision rules indirectly.",
+    "sources": [
+      "src-goodfellow-dl-2016",
+      "src-mit-6006-2020"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-ml-depends-on-bayes",
+    "sourceConceptId": "machine-learning",
+    "targetConceptId": "bayes-theorem",
+    "type": "depends-on",
+    "explanation": "Probabilistic machine learning uses Bayes' theorem to update beliefs about model parameters and class probabilities as new training data is observed.",
+    "sources": [
+      "src-sep-bayes",
+      "src-goodfellow-dl-2016"
+    ],
+    "status": "published",
+    "featured": true
+  },
+  {
+    "id": "rel-nn-type-of-ml",
+    "sourceConceptId": "neural-networks",
+    "targetConceptId": "machine-learning",
+    "type": "is-a-type-of",
+    "explanation": "Artificial neural networks are a parametric family of machine learning models that learn hierarchical representations through layered nonlinear transformations.",
+    "sources": [
+      "src-goodfellow-dl-2016",
+      "src-mcculloch-pitts-1943"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-backprop-applied-in-nn",
+    "sourceConceptId": "backpropagation",
+    "targetConceptId": "neural-networks",
+    "type": "applied-in",
+    "explanation": "Backpropagation efficiently computes error gradients across all layers of a neural network so gradient descent can adjust millions or billions of weights.",
+    "sources": [
+      "src-rumelhart-1986",
+      "src-goodfellow-dl-2016"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-transformer-type-of-nn",
+    "sourceConceptId": "transformer-architecture",
+    "targetConceptId": "neural-networks",
+    "type": "is-a-type-of",
+    "explanation": "The Transformer is a deep neural network architecture replacing recurrence with stacked multi-head self-attention, residual paths, and feedforward layers.",
+    "sources": [
+      "src-vaswani-2017",
+      "src-he-resnet-2015"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-transformer-depends-on-backprop",
+    "sourceConceptId": "transformer-architecture",
+    "targetConceptId": "backpropagation",
+    "type": "depends-on",
+    "explanation": "Transformers are trained end-to-end with reverse-mode automatic differentiation (backpropagation) through attention weights and feedforward blocks.",
+    "sources": [
+      "src-vaswani-2017",
+      "src-rumelhart-1986"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-llm-developed-from-transformer",
+    "sourceConceptId": "large-language-models",
+    "targetConceptId": "transformer-architecture",
+    "type": "developed-from",
+    "explanation": "Modern large language models scale the decoder-only Transformer architecture to billions of parameters trained on massive text corpora.",
+    "sources": [
+      "src-brown-gpt3-2020",
+      "src-vaswani-2017"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-llm-depends-on-info-theory",
+    "sourceConceptId": "large-language-models",
+    "targetConceptId": "information-theory",
+    "type": "depends-on",
+    "explanation": "LLMs are pretrained by minimizing cross-entropy loss—a direct information-theoretic measure of surprise between predicted token distributions and observed text.",
+    "sources": [
+      "src-shannon-1948",
+      "src-brown-gpt3-2020"
+    ],
+    "status": "published",
+    "featured": true
+  },
+  {
+    "id": "rel-ai-ethics-applied-in-ai",
+    "sourceConceptId": "ai-ethics-and-epistemology",
+    "targetConceptId": "artificial-intelligence",
+    "type": "applied-in",
+    "explanation": "Ethical and epistemological frameworks guide how AI systems are evaluated for bias, opacity, safety, accountability, and justified human trust.",
+    "sources": [
+      "src-sep-ethics-ai",
+      "src-sep-epistemology-ai",
+      "src-nist-ai-rmf"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-ai-ethics-applied-in-llm",
+    "sourceConceptId": "ai-ethics-and-epistemology",
+    "targetConceptId": "large-language-models",
+    "type": "applied-in",
+    "explanation": "LLM deployment requires grounding, provenance verification, and risk management to mitigate hallucination, bias, and misplaced confidence.",
+    "sources": [
+      "src-nist-ai-rmf",
+      "src-sep-epistemology-ai"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-working-memory-relates-info-theory",
+    "sourceConceptId": "working-memory-limits",
+    "targetConceptId": "information-theory",
+    "type": "related-to",
+    "explanation": "George Miller's 1956 paper drew directly on Shannon's bit measure to distinguish raw information capacity from human chunk-based immediate memory limits.",
+    "sources": [
+      "src-miller-1956",
+      "src-shannon-1948"
+    ],
+    "status": "published",
+    "featured": true
+  },
+  {
+    "id": "rel-nn-relates-to-working-memory",
+    "sourceConceptId": "neural-networks",
+    "targetConceptId": "working-memory-limits",
+    "type": "contrasts-with",
+    "explanation": "Human working memory holds only a handful of meaningful chunks in active focus, whereas artificial neural architectures like Transformers explicitly hold thousands of tokens inside fixed attention windows—a useful contrast, not an equivalence.",
+    "sources": [
+      "src-miller-1956",
+      "src-miller-retrospect-2015",
+      "src-vaswani-2017"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-backprop-depends-on-calculus",
+    "sourceConceptId": "backpropagation",
+    "targetConceptId": "calculus",
+    "type": "depends-on",
+    "explanation": "Backpropagation applies the chain rule of differential calculus in reverse across computational graphs to compute exact parameter gradients.",
+    "sources": [
+      "src-rumelhart-1986",
+      "src-mit-1801"
+    ],
+    "status": "published",
+    "featured": true
+  },
+  {
+    "id": "rel-calculus-applied-in-economics",
+    "sourceConceptId": "calculus",
+    "targetConceptId": "supply-and-demand",
+    "type": "applied-in",
+    "explanation": "Economists use derivatives to analyze marginal cost, marginal utility, and price elasticity along supply and demand curves.",
+    "sources": [
+      "src-mit-1801",
+      "src-imf-supply-demand"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-quantum-shares-harmonic-waves",
+    "sourceConceptId": "quantum-wave-particle-duality",
+    "targetConceptId": "harmonic-series-music",
+    "type": "shares-principle-with",
+    "explanation": "Both systems obey standing-wave interference mathematics: discrete musical overtones on a string and quantized wave patterns share underlying harmonic wave principles.",
+    "sources": [
+      "src-nist-double-slit",
+      "src-britannica-harmonic"
+    ],
+    "status": "published",
+    "featured": true
+  },
+  {
+    "id": "rel-quantum-relates-relativity",
+    "sourceConceptId": "quantum-wave-particle-duality",
+    "targetConceptId": "relativity-and-gps",
+    "type": "related-to",
+    "explanation": "Atomic clocks aboard GPS satellites rely on quantized atomic energy transitions while operating within corrections dictated by Einstein's relativity.",
+    "sources": [
+      "src-nist-double-slit",
+      "src-nist-gps-relativity"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-dna-relates-info-theory",
+    "sourceConceptId": "dna-double-helix",
+    "targetConceptId": "information-theory",
+    "type": "shares-principle-with",
+    "explanation": "DNA encodes hereditary instructions in a discrete four-symbol alphabet (A, T, C, G), allowing genetic sequences to be analyzed using information-theoretic concepts like entropy and redundancy.",
+    "sources": [
+      "src-nhgri-dna-1953",
+      "src-shannon-1948"
+    ],
+    "status": "published",
+    "featured": true
+  },
+  {
+    "id": "rel-evolution-depends-on-dna",
+    "sourceConceptId": "evolution-by-natural-selection",
+    "targetConceptId": "dna-double-helix",
+    "type": "depends-on",
+    "explanation": "DNA provides the heritable molecular code through which beneficial and neutral variations pass from parents to offspring across generations.",
+    "sources": [
+      "src-nhgri-dna-1953",
+      "src-britannica-origin-1859"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-evolution-shares-game-theory",
+    "sourceConceptId": "evolution-by-natural-selection",
+    "targetConceptId": "game-theory",
+    "type": "shares-principle-with",
+    "explanation": "When an organism's reproductive success depends on other organisms' behaviors, evolutionary biology uses game-theoretic equilibria to analyze cooperation and competition.",
+    "sources": [
+      "src-britannica-origin-1859",
+      "src-sep-game-theory"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-evolution-influences-ml",
+    "sourceConceptId": "evolution-by-natural-selection",
+    "targetConceptId": "machine-learning",
+    "type": "influences",
+    "explanation": "Natural selection inspired evolutionary and genetic optimization heuristics in computing, though statistical gradient-based methods differ fundamentally from biological evolution.",
+    "sources": [
+      "src-britannica-origin-1859",
+      "src-goodfellow-dl-2016"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-plate-tectonics-relates-greenhouse",
+    "sourceConceptId": "plate-tectonics",
+    "targetConceptId": "greenhouse-effect",
+    "type": "influences",
+    "explanation": "Over millions of years, volcanic outgassing and mountain weathering driven by plate tectonics help regulate atmospheric carbon dioxide and long-term climate.",
+    "sources": [
+      "src-usgs-plate-tectonics",
+      "src-nasa-greenhouse"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-plate-tectonics-influences-evolution",
+    "sourceConceptId": "plate-tectonics",
+    "targetConceptId": "evolution-by-natural-selection",
+    "type": "influences",
+    "explanation": "Continental separation and mountain uplift isolate habitats and shift climates, shaping speciation and biogeographic diversity.",
+    "sources": [
+      "src-usgs-plate-tectonics",
+      "src-britannica-origin-1859"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-supply-demand-relates-game-theory",
+    "sourceConceptId": "supply-and-demand",
+    "targetConceptId": "game-theory",
+    "type": "related-to",
+    "explanation": "While competitive supply-and-demand assumes price-taking participants, imperfect markets with few firms use game theory to analyze strategic pricing and bargaining.",
+    "sources": [
+      "src-imf-supply-demand",
+      "src-sep-game-theory"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-biases-contrast-bayes",
+    "sourceConceptId": "cognitive-biases",
+    "targetConceptId": "bayes-theorem",
+    "type": "contrasts-with",
+    "explanation": "Tversky and Kahneman demonstrated that human heuristics systematically depart from Bayes' theorem—for instance by neglecting prior base rates under uncertainty.",
+    "sources": [
+      "src-tversky-kahneman-1974",
+      "src-sep-bayes"
+    ],
+    "status": "published",
+    "featured": true
+  },
+  {
+    "id": "rel-biases-influence-markets",
+    "sourceConceptId": "cognitive-biases",
+    "targetConceptId": "supply-and-demand",
+    "type": "influences",
+    "explanation": "Anchoring and availability heuristics influence real-world buyer and investor expectations, causing markets to deviate from idealized rational-choice models.",
+    "sources": [
+      "src-tversky-kahneman-1974",
+      "src-imf-supply-demand"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-biases-relates-working-memory",
+    "sourceConceptId": "cognitive-biases",
+    "targetConceptId": "working-memory-limits",
+    "type": "related-to",
+    "explanation": "Bounded human memory and attention motivate quick mental heuristics rather than exhaustive calculation of every statistical alternative.",
+    "sources": [
+      "src-tversky-kahneman-1974",
+      "src-miller-1956"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-game-theory-applied-in-ai",
+    "sourceConceptId": "game-theory",
+    "targetConceptId": "artificial-intelligence",
+    "type": "applied-in",
+    "explanation": "Multi-agent AI, reinforcement learning, and algorithmic mechanism design apply game theory to model interacting autonomous agents.",
+    "sources": [
+      "src-sep-game-theory",
+      "src-sep-ai"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rel-web-shares-principle-press",
+    "sourceConceptId": "birth-of-the-web",
+    "targetConceptId": "printing-press",
+    "type": "shares-principle-with",
+    "explanation": "Both the printing press (15th c.) and the open World Wide Web (1989–1993) drastically lowered the cost of reproducing and distributing knowledge globally.",
+    "sources": [
+      "src-loc-gutenberg",
+      "src-cern-web-history"
+    ],
+    "status": "published",
+    "featured": true
+  }
+]

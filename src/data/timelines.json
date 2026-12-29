@@ -1,0 +1,361 @@
+[
+  {
+    "id": "timeline-computing-and-ai",
+    "slug": "history-of-computing-and-ai",
+    "title": "History of Computing & Artificial Intelligence",
+    "introduction": "Key primary-source milestones tracing symbolic logic, theoretical computing, digital communications, networking standards, the open Web, and modern neural architectures. Each entry distinguishes publication dates, technical standards, and historical events.",
+    "entries": [
+      {
+        "id": "tl-1854-boole",
+        "title": "George Boole publishes An Investigation of the Laws of Thought",
+        "dateLabel": "1854",
+        "sortYear": 1854,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "Boole formalized algebraic rules for symbolic logic, establishing operations later mapped directly to electronic switching circuits.",
+        "linkedConceptIds": [
+          "formal-logic",
+          "binary-and-boolean-logic"
+        ],
+        "sources": [
+          "src-boole-1854"
+        ]
+      },
+      {
+        "id": "tl-1936-turing",
+        "title": "Alan Turing publishes On Computable Numbers",
+        "dateLabel": "November 1936",
+        "sortYear": 1936,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "Turing introduced the abstract universal computing machine and proved that some mathematical decision problems cannot be solved by any general algorithm.",
+        "linkedConceptIds": [
+          "turing-machine",
+          "algorithms"
+        ],
+        "sources": [
+          "src-turing-1936"
+        ]
+      },
+      {
+        "id": "tl-1938-shannon",
+        "title": "Claude Shannon links Boolean algebra to switching circuits",
+        "dateLabel": "1938",
+        "sortYear": 1938,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "In his MIT master's thesis, Shannon showed how electrical relays and switches implement Boolean logic operations systematically.",
+        "linkedConceptIds": [
+          "binary-and-boolean-logic"
+        ],
+        "sources": [
+          "src-shannon-1938"
+        ]
+      },
+      {
+        "id": "tl-1943-mcculloch-pitts",
+        "title": "McCulloch & Pitts propose formal logical neurons",
+        "dateLabel": "1943",
+        "sortYear": 1943,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "Their paper in the Bulletin of Mathematical Biophysics modeled nervous activity as networks of simple threshold units capable of logical operations.",
+        "linkedConceptIds": [
+          "neural-networks"
+        ],
+        "sources": [
+          "src-mcculloch-pitts-1943"
+        ]
+      },
+      {
+        "id": "tl-1948-shannon",
+        "title": "Shannon founds mathematical information theory",
+        "dateLabel": "July–October 1948",
+        "sortYear": 1948,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "A Mathematical Theory of Communication introduced entropy, bits as information measure, and fundamental limits on compression and noisy channel capacity.",
+        "linkedConceptIds": [
+          "information-theory"
+        ],
+        "sources": [
+          "src-shannon-1948"
+        ]
+      },
+      {
+        "id": "tl-1950-turing",
+        "title": "Computing Machinery and Intelligence appears in Mind",
+        "dateLabel": "October 1950",
+        "sortYear": 1950,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "Alan Turing replaced the ambiguous question 'Can machines think?' with the operational imitation game, framing decades of AI research and debate.",
+        "linkedConceptIds": [
+          "artificial-intelligence"
+        ],
+        "sources": [
+          "src-turing-1950"
+        ]
+      },
+      {
+        "id": "tl-1956-miller",
+        "title": "George Miller publishes The Magical Number Seven, Plus or Minus Two",
+        "dateLabel": "1956",
+        "sortYear": 1956,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "Connecting information theory to cognition, Miller highlighted human immediate memory limits and how chunking expands effective recall.",
+        "linkedConceptIds": [
+          "working-memory-limits",
+          "information-theory"
+        ],
+        "sources": [
+          "src-miller-1956"
+        ]
+      },
+      {
+        "id": "tl-1970-codd",
+        "title": "Edgar Codd introduces the relational database model",
+        "dateLabel": "June 1970",
+        "sortYear": 1970,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "Codd's Communications of the ACM paper separated logical table representations from physical storage details, laying the groundwork for SQL and modern RDBMS.",
+        "linkedConceptIds": [
+          "relational-databases"
+        ],
+        "sources": [
+          "src-codd-1970"
+        ]
+      },
+      {
+        "id": "tl-1976-diffie-hellman",
+        "title": "Diffie & Hellman publish New Directions in Cryptography",
+        "dateLabel": "November 1976",
+        "sortYear": 1976,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "Public-key cryptography enabled two parties to agree on a shared secret over an insecure network without previously meeting in private.",
+        "linkedConceptIds": [
+          "public-key-cryptography"
+        ],
+        "sources": [
+          "src-diffie-hellman-1976"
+        ]
+      },
+      {
+        "id": "tl-1981-rfc791",
+        "title": "Internet Protocol (IPv4) standardized in RFC 791",
+        "dateLabel": "September 1981",
+        "sortYear": 1981,
+        "dateKind": "standard",
+        "dateConfidence": "exact",
+        "explanation": "RFC 791 defined the addressing and datagram forwarding format forming the network-layer backbone of the modern Internet.",
+        "linkedConceptIds": [
+          "internet-protocol"
+        ],
+        "sources": [
+          "src-rfc-791"
+        ]
+      },
+      {
+        "id": "tl-1986-backprop",
+        "title": "Rumelhart, Hinton & Williams popularize backpropagation",
+        "dateLabel": "October 1986",
+        "sortYear": 1986,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "Their Nature paper showed how reverse-mode error propagation trains hidden layers of neural networks to form internal representations.",
+        "linkedConceptIds": [
+          "backpropagation",
+          "neural-networks"
+        ],
+        "sources": [
+          "src-rumelhart-1986"
+        ]
+      },
+      {
+        "id": "tl-1987-dns",
+        "title": "Domain Name System specified in RFC 1035",
+        "dateLabel": "November 1987",
+        "sortYear": 1987,
+        "dateKind": "standard",
+        "dateConfidence": "exact",
+        "explanation": "Paul Mockapetris replaced flat host tables with the hierarchical, cached directory still resolving domain names today.",
+        "linkedConceptIds": [
+          "domain-name-system"
+        ],
+        "sources": [
+          "src-rfc-1035"
+        ]
+      },
+      {
+        "id": "tl-1989-web",
+        "title": "Tim Berners-Lee drafts the World Wide Web proposal at CERN",
+        "dateLabel": "March 1989",
+        "sortYear": 1989,
+        "dateKind": "event",
+        "dateConfidence": "exact",
+        "explanation": "Information Management: A Proposal outlined a decentralized hypertext system; CERN later placed the Web software into the public domain on 30 April 1993.",
+        "linkedConceptIds": [
+          "birth-of-the-web",
+          "http-and-the-web"
+        ],
+        "sources": [
+          "src-berners-lee-1989",
+          "src-cern-web-history"
+        ]
+      },
+      {
+        "id": "tl-2017-transformer",
+        "title": "Attention Is All You Need introduces the Transformer",
+        "dateLabel": "June 2017",
+        "sortYear": 2017,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "Vaswani et al. replaced recurrent sequence processing with parallel multi-head self-attention, reshaping NLP and large-scale deep learning.",
+        "linkedConceptIds": [
+          "transformer-architecture",
+          "neural-networks"
+        ],
+        "sources": [
+          "src-vaswani-2017"
+        ]
+      },
+      {
+        "id": "tl-2018-tls13",
+        "title": "TLS 1.3 published as RFC 8446",
+        "dateLabel": "August 2018",
+        "sortYear": 2018,
+        "dateKind": "standard",
+        "dateConfidence": "exact",
+        "explanation": "TLS 1.3 reduced handshake latency to one round trip, deprecated legacy weak ciphers, and mandated ephemeral forward secrecy.",
+        "linkedConceptIds": [
+          "transport-layer-security",
+          "public-key-cryptography"
+        ],
+        "sources": [
+          "src-rfc-8446"
+        ]
+      },
+      {
+        "id": "tl-2020-gpt3",
+        "title": "Few-shot learning demonstrated at scale with LLMs",
+        "dateLabel": "May 2020",
+        "sortYear": 2020,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "Brown et al. published Language Models are Few-Shot Learners (arXiv:2005.14165), showing large autoregressive Transformers adapting to tasks directly from text prompts.",
+        "linkedConceptIds": [
+          "large-language-models",
+          "transformer-architecture"
+        ],
+        "sources": [
+          "src-brown-gpt3-2020"
+        ]
+      },
+      {
+        "id": "tl-2023-nist-ai-rmf",
+        "title": "NIST publishes AI Risk Management Framework (AI RMF 1.0)",
+        "dateLabel": "January 2023",
+        "sortYear": 2023,
+        "dateKind": "standard",
+        "dateConfidence": "exact",
+        "explanation": "A voluntary institutional framework structuring trustworthy AI governance across Govern, Map, Measure, and Manage functions.",
+        "linkedConceptIds": [
+          "ai-ethics-and-epistemology",
+          "artificial-intelligence"
+        ],
+        "sources": [
+          "src-nist-ai-rmf"
+        ]
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "timeline-science-and-knowledge",
+    "slug": "history-of-science-and-knowledge",
+    "title": "Milestones in Science & Knowledge Sharing",
+    "introduction": "Cross-disciplinary turning points spanning print publishing, evolution, genetics, climate science, economics, and behavioral judgment.",
+    "entries": [
+      {
+        "id": "ts-1450-press",
+        "title": "Gutenberg prints with movable metal type in Mainz",
+        "dateLabel": "c. 1450s",
+        "sortYear": 1455,
+        "dateKind": "event",
+        "dateConfidence": "range",
+        "explanation": "Mechanized European book printing lowered copying costs dramatically and accelerated widespread distribution of scholarship.",
+        "linkedConceptIds": [
+          "printing-press"
+        ],
+        "sources": [
+          "src-loc-gutenberg"
+        ]
+      },
+      {
+        "id": "ts-1859-darwin",
+        "title": "Darwin publishes On the Origin of Species",
+        "dateLabel": "1859",
+        "sortYear": 1859,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "Introduced the theory of evolution by natural selection, unifying biological diversity under a natural mechanism.",
+        "linkedConceptIds": [
+          "evolution-by-natural-selection"
+        ],
+        "sources": [
+          "src-britannica-origin-1859"
+        ]
+      },
+      {
+        "id": "ts-1953-dna",
+        "title": "Double-helix structure of DNA described",
+        "dateLabel": "April 1953",
+        "sortYear": 1953,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "Watson and Crick proposed the antiparallel double helix building on Chargaff's ratios and X-ray diffraction by Rosalind Franklin and Maurice Wilkins.",
+        "linkedConceptIds": [
+          "dna-double-helix"
+        ],
+        "sources": [
+          "src-nhgri-dna-1953"
+        ]
+      },
+      {
+        "id": "ts-1974-kahneman",
+        "title": "Judgment under Uncertainty: Heuristics and Biases",
+        "dateLabel": "1974",
+        "sortYear": 1974,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "Tversky and Kahneman mapped availability, representativeness, and anchoring heuristics that cause predictable departures from probability rules.",
+        "linkedConceptIds": [
+          "cognitive-biases",
+          "bayes-theorem"
+        ],
+        "sources": [
+          "src-tversky-kahneman-1974"
+        ]
+      },
+      {
+        "id": "ts-2014-nist-slit",
+        "title": "Time-resolved entangled photon double-slit measurement",
+        "dateLabel": "April 2014",
+        "sortYear": 2014,
+        "dateKind": "publication",
+        "dateConfidence": "exact",
+        "explanation": "NIST researchers measured the dynamic buildup of single-photon wave-particle interference patterns.",
+        "linkedConceptIds": [
+          "quantum-wave-particle-duality"
+        ],
+        "sources": [
+          "src-nist-double-slit"
+        ]
+      }
+    ],
+    "status": "published"
+  }
+]

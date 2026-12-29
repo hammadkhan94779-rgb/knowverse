@@ -1,0 +1,1929 @@
+[
+  {
+    "id": "binary-and-boolean-logic",
+    "slug": "binary-and-boolean-logic",
+    "title": "Binary & Boolean Logic",
+    "domainId": "technology",
+    "subdomainId": "computing-foundations",
+    "summary": "The two-state number system and algebraic rules that let electronic circuits represent information and perform logical operations.",
+    "beginnerExplanation": "Inside a computer, every piece of text, sound, image, or instruction is ultimately stored as patterns of two states—written as 0 and 1. Using simple logical rules like AND, OR, and NOT, tiny electronic switches can combine these two states to make decisions and do arithmetic.",
+    "detailedExplanation": "George Boole formalized an algebra of logic in his 1854 treatise An Investigation of the Laws of Thought, treating true and false propositions as symbolic quantities manipulated by algebraic operations. In 1938, Claude Shannon's MIT master's thesis demonstrated that relay and switching circuits satisfy the same Boolean algebra: switches in series implement logical conjunction (AND), switches in parallel implement disjunction (OR), and inverted contacts implement negation (NOT). Modern integrated circuits replace mechanical relays with billions of transistors, yet the underlying abstraction—combinational and sequential logic built from binary states—remains unchanged.",
+    "howItWorks": "Physical voltage bands are mapped to discrete logical levels (0 for low, 1 for high), giving circuits strong noise tolerance. Logic gates combine these levels into truth-table outputs. Connecting gates into adders enables arithmetic; adding feedback loops creates latches and flip-flops that store state in registers and memory.",
+    "examples": [
+      "A stairwell controlled by two switches implements an XOR (exclusive OR) gate: flipping either switch reverses whether the light is on.",
+      "Binary place values represent powers of two: the 8-bit sequence 01000001 equals 64 + 1 = 65, which ASCII assigns to the uppercase letter 'A'."
+    ],
+    "applications": [
+      "Arithmetic logic units (ALUs) inside CPUs and GPUs",
+      "Digital memory cells, multiplexers, and control units",
+      "Search query filters and conditional branching in software"
+    ],
+    "historicalContext": "In 1854, George Boole published An Investigation of the Laws of Thought. In 1938, Claude Shannon connected Boole's symbolic logic directly to electrical switching circuit design in his MIT thesis, laying a foundational bridge between abstract logic and physical computing hardware.",
+    "difficulty": "beginner",
+    "tags": [
+      "binary",
+      "boolean",
+      "logic gates",
+      "bits",
+      "digital circuits",
+      "shannon",
+      "boole"
+    ],
+    "relationshipIds": [
+      "rel-binary-developed-from-formal-logic",
+      "rel-turing-depends-on-binary",
+      "rel-os-depends-on-binary",
+      "rel-info-theory-shares-bits-binary"
+    ],
+    "relatedPeople": [
+      "George Boole",
+      "Claude Shannon"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-boole-1854",
+        "title": "An Investigation of the Laws of Thought (1854)",
+        "url": "https://www.gutenberg.org/ebooks/15114",
+        "publisher": "Project Gutenberg / George Boole",
+        "sourceType": "Primary treatise",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-shannon-1938",
+        "title": "A Symbolic Analysis of Relay and Switching Circuits (1938)",
+        "url": "https://dspace.mit.edu/entities/publication/2dffdeb7-2862-4575-8a8e-b29fb59319e5",
+        "publisher": "DSpace@MIT (Master's Thesis)",
+        "sourceType": "Primary thesis",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "turing-machine",
+    "slug": "turing-machine",
+    "title": "Turing Machine",
+    "domainId": "technology",
+    "subdomainId": "computing-foundations",
+    "summary": "An abstract mathematical model of computation that defines what it means for a problem to be solved by a mechanical procedure.",
+    "beginnerExplanation": "Imagine a strip of tape divided into squares, a tiny head that can read or write one symbol at a time, and a short rulebook telling it what to do next. Even though that sounds remarkably simple, mathematician Alan Turing showed that such a machine can simulate any calculation that any digital computer can perform given enough time and tape.",
+    "detailedExplanation": "Introduced by Alan Turing in his 1936 paper 'On Computable Numbers, with an Application to the Entscheidungsproblem,' a Turing machine consists of an infinite discrete tape of symbols, a read/write head, a finite set of internal states, and a transition function mapping (state, symbol) to (new state, write symbol, move direction). Crucially, Turing described a universal Turing machine—one that reads the description of another machine encoded on the same tape as its data. That idea anticipates stored-program computers. Turing also proved that certain well-defined decision problems, including David Hilbert's Entscheidungsproblem, are undecidable: no single algorithm can reliably answer every instance.",
+    "howItWorks": "At each step, the machine inspects the symbol under its head and checks its current state. Following the transition table, it writes a symbol, moves the head one cell left or right, and enters a new state. Execution stops when it reaches a designated halting state—though for some inputs and rules, it may run forever.",
+    "examples": [
+      "A binary incrementer starts at the rightmost digit, flips trailing 1s to 0s while moving left, changes the first 0 to 1, and halts.",
+      "A modern interpreter or virtual machine mirrors the universal Turing machine by executing program instructions stored in the same memory as input data."
+    ],
+    "applications": [
+      "Formal complexity classes (such as P and NP) used to classify problem difficulty",
+      "Reasoning about decidability limits in compilers and static analysis tools",
+      "Theoretical foundation of general-purpose stored-program computers"
+    ],
+    "historicalContext": "Submitted in May 1936 and published in November 1936 in Proceedings of the London Mathematical Society, Turing's paper appeared alongside Alonzo Church's independent lambda-calculus proof showing the Entscheidungsproblem has no general algorithmic solution.",
+    "difficulty": "intermediate",
+    "tags": [
+      "computability",
+      "alan turing",
+      "universal machine",
+      "decidability",
+      "halting problem"
+    ],
+    "relationshipIds": [
+      "rel-turing-depends-on-binary",
+      "rel-turing-developed-from-formal-logic",
+      "rel-algorithms-depends-on-turing",
+      "rel-ai-influenced-by-turing"
+    ],
+    "relatedPeople": [
+      "Alan Turing",
+      "Alonzo Church"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-turing-1936",
+        "title": "On Computable Numbers, with an Application to the Entscheidungsproblem (1936)",
+        "url": "https://academic.oup.com/plms/article-abstract/s2-42/1/230/1491926",
+        "publisher": "Proceedings of the London Mathematical Society / Oxford Academic",
+        "sourceType": "Peer-reviewed paper",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-sep-logic-classical",
+        "title": "Classical Logic",
+        "url": "https://plato.stanford.edu/entries/logic-classical/",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "sourceType": "Peer-reviewed encyclopedia",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "algorithms",
+    "slug": "algorithms",
+    "title": "Algorithms",
+    "domainId": "technology",
+    "subdomainId": "computing-foundations",
+    "summary": "Finite, unambiguous step-by-step procedures for transforming inputs into desired outputs, evaluated by correctness and efficiency.",
+    "beginnerExplanation": "An algorithm is like a rigorously written recipe where every step is completely clear and requires no guesswork. Different recipes can produce the same result, but some finish in a fraction of a second on millions of items while others could take longer than a human lifetime.",
+    "detailedExplanation": "In computer science, an algorithm specifies a well-defined computational procedure over a class of problem instances. Two core properties matter: correctness (proving it produces the right output for all valid inputs, typically using invariants or induction) and asymptotic efficiency (how running time and memory usage scale as input size n grows, often expressed with Big-O notation). Major design paradigms include divide-and-conquer, dynamic programming, greedy choice, and graph traversal.",
+    "howItWorks": "Engineers first formalize the problem and input/output contract, design a procedure paired with a data representation, prove correctness across edge cases, and analyze worst-case or average-case time and space complexity before implementing and benchmarking on real workloads.",
+    "examples": [
+      "Binary search finds an item in a sorted list of one million elements in at most 20 comparisons by repeatedly halving the search interval.",
+      "Merge sort splits an array recursively into halves and merges the sorted halves back together in O(n log n) worst-case time."
+    ],
+    "applications": [
+      "Shortest-path routing in navigation and packet-switched computer networks",
+      "Sorting, indexing, and query execution inside databases and search engines",
+      "Scheduling, compression, and optimization across industrial systems"
+    ],
+    "historicalContext": "The word algorithm derives from the Latinized name of the 9th-century Persian mathematician Muhammad ibn Musa al-Khwarizmi. Modern formal analysis of algorithmic complexity expanded rapidly during the mid-20th century alongside digital computing.",
+    "difficulty": "beginner",
+    "tags": [
+      "algorithms",
+      "big-o",
+      "complexity",
+      "sorting",
+      "searching",
+      "graphs"
+    ],
+    "relationshipIds": [
+      "rel-algorithms-depends-on-turing",
+      "rel-data-structures-applied-in-algorithms",
+      "rel-ml-contrasts-with-algorithms",
+      "rel-db-depends-on-algorithms"
+    ],
+    "relatedPeople": [
+      "Donald Knuth",
+      "Edsger Dijkstra"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-mit-6006-2020",
+        "title": "MIT 6.006: Introduction to Algorithms (Spring 2020)",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+        "publisher": "MIT OpenCourseWare",
+        "sourceType": "University courseware",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "data-structures",
+    "slug": "data-structures",
+    "title": "Data Structures",
+    "domainId": "technology",
+    "subdomainId": "computing-foundations",
+    "summary": "Deliberate ways of organizing and storing data in memory or on disk so specific reads, inserts, updates, and searches are fast.",
+    "beginnerExplanation": "If you toss books into a random pile, finding one title takes forever. Put them on labeled shelves arranged alphabetically, and finding any book takes seconds. Data structures are those organizational patterns inside computers—arrays, hash tables, trees, and graphs—each built to make certain jobs effortless.",
+    "detailedExplanation": "A data structure realizes an abstract data type (interface) by laying out values and references in memory with specific structural invariants. Choosing a structure involves trade-offs between lookup, insertion, deletion, range queries, memory overhead, and hardware cache locality. For instance, contiguous arrays offer O(1) indexed access and strong cache performance, hash tables achieve expected O(1) exact-key lookup, balanced search trees maintain sorted order for O(log n) range queries, and graphs model arbitrary many-to-many relationships.",
+    "howItWorks": "Each structure enforces rules (invariants) during modification—such as keeping a binary tree balanced or resizing a hash table when its load factor exceeds a threshold—so that future operations stay within predictable performance bounds.",
+    "examples": [
+      "A stack (last-in, first-out) tracks active function calls and powers the Undo action in editors.",
+      "A graph of nodes and edges represents road networks, citation links, or Knowverse's own concept relationships."
+    ],
+    "applications": [
+      "B-tree and LSM-tree indexes inside relational and NoSQL databases",
+      "Hash maps powering dictionaries, caches, and symbol tables",
+      "Adjacency lists and priority queues in pathfinding and graph exploration"
+    ],
+    "difficulty": "beginner",
+    "tags": [
+      "data structures",
+      "arrays",
+      "hash tables",
+      "trees",
+      "graphs",
+      "memory"
+    ],
+    "relationshipIds": [
+      "rel-data-structures-applied-in-algorithms",
+      "rel-os-depends-on-data-structures",
+      "rel-db-depends-on-data-structures"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-mit-6006-2020",
+        "title": "MIT 6.006: Introduction to Algorithms (Spring 2020)",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+        "publisher": "MIT OpenCourseWare",
+        "sourceType": "University courseware",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "operating-systems",
+    "slug": "operating-systems",
+    "title": "Operating Systems",
+    "domainId": "technology",
+    "subdomainId": "computing-foundations",
+    "summary": "Core system software that virtualizes hardware resources, coordinates concurrent programs, and manages persistent storage securely.",
+    "beginnerExplanation": "When you open a browser, play music, and save a file at the same time, the operating system acts as the referee. It gives each app its own safe slice of the processor and memory, prevents programs from crashing each other, and translates software requests into hardware actions.",
+    "detailedExplanation": "As framed in Operating Systems: Three Easy Pieces, an operating system addresses three central abstractions: virtualization (giving each process the illusion of its own CPU via scheduling and its own private memory via virtual addressing and paging), concurrency (safely coordinating multiple threads with locks, atomics, and synchronization primitives), and persistence (managing filesystems, journaling, and storage devices so data survives power loss). A privileged kernel mediates all hardware access via system calls, isolating user-space applications from direct hardware manipulation.",
+    "howItWorks": "At boot, the bootloader loads the kernel into memory. Hardware interrupts and timer ticks allow the kernel scheduler to preempt running processes, save register state, and switch contexts. Memory management units (MMUs) cooperate with kernel page tables to enforce per-process address isolation.",
+    "examples": [
+      "Preemptive scheduling switches between running applications dozens or hundreds of times per second so the interface stays responsive.",
+      "Virtual memory prevents a bug in one browser tab from overwriting the memory belonging to another application or the kernel itself."
+    ],
+    "applications": [
+      "Desktop and mobile platforms including Linux, Windows, macOS, Android, and iOS",
+      "Cloud servers, containers, and hypervisors powering internet services",
+      "Embedded real-time kernels in avionics, vehicles, and medical devices"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "operating systems",
+      "kernel",
+      "virtual memory",
+      "concurrency",
+      "filesystems",
+      "linux"
+    ],
+    "relationshipIds": [
+      "rel-os-depends-on-binary",
+      "rel-os-depends-on-data-structures",
+      "rel-db-depends-on-os"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-ostep-2018",
+        "title": "Operating Systems: Three Easy Pieces",
+        "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+        "publisher": "University of Wisconsin–Madison (Arpaci-Dusseau)",
+        "sourceType": "University textbook",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-linux-kernel-docs",
+        "title": "The Linux Kernel Documentation",
+        "url": "https://docs.kernel.org/",
+        "publisher": "kernel.org",
+        "sourceType": "Official documentation",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "relational-databases",
+    "slug": "relational-databases",
+    "title": "Relational Databases",
+    "domainId": "technology",
+    "subdomainId": "computing-foundations",
+    "summary": "Data management systems grounded in Edgar Codd's relational model that organize records into tables, enforce integrity, and guarantee reliable transactions.",
+    "beginnerExplanation": "A relational database stores structured information in linked tables—much like well-organized spreadsheets that cannot easily contradict each other. Instead of telling the computer step-by-step how to hunt through files, you ask a declarative question in SQL and the database plans the fastest way to answer it.",
+    "detailedExplanation": "In 1970, Edgar F. Codd proposed the relational model in Communications of the ACM to shield application users from physical storage details. Data is represented as relations (tables) of tuples (rows) with typed attributes (columns) and linked via primary and foreign keys. Relational database management systems (RDBMS) pair declarative SQL querying with cost-based query optimization, indexing (such as B-trees), and transactional guarantees commonly summarized as ACID (Atomicity, Consistency, Isolation, Durability).",
+    "howItWorks": "When a client submits a SQL query, the parser checks syntax and permissions, the planner evaluates statistics and available indexes to pick an efficient execution plan, and the execution engine scans or joins tables while concurrency control (often MVCC) and write-ahead logging (WAL) protect consistency and durability.",
+    "examples": [
+      "An orders table stores a customer_id foreign key referencing a customers table, preventing duplicate copies of a customer's address across every receipt.",
+      "A bank transfer runs inside a single transaction so debiting one account and crediting another either both commit or both roll back together."
+    ],
+    "applications": [
+      "Financial ledgers, e-commerce catalogs, and inventory management systems",
+      "Enterprise analytics, reporting, and regulated record-keeping",
+      "Backend state storage for web applications (e.g., PostgreSQL, SQLite)"
+    ],
+    "historicalContext": "Edgar F. Codd published 'A Relational Model of Data for Large Shared Data Banks' in June 1970 while working at IBM Research, establishing the theoretical basis for SQL and modern RDBMS implementations.",
+    "difficulty": "intermediate",
+    "tags": [
+      "databases",
+      "sql",
+      "relational model",
+      "acid",
+      "postgresql",
+      "codd"
+    ],
+    "relationshipIds": [
+      "rel-db-depends-on-data-structures",
+      "rel-db-depends-on-algorithms",
+      "rel-db-depends-on-os",
+      "rel-db-applied-in-web"
+    ],
+    "relatedPeople": [
+      "Edgar F. Codd"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-codd-1970",
+        "title": "A Relational Model of Data for Large Shared Data Banks (1970)",
+        "url": "https://research.ibm.com/publications/a-relational-model-of-data-for-large-shared-data-banks",
+        "publisher": "IBM Research / Communications of the ACM",
+        "sourceType": "Peer-reviewed paper",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-postgres-docs",
+        "title": "PostgreSQL Official Documentation",
+        "url": "https://www.postgresql.org/docs/current/index.html",
+        "publisher": "PostgreSQL Global Development Group",
+        "sourceType": "Official documentation",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "internet-protocol",
+    "slug": "internet-protocol",
+    "title": "Internet Protocol (IP)",
+    "domainId": "technology",
+    "subdomainId": "networks-security",
+    "summary": "The addressing and packet-routing layer that moves individual datagrams across interconnected networks worldwide.",
+    "beginnerExplanation": "Think of sending a postcard through the postal system. You write a destination address on it, drop it into a mailbox, and intermediate sorting centers pass it closer to the target. Internet Protocol (IP) gives devices numeric addresses and routes small packets of data across many networks without guaranteeing delivery order.",
+    "detailedExplanation": "Defined for IPv4 in IETF RFC 791 (September 1981) and expanded in IPv6 to overcome 32-bit address exhaustion, the Internet Protocol operates at the network layer. It encapsulates payloads into datagrams carrying source and destination IP addresses and forwards each packet hop-by-hop based on router forwarding tables. By design, IP provides best-effort, connectionless delivery: packets may be delayed, duplicated, reordered, or dropped, leaving reliability and flow control to higher-layer protocols like TCP.",
+    "howItWorks": "Each router inspects a packet's destination IP header, consults its routing table (using longest-prefix matching), decrements the hop limit (TTL) to prevent routing loops, and forwards the packet to the next link toward the destination network.",
+    "examples": [
+      "A single video call splits audio and video into thousands of small IP packets that can traverse distinct fiber links and still converge at your device.",
+      "IPv4 uses 32-bit dotted-decimal addresses (about 4.3 billion unique addresses), whereas IPv6 uses 128-bit hexadecimal addresses."
+    ],
+    "applications": [
+      "Global packet routing across home networks, ISPs, and data centers",
+      "Connecting mobile, desktop, cloud, and Internet of Things devices",
+      "Foundation underneath TCP, UDP, DNS, HTTP, and TLS"
+    ],
+    "historicalContext": "Jon Postel edited RFC 791 in September 1981, standardizing IPv4 as a core pillar of the DARPA Internet Program alongside TCP.",
+    "difficulty": "beginner",
+    "tags": [
+      "ip",
+      "ipv4",
+      "ipv6",
+      "networking",
+      "packets",
+      "routing",
+      "rfc"
+    ],
+    "relationshipIds": [
+      "rel-tcp-depends-on-ip",
+      "rel-dns-applied-in-ip",
+      "rel-ip-relates-to-info-theory"
+    ],
+    "relatedPeople": [
+      "Jon Postel",
+      "Vint Cerf",
+      "Bob Kahn"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-rfc-791",
+        "title": "RFC 791: Internet Protocol (IPv4)",
+        "url": "https://www.rfc-editor.org/info/rfc791/",
+        "publisher": "IETF / RFC Editor",
+        "sourceType": "Technical standard",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "transmission-control-protocol",
+    "slug": "transmission-control-protocol",
+    "title": "Transmission Control Protocol (TCP)",
+    "domainId": "technology",
+    "subdomainId": "networks-security",
+    "summary": "A connection-oriented transport protocol that turns IP's best-effort packets into a reliable, ordered byte stream.",
+    "beginnerExplanation": "If IP is like mailing numbered postcards that might arrive out of order or get lost, TCP is the checklist system at both ends. It introduces sender and receiver, numbers every piece of data, asks for missing pieces to be resent, and slows down if the network gets congested.",
+    "detailedExplanation": "Consolidated in IETF RFC 9293 (August 2022), TCP provides reliable, in-order, error-checked delivery of a stream of bytes between applications running on hosts across an IP network. It establishes state using a three-way handshake (SYN, SYN-ACK, ACK), assigns sequence numbers to bytes, acknowledges received data, retransmits lost segments, and performs both flow control (respecting receiver buffer space) and congestion control (preventing network collapse).",
+    "howItWorks": "After the three-way handshake agrees on initial sequence numbers, the sender transmits segments up to its allowed window. Receivers send cumulative acknowledgments (ACKs). If a timer expires or duplicate ACKs arrive, TCP retransmits the missing segment and reduces its congestion window.",
+    "examples": [
+      "Loading a web page over HTTP/1.1 or HTTP/2 uses TCP so HTML, stylesheets, and scripts arrive intact and in order.",
+      "File transfers and SSH terminal sessions depend on TCP so not a single character or byte is silently dropped."
+    ],
+    "applications": [
+      "Reliable transport for web traffic (HTTP/1.1 and HTTP/2), email, and SSH",
+      "Database client-server connections and API requests",
+      "Congestion-aware streaming and software downloads"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "tcp",
+      "transport layer",
+      "handshake",
+      "networking",
+      "reliability",
+      "rfc"
+    ],
+    "relationshipIds": [
+      "rel-tcp-depends-on-ip",
+      "rel-tls-depends-on-tcp",
+      "rel-http-depends-on-tcp"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-rfc-9293",
+        "title": "RFC 9293: Transmission Control Protocol (TCP)",
+        "url": "https://www.rfc-editor.org/info/rfc9293/",
+        "publisher": "IETF / RFC Editor",
+        "sourceType": "Technical standard",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "domain-name-system",
+    "slug": "domain-name-system",
+    "title": "Domain Name System (DNS)",
+    "domainId": "technology",
+    "subdomainId": "networks-security",
+    "summary": "The hierarchical, distributed directory that translates human-readable domain names into IP addresses and service records.",
+    "beginnerExplanation": "Humans are good at remembering names like knowverse.org, while routers need numeric IP addresses. DNS works like the internet's distributed phonebook—breaking a name into parts and checking a hierarchy of servers to look up the right address quickly, then caching the answer for later.",
+    "detailedExplanation": "Standardized by Paul Mockapetris in RFC 1035 (November 1987), DNS organizes names into a tree rooted at '.'. Rather than keeping one central list of every computer on Earth, DNS delegates authority by zone (root servers → top-level domain servers like .org or .com → authoritative nameservers for specific domains). Recursive resolvers follow this chain, cache records according to each entry's Time to Live (TTL), and return resource records such as A (IPv4), AAAA (IPv6), MX (mail), and TXT.",
+    "howItWorks": "When you open a website, your device queries a recursive resolver. If the answer isn't cached, the resolver asks a root nameserver for the TLD server, asks the TLD server for the domain's authoritative server, and retrieves the IP address to return and cache.",
+    "examples": [
+      "Typing a URL triggers a DNS lookup that maps the hostname to an IPv4 (A) or IPv6 (AAAA) record before TCP/TLS connects.",
+      "MX records tell email servers which mail host should accept messages addressed to a given domain."
+    ],
+    "applications": [
+      "Human-readable addressing for websites, APIs, and email routing",
+      "Load balancing and content delivery network (CDN) steering",
+      "Domain ownership verification and email authentication policies"
+    ],
+    "historicalContext": "Before DNS, early ARPANET hosts relied on a single shared HOSTS.TXT file copied between machines. RFC 1034 and RFC 1035 (1987) replaced that bottleneck with a scalable hierarchical system.",
+    "difficulty": "beginner",
+    "tags": [
+      "dns",
+      "domain names",
+      "rfc 1035",
+      "networking",
+      "resolvers"
+    ],
+    "relationshipIds": [
+      "rel-dns-applied-in-ip",
+      "rel-http-depends-on-dns"
+    ],
+    "relatedPeople": [
+      "Paul Mockapetris"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-rfc-1035",
+        "title": "RFC 1035: Domain Names — Implementation and Specification",
+        "url": "https://www.rfc-editor.org/info/rfc1035/",
+        "publisher": "IETF / RFC Editor",
+        "sourceType": "Technical standard",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "http-and-the-web",
+    "slug": "http-and-the-web",
+    "title": "HTTP & the World Wide Web",
+    "domainId": "technology",
+    "subdomainId": "networks-security",
+    "summary": "The stateless request-response protocol that enables browsers, apps, and APIs to fetch and exchange hypermedia resources across the Web.",
+    "beginnerExplanation": "Every time you tap a link or submit a form, your browser sends a structured question (an HTTP request) to a server, saying what resource it wants. The server sends back a status code—like 200 for success or 404 for not found—along with the page or data.",
+    "detailedExplanation": "Hypertext Transfer Protocol (HTTP) is an application-layer protocol whose shared semantics across HTTP/1.1, HTTP/2, and HTTP/3 are specified in IETF RFC 9110 (June 2022). Clients send requests containing a method (GET, POST, PUT, DELETE, etc.), target URI, headers, and optional body; servers return status codes, response headers, and representations such as HTML, JSON, or images. Because HTTP is stateless at the protocol level, caching, content negotiation, and horizontal scaling work cleanly; session continuity is layered on via cookies or authorization tokens.",
+    "howItWorks": "After DNS resolves a hostname and a transport connection (TCP+TLS for HTTPS, or QUIC for HTTP/3) is opened, the client sends a request such as GET /concepts/http-and-the-web. The server processes the route, attaches headers like Content-Type and Cache-Control, and returns a status code plus payload.",
+    "examples": [
+      "A 200 OK response delivers an HTML document or JSON API payload; 404 Not Found signals a missing resource; 301 signals a permanent redirect.",
+      "Modern HTTPS pairs HTTP semantics with TLS encryption so passwords, cookies, and page contents stay confidential in transit."
+    ],
+    "applications": [
+      "Delivering web pages, stylesheets, images, and interactive web applications",
+      "REST and JSON APIs connecting mobile apps, browsers, and backend services",
+      "Caching layers, proxies, and global CDNs"
+    ],
+    "difficulty": "beginner",
+    "tags": [
+      "http",
+      "https",
+      "web",
+      "rest",
+      "rfc 9110",
+      "client-server"
+    ],
+    "relationshipIds": [
+      "rel-http-depends-on-tcp",
+      "rel-http-depends-on-dns",
+      "rel-http-depends-on-tls",
+      "rel-http-developed-from-birth-of-web",
+      "rel-db-applied-in-web"
+    ],
+    "relatedPeople": [
+      "Tim Berners-Lee",
+      "Roy Fielding"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-rfc-9110",
+        "title": "RFC 9110: HTTP Semantics",
+        "url": "https://www.rfc-editor.org/info/rfc9110/",
+        "publisher": "IETF / RFC Editor",
+        "sourceType": "Technical standard",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-mdn-http",
+        "title": "Overview of HTTP",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+        "publisher": "MDN Web Docs / Mozilla",
+        "sourceType": "Reference documentation",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "public-key-cryptography",
+    "slug": "public-key-cryptography",
+    "title": "Public-Key Cryptography",
+    "domainId": "technology",
+    "subdomainId": "networks-security",
+    "summary": "Asymmetric cryptographic methods using linked public and private keys to establish secrets and verify digital signatures over untrusted networks.",
+    "beginnerExplanation": "With a classic padlock, the same key locks and unlocks it—so you must secretly hand a copy to your friend first. Public-key cryptography separates those roles: you can share your open padlock (public key) with the whole world so anyone can send you a locked message, while only your private key can open it.",
+    "detailedExplanation": "Publicly introduced by Whitfield Diffie and Martin Hellman in their 1976 paper 'New Directions in Cryptography,' asymmetric cryptography broke the requirement that communicating parties share a secret key beforehand over a private channel. Shortly afterward, Ron Rivest, Adi Shamir, and Leonard Adleman published RSA (1978), a practical trapdoor one-way construction enabling both encryption and digital signatures. Asymmetric systems rely on computationally hard mathematical problems (such as integer factorization or discrete logarithms) and typically work alongside fast symmetric ciphers like AES (NIST FIPS 197) for bulk data encryption.",
+    "howItWorks": "Each participant generates a mathematically linked key pair. A sender uses the recipient's public key to encrypt data or negotiate a shared session key, or uses their own private key to sign a message digest so anyone holding the public key can verify authenticity and integrity.",
+    "examples": [
+      "Diffie-Hellman key exchange lets two parties derive an identical secret over a public channel without ever sending that secret directly.",
+      "Digital signatures verify that a software update truly came from its publisher and was not altered during download."
+    ],
+    "applications": [
+      "TLS/HTTPS key exchange and website certificate authentication",
+      "End-to-end encrypted messaging and SSH authentication",
+      "Signed software releases, code signing, and document integrity checks"
+    ],
+    "historicalContext": "Diffie and Hellman published 'New Directions in Cryptography' in November 1976, followed by the RSA paper in Communications of the ACM in February 1978. (Similar ideas were also developed secretly at GCHQ earlier in the 1970s and declassified later.)",
+    "difficulty": "intermediate",
+    "tags": [
+      "cryptography",
+      "rsa",
+      "diffie-hellman",
+      "encryption",
+      "digital signatures",
+      "aes"
+    ],
+    "relationshipIds": [
+      "rel-tls-depends-on-pkc",
+      "rel-pkc-relates-to-info-theory"
+    ],
+    "relatedPeople": [
+      "Whitfield Diffie",
+      "Martin Hellman",
+      "Ron Rivest",
+      "Adi Shamir",
+      "Leonard Adleman"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-diffie-hellman-1976",
+        "title": "New Directions in Cryptography (1976)",
+        "url": "https://ee.stanford.edu/~hellman/publications/24.pdf",
+        "publisher": "IEEE Transactions on Information Theory (Stanford archive)",
+        "sourceType": "Peer-reviewed paper",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-rsa-1978",
+        "title": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems (1978)",
+        "url": "https://people.csail.mit.edu/rivest/Rsapaper.pdf",
+        "publisher": "MIT CSAIL / Communications of the ACM",
+        "sourceType": "Peer-reviewed paper",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-nist-aes-197",
+        "title": "FIPS 197 (upd. 1): Advanced Encryption Standard (AES)",
+        "url": "https://csrc.nist.gov/pubs/fips/197/final",
+        "publisher": "NIST",
+        "sourceType": "Technical standard",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "transport-layer-security",
+    "slug": "transport-layer-security",
+    "title": "Transport Layer Security (TLS)",
+    "domainId": "technology",
+    "subdomainId": "networks-security",
+    "summary": "The cryptographic protocol that authenticates servers and encrypts data in transit for HTTPS and other internet services.",
+    "beginnerExplanation": "The padlock icon and 'https://' in your browser rely on TLS. Before sending sensitive information, your browser checks that the website is who it claims to be and sets up a private encrypted tunnel so eavesdroppers on the Wi-Fi network cannot read or tamper with the traffic.",
+    "detailedExplanation": "TLS 1.3 (standardized in IETF RFC 8446, August 2018) provides three core security guarantees over reliable transports like TCP: server authentication (via X.509 certificates and digital signatures), confidentiality (via authenticated symmetric encryption), and integrity (detecting any modification in transit). TLS 1.3 streamlined the handshake to a single round trip (1-RTT), removed legacy weak ciphers, and mandates forward secrecy using ephemeral key exchange so compromising a server's long-term private key does not expose past recorded traffic.",
+    "howItWorks": "During the handshake, client and server negotiate cipher suites, exchange ephemeral Diffie-Hellman shares, and compute shared session keys. The server presents a certificate signed by a trusted certificate authority and proves possession of its private key. All subsequent HTTP messages travel as authenticated encrypted records.",
+    "examples": [
+      "Checking out online or signing in to an app uses TLS to protect credentials and session cookies across public networks.",
+      "Email servers and DNS-over-TLS resolvers also use TLS to protect messages between hops."
+    ],
+    "applications": [
+      "Securing HTTP traffic as HTTPS across the modern web",
+      "Encrypting API traffic, database links, and email transport",
+      "Protecting DNS lookups (DoT) and real-time messaging"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "tls",
+      "https",
+      "security",
+      "encryption",
+      "rfc 8446",
+      "forward secrecy"
+    ],
+    "relationshipIds": [
+      "rel-tls-depends-on-pkc",
+      "rel-tls-depends-on-tcp",
+      "rel-http-depends-on-tls"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-rfc-8446",
+        "title": "RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3",
+        "url": "https://www.rfc-editor.org/info/rfc8446",
+        "publisher": "IETF / RFC Editor",
+        "sourceType": "Technical standard",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "artificial-intelligence",
+    "slug": "artificial-intelligence",
+    "title": "Artificial Intelligence",
+    "domainId": "technology",
+    "subdomainId": "artificial-intelligence",
+    "summary": "The multidisciplinary field aimed at building computer systems capable of tasks associated with reasoning, perception, learning, and decision-making.",
+    "beginnerExplanation": "Artificial intelligence covers methods that let machines perform tasks we usually link with human intelligence—like understanding speech, translating languages, recognizing objects in photos, or planning a route. Rather than one single invention, AI is a broad umbrella that includes both hand-crafted rules and systems that learn patterns from data.",
+    "detailedExplanation": "As surveyed in the Stanford Encyclopedia of Philosophy, AI encompasses multiple research traditions. Early logic-based (symbolic) approaches encoded explicit rules and formal deduction to manipulate knowledge representations. Statistical and connectionist approaches—dominant in modern machine learning and deep learning—infer flexible representations directly from large datasets. Alan Turing's 1950 paper 'Computing Machinery and Intelligence' famously reframed the philosophical question 'Can machines think?' into an operational behavioral test (the imitation game), catalyzing decades of research across computer science, mathematics, neuroscience, and philosophy.",
+    "howItWorks": "Modern AI systems typically specify an objective or task, represent inputs (text, images, sensor data, or symbols) in computable form, apply either logical inference or learned statistical parameters to generate predictions or actions, and undergo evaluation for accuracy, robustness, and safety.",
+    "examples": [
+      "Symbolic planners and SAT solvers reason over explicit logical constraints in scheduling and formal verification.",
+      "Modern multimodal models combine learned vision and language representations to caption images and answer questions."
+    ],
+    "applications": [
+      "Natural language translation, transcription, and information retrieval",
+      "Computer vision for medical imaging support, inspection, and accessibility",
+      "Scientific modeling, protein structure prediction, and robotics control"
+    ],
+    "historicalContext": "In 1950, Alan Turing published 'Computing Machinery and Intelligence' in Mind. Through the late 20th century, AI cycled between optimism and funding slowdowns ('AI winters') before abundant compute, datasets, and deep neural networks drove major breakthroughs in the 2010s and 2020s.",
+    "difficulty": "beginner",
+    "tags": [
+      "ai",
+      "artificial intelligence",
+      "turing test",
+      "symbolic ai",
+      "intelligent agents"
+    ],
+    "relationshipIds": [
+      "rel-ai-influenced-by-turing",
+      "rel-ml-type-of-ai",
+      "rel-ai-ethics-applied-in-ai",
+      "rel-ai-developed-from-formal-logic",
+      "rel-game-theory-applied-in-ai"
+    ],
+    "relatedPeople": [
+      "Alan Turing",
+      "John McCarthy",
+      "Herbert Simon"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-turing-1950",
+        "title": "Computing Machinery and Intelligence (1950)",
+        "url": "https://academic.oup.com/mind/article/LIX/236/433/986238",
+        "publisher": "Mind / Oxford Academic",
+        "sourceType": "Peer-reviewed paper",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-sep-ai",
+        "title": "Artificial Intelligence",
+        "url": "https://plato.stanford.edu/entries/artificial-intelligence/",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "sourceType": "Peer-reviewed encyclopedia",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "machine-learning",
+    "slug": "machine-learning",
+    "title": "Machine Learning",
+    "domainId": "technology",
+    "subdomainId": "artificial-intelligence",
+    "summary": "A subfield of AI where algorithms improve their performance on tasks by learning statistical patterns from data rather than following hard-coded rules.",
+    "beginnerExplanation": "Instead of writing thousands of manual 'if-then' rules to spot spam emails, you show a machine learning algorithm lots of labeled examples of spam and real mail. It tunes internal numbers until it can spot patterns that generalize to new emails it has never seen before.",
+    "detailedExplanation": "Machine learning formalizes learning as optimization over data: given training examples, a hypothesis class (model), and a loss function measuring error, an algorithm adjusts parameters to minimize expected error on unseen inputs. Broad paradigms include supervised learning (labeled input-output pairs), unsupervised learning (finding latent structure), and reinforcement learning (learning policies from delayed rewards). Avoiding overfitting—memorizing noise instead of generalizable patterns—requires held-out validation data, regularization, and careful evaluation.",
+    "howItWorks": "Engineers split data into training, validation, and test sets, select a model family, fit parameters by minimizing a loss function on training data, tune hyperparameters on validation data, and measure final generalization performance on the unseen test set.",
+    "examples": [
+      "A spam filter learns word and sender probabilities from user-labeled messages rather than relying solely on a static blocklist.",
+      "Recommendation and forecasting systems estimate likely demand or relevant content from historical interaction patterns."
+    ],
+    "applications": [
+      "Fraud detection, anomaly monitoring, and credit risk modeling",
+      "Speech recognition, search ranking, and machine translation",
+      "Predictive maintenance and scientific data analysis"
+    ],
+    "difficulty": "beginner",
+    "tags": [
+      "machine learning",
+      "supervised",
+      "unsupervised",
+      "generalization",
+      "overfitting"
+    ],
+    "relationshipIds": [
+      "rel-ml-type-of-ai",
+      "rel-ml-contrasts-with-algorithms",
+      "rel-ml-depends-on-bayes",
+      "rel-nn-type-of-ml",
+      "rel-evolution-influences-ml"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-goodfellow-dl-2016",
+        "title": "Deep Learning (MIT Press textbook)",
+        "url": "https://www.deeplearningbook.org/",
+        "publisher": "MIT Press / deeplearningbook.org",
+        "sourceType": "Academic textbook",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-sep-bayes",
+        "title": "Bayes' Theorem",
+        "url": "https://plato.stanford.edu/entries/bayes-theorem/",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "sourceType": "Peer-reviewed encyclopedia",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "neural-networks",
+    "slug": "neural-networks",
+    "title": "Artificial Neural Networks",
+    "domainId": "technology",
+    "subdomainId": "artificial-intelligence",
+    "summary": "Layered mathematical models loosely inspired by biological synapses that compose simple nonlinear units to learn rich representations.",
+    "beginnerExplanation": "An artificial neural network stacks layers of simple calculators called units or neurons. Each unit weighs incoming numbers, adds them up, and applies a gentle curve to pass a signal forward. When stacked deeply and trained on data, early layers spot simple features while deeper layers combine them into complex ideas.",
+    "detailedExplanation": "Beginning with McCulloch and Pitts' 1943 mathematical model of threshold logical units, artificial neural networks evolved into continuous, differentiable multilayer networks capable of universal function approximation. Modern deep networks—including residual networks (ResNets, He et al., 2015) that add skip connections to ease optimization of very deep stacks—learn hierarchical representations end-to-end. Crucially, modern artificial networks are mathematical tools optimized via calculus and linear algebra; they are inspired by biology only at an abstract level and do not replicate the full biophysics of real brains.",
+    "howItWorks": "Inputs enter an input layer as vectors of numbers. Each subsequent layer multiplies inputs by a learned weight matrix, adds a bias vector, and applies a nonlinear activation function (such as ReLU or GELU). Predictions emerge at the output layer, where a loss function quantifies error.",
+    "examples": [
+      "In image classification, lower layers respond to edges and textures while higher layers combine those cues into object parts and whole categories.",
+      "Residual connections (x + F(x)) let very deep networks pass gradients cleanly through dozens or hundreds of layers."
+    ],
+    "applications": [
+      "Computer vision, object detection, and medical scan segmentation",
+      "Speech synthesis, acoustic modeling, and audio separation",
+      "Foundation models for text, code, and scientific discovery"
+    ],
+    "historicalContext": "In 1943, Warren McCulloch and Walter Pitts published 'A Logical Calculus of the Ideas Immanent in Nervous Activity,' introducing simplified formal neurons. Decades later, backpropagation (1986) and GPU-accelerated deep architectures such as ResNet (2015) enabled large-scale training.",
+    "difficulty": "intermediate",
+    "tags": [
+      "neural networks",
+      "deep learning",
+      "resnet",
+      "weights",
+      "activations",
+      "mcculloch-pitts"
+    ],
+    "relationshipIds": [
+      "rel-nn-type-of-ml",
+      "rel-backprop-applied-in-nn",
+      "rel-transformer-type-of-nn",
+      "rel-nn-relates-to-working-memory"
+    ],
+    "relatedPeople": [
+      "Warren McCulloch",
+      "Walter Pitts",
+      "Kaiming He"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-mcculloch-pitts-1943",
+        "title": "A Logical Calculus of the Ideas Immanent in Nervous Activity (1943)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2185863/",
+        "publisher": "PubMed / Bulletin of Mathematical Biophysics",
+        "sourceType": "Peer-reviewed paper",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-he-resnet-2015",
+        "title": "Deep Residual Learning for Image Recognition",
+        "url": "https://arxiv.org/abs/1512.03385",
+        "publisher": "arXiv (1512.03385)",
+        "sourceType": "Research preprint",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-goodfellow-dl-2016",
+        "title": "Deep Learning (MIT Press textbook)",
+        "url": "https://www.deeplearningbook.org/",
+        "publisher": "MIT Press / deeplearningbook.org",
+        "sourceType": "Academic textbook",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "backpropagation",
+    "slug": "backpropagation",
+    "title": "Backpropagation",
+    "domainId": "technology",
+    "subdomainId": "artificial-intelligence",
+    "summary": "The reverse-mode differentiation algorithm that computes how every weight in a neural network contributed to its prediction error.",
+    "beginnerExplanation": "When a neural network makes a mistake, it needs to know which internal dials to nudge up or down to do better next time. Backpropagation works backward from the final error, passing responsibility step by step through each layer so every dial learns how much it helped or hurt the answer.",
+    "detailedExplanation": "Popularized for multilayer neural networks by David Rumelhart, Geoffrey Hinton, and Ronald Williams in their landmark 1986 Nature paper, backpropagation systematically applies the chain rule of calculus in reverse across a computational graph. Rather than recomputing derivatives separately for each of millions of weights, it computes exact gradients of the scalar loss with respect to all parameters in a single backward pass, making gradient-based optimization (such as SGD or Adam) tractable at scale.",
+    "howItWorks": "First, a forward pass computes predictions and caches intermediate activations. Next, the loss compares predictions to target values. Finally, the backward pass multiplies upstream error gradients by local layer derivatives from output back to input, yielding the gradient used to update each weight.",
+    "examples": [
+      "Training a digit recognizer compares predicted probabilities to the true label, backpropagates the cross-entropy loss through hidden layers, and nudges weights slightly to raise the correct digit's score."
+    ],
+    "applications": [
+      "Training nearly all modern deep neural networks, CNNs, and Transformers",
+      "Automatic differentiation engines such as PyTorch and JAX",
+      "Scientific inverse problems and differentiable physics simulations"
+    ],
+    "historicalContext": "Rumelhart, Hinton, and Williams published 'Learning representations by back-propagating errors' in Nature (vol. 323, pp. 533–536) in October 1986, demonstrating that hidden units can learn meaningful internal representations via gradient descent. Notably, the authors themselves cautioned that the algorithm is not a plausible literal model of learning in biological brains.",
+    "difficulty": "intermediate",
+    "tags": [
+      "backpropagation",
+      "gradients",
+      "chain rule",
+      "optimization",
+      "training"
+    ],
+    "relationshipIds": [
+      "rel-backprop-applied-in-nn",
+      "rel-transformer-depends-on-backprop",
+      "rel-backprop-depends-on-calculus"
+    ],
+    "relatedPeople": [
+      "David Rumelhart",
+      "Geoffrey Hinton",
+      "Ronald Williams"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-rumelhart-1986",
+        "title": "Learning representations by back-propagating errors (1986)",
+        "url": "https://direct.mit.edu/books/edited-volume/5431/chapter/3958547/1986-David-E-Rumelhart-Geoffrey-E-Hinton-and",
+        "publisher": "Nature (indexed by MIT Press Direct)",
+        "sourceType": "Peer-reviewed paper",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-goodfellow-dl-2016",
+        "title": "Deep Learning (MIT Press textbook)",
+        "url": "https://www.deeplearningbook.org/",
+        "publisher": "MIT Press / deeplearningbook.org",
+        "sourceType": "Academic textbook",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "transformer-architecture",
+    "slug": "transformer-architecture",
+    "title": "Transformer Architecture",
+    "domainId": "technology",
+    "subdomainId": "artificial-intelligence",
+    "summary": "A neural architecture built on self-attention that processes sequence tokens in parallel and models long-range relationships directly.",
+    "beginnerExplanation": "Earlier language models read a sentence one word at a time, making long paragraphs hard to remember and slow to train. The Transformer looks at every word at once and uses 'attention' to measure which other words in the sentence matter most for understanding each word.",
+    "detailedExplanation": "Introduced by Vaswani et al. in 'Attention Is All You Need' (2017), the Transformer dispenses with recurrence and convolutions in favor of stacked multi-head self-attention and feedforward blocks, paired with residual connections, layer normalization, and positional encodings. Scaled dot-product attention computes relevance weights between query, key, and value projections across all positions simultaneously, enabling massive parallelization on modern accelerators while capturing long-range dependencies across sequences.",
+    "howItWorks": "Input tokens are mapped to vector embeddings combined with positional information. Each layer computes queries (Q), keys (K), and values (V), evaluates softmax(QKᵀ / √d_k)V across multiple attention heads, adds the residual input, normalizes, and passes results through a position-wise feedforward network.",
+    "examples": [
+      "In 'The trophy did not fit in the suitcase because it was too big,' self-attention links 'it' more strongly to 'trophy' using contextual cues across the whole sentence.",
+      "Decoder-only Transformers apply causal masking so each token attends only to itself and preceding tokens during next-token prediction."
+    ],
+    "applications": [
+      "Large language models, translation, summarization, and code assistants",
+      "Vision Transformers (ViT) for image recognition and multimodal systems",
+      "Audio generation and biological sequence modeling"
+    ],
+    "historicalContext": "Published as arXiv:1706.03762 in June 2017 by eight researchers at Google Brain and Google Research, the Transformer achieved 28.4 BLEU on WMT 2014 English-to-German translation while training in a fraction of the time required by prior recurrent ensembles.",
+    "difficulty": "advanced",
+    "tags": [
+      "transformer",
+      "attention",
+      "self-attention",
+      "nlp",
+      "vaswani",
+      "deep learning"
+    ],
+    "relationshipIds": [
+      "rel-transformer-type-of-nn",
+      "rel-transformer-depends-on-backprop",
+      "rel-llm-developed-from-transformer"
+    ],
+    "relatedPeople": [
+      "Ashish Vaswani",
+      "Noam Shazeer",
+      "Jakob Uszkoreit"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-vaswani-2017",
+        "title": "Attention Is All You Need (Transformer architecture)",
+        "url": "https://arxiv.org/abs/1706.03762",
+        "publisher": "arXiv (1706.03762)",
+        "sourceType": "Research paper",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "large-language-models",
+    "slug": "large-language-models",
+    "title": "Large Language Models (LLMs)",
+    "domainId": "technology",
+    "subdomainId": "artificial-intelligence",
+    "summary": "Transformer-based neural models pretrained on vast text corpora to predict tokens and perform diverse language, reasoning, and coding tasks.",
+    "beginnerExplanation": "A large language model learns statistical patterns of language by practicing a surprisingly simple game billions of times: given a stretch of text, guess the next word fragment. At large scale, that training allows the model to draft prose, summarize documents, translate, and answer questions—though it can still make confident mistakes.",
+    "detailedExplanation": "Large Language Models (LLMs) are high-parameter neural language models—typically decoder-only Transformers—trained using self-supervised next-token prediction over massive text and code datasets. As demonstrated by Brown et al. (2020) in 'Language Models are Few-Shot Learners,' scaling model parameters, data, and compute yields strong in-context learning: adapting to new tasks from prompts and a few examples without updating weights. Post-training techniques align outputs toward helpful instruction-following, yet factual fabrication (hallucination), bias, brittleness, and lack of grounded world verification remain active research and safety challenges.",
+    "howItWorks": "Text is split into subword tokens and converted into numeric IDs. The model computes probability distributions over the vocabulary for the next token, samples or selects a token, appends it to the context window, and repeats autoregressively.",
+    "examples": [
+      "Given a few input-output examples in a prompt (few-shot prompting), an LLM infers the formatting pattern and applies it to a new input.",
+      "Because an LLM predicts plausible continuations rather than consulting verified facts directly, retrieval and citation checks are essential for trustworthy reference tools."
+    ],
+    "applications": [
+      "Software engineering assistance, code explanation, and documentation drafting",
+      "Information extraction, summarization, and cross-language translation",
+      "Conversational interfaces paired with grounded search and tool calling"
+    ],
+    "historicalContext": "In May 2020, Brown et al. published 'Language Models are Few-Shot Learners' (arXiv:2005.14165), showing that a 175-billion-parameter autoregressive Transformer could perform many NLP tasks zero- or few-shot directly from text prompts.",
+    "difficulty": "intermediate",
+    "tags": [
+      "llm",
+      "language models",
+      "tokens",
+      "prompting",
+      "gpt",
+      "generative ai"
+    ],
+    "relationshipIds": [
+      "rel-llm-developed-from-transformer",
+      "rel-llm-depends-on-info-theory",
+      "rel-ai-ethics-applied-in-llm"
+    ],
+    "relatedPeople": [
+      "Tom Brown",
+      "Ashish Vaswani"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-brown-gpt3-2020",
+        "title": "Language Models are Few-Shot Learners",
+        "url": "https://arxiv.org/abs/2005.14165",
+        "publisher": "arXiv (2005.14165)",
+        "sourceType": "Research paper",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-vaswani-2017",
+        "title": "Attention Is All You Need (Transformer architecture)",
+        "url": "https://arxiv.org/abs/1706.03762",
+        "publisher": "arXiv (1706.03762)",
+        "sourceType": "Research paper",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "information-theory",
+    "slug": "information-theory",
+    "title": "Information Theory",
+    "domainId": "mathematics",
+    "subdomainId": "information-probability",
+    "summary": "The mathematical framework created by Claude Shannon for quantifying uncertainty, compressing data, and transmitting messages reliably across noisy channels.",
+    "beginnerExplanation": "If someone tells you the sun will rise tomorrow, that message carries almost no surprise—and very little information. Information theory turns 'surprise' into an exact number measured in bits, showing how tightly files can be shrunk and how reliably data can travel over noisy Wi-Fi or radio links.",
+    "detailedExplanation": "In his landmark 1948 paper 'A Mathematical Theory of Communication,' Claude Shannon abstracted communication into five parts: information source, transmitter, channel (with possible noise), receiver, and destination. He defined entropy H as the expected information content of a discrete source, proving fundamental bounds: lossless compression cannot shrink messages below their entropy rate on average, yet error-correcting codes can achieve arbitrarily reliable communication up to channel capacity C.",
+    "howItWorks": "An event with probability p carries -log₂(p) bits of self-information. Averaging across all possible symbols yields Shannon entropy. Redundancy in predictable data allows compression algorithms to assign shorter codes to frequent symbols, while error-correcting codes add structured redundancy to detect or repair channel noise.",
+    "examples": [
+      "A fair coin flip has two equally likely outcomes, yielding 1 bit of Shannon entropy; a heavily biased coin carries much less uncertainty per flip.",
+      "Language models are trained using cross-entropy loss, directly measuring how well predicted probabilities match the actual next token."
+    ],
+    "applications": [
+      "Lossless and lossy compression formats (ZIP, PNG, JPEG, MP3, video codecs)",
+      "Error-correcting codes inside Wi-Fi, 5G, satellite links, and storage drives",
+      "Cross-entropy objectives and KL divergence across machine learning"
+    ],
+    "historicalContext": "Published in the July and October 1948 issues of the Bell System Technical Journal, Shannon's paper effectively founded modern digital communications engineering.",
+    "difficulty": "intermediate",
+    "tags": [
+      "information theory",
+      "entropy",
+      "bits",
+      "shannon",
+      "compression",
+      "channel capacity"
+    ],
+    "relationshipIds": [
+      "rel-info-theory-shares-bits-binary",
+      "rel-ip-relates-to-info-theory",
+      "rel-pkc-relates-to-info-theory",
+      "rel-llm-depends-on-info-theory",
+      "rel-working-memory-relates-info-theory",
+      "rel-dna-relates-info-theory"
+    ],
+    "relatedPeople": [
+      "Claude Shannon"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-shannon-1948",
+        "title": "A Mathematical Theory of Communication (1948)",
+        "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+        "publisher": "Bell System Technical Journal (archived at Harvard Math)",
+        "sourceType": "Primary paper",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "bayes-theorem",
+    "slug": "bayes-theorem",
+    "title": "Bayes' Theorem",
+    "domainId": "mathematics",
+    "subdomainId": "information-probability",
+    "summary": "A fundamental probability rule showing how to revise the likelihood of a hypothesis when new evidence arrives.",
+    "beginnerExplanation": "Suppose a medical test flags you as positive for a rare condition. Even if the test is accurate, the true chance you have the condition also depends on how rare it is to begin with. Bayes' theorem combines your starting odds (prior) with how strong the new clue is (likelihood) to produce updated odds.",
+    "detailedExplanation": "As explained in the Stanford Encyclopedia of Philosophy, Bayes' theorem expresses the conditional probability of a hypothesis H given evidence E: P(H | E) = P(E | H) · P(H) / P(E). It forms the backbone of Bayesian inference, epistemology, and probabilistic machine learning, clarifying why ignoring base rates produces misleading judgments and providing a principled way to quantify uncertainty as evidence accumulates.",
+    "howItWorks": "Start with a prior probability P(H), multiply by the likelihood P(E | H) of observing the evidence if H were true, and normalize by the total probability P(E) of seeing that evidence under all hypotheses to obtain the posterior P(H | E).",
+    "examples": [
+      "Diagnostic testing: combining a test's sensitivity and false-positive rate with disease prevalence yields the actual posterior probability of illness.",
+      "Naive Bayes classifiers estimate whether an email is spam by updating prior spam odds with observed word probabilities."
+    ],
+    "applications": [
+      "Medical diagnostics, epidemiology, and scientific evidence synthesis",
+      "Probabilistic machine learning, spam filtering, and A/B testing",
+      "Sensor fusion, tracking, and risk assessment under uncertainty"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "probability",
+      "bayes",
+      "conditional probability",
+      "inference",
+      "statistics"
+    ],
+    "relationshipIds": [
+      "rel-ml-depends-on-bayes",
+      "rel-biases-contrast-bayes"
+    ],
+    "relatedPeople": [
+      "Thomas Bayes",
+      "Pierre-Simon Laplace"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-sep-bayes",
+        "title": "Bayes' Theorem",
+        "url": "https://plato.stanford.edu/entries/bayes-theorem/",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "sourceType": "Peer-reviewed encyclopedia",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "relativity-and-gps",
+    "slug": "relativity-and-gps",
+    "title": "Relativity & GPS Timing",
+    "domainId": "science",
+    "subdomainId": "physics",
+    "summary": "How Einstein's special and general relativity directly govern the atomic clock corrections required for accurate satellite navigation.",
+    "beginnerExplanation": "Your phone finds your location by timing radio signals from satellites overhead. Because those satellites fly fast and orbit high above Earth's strongest gravity, time actually ticks at a slightly different speed on board—about 38 microseconds faster per day. Without correcting for Einstein's theories of relativity, GPS maps would quickly drift uselessly off course.",
+    "detailedExplanation": "As documented by NIST and Living Reviews in Relativity, GPS satellites carry precision atomic clocks in medium-Earth orbit. Two relativistic effects alter their tick rates relative to clocks on Earth's surface: special relativity predicts their orbital speed slows them by roughly 7 microseconds per day, while general relativity predicts the weaker gravitational potential speeds them up by roughly 45 microseconds per day. Combining both yields a net advance of about +38 microseconds per day. Because light travels roughly 30 centimeters per nanosecond, leaving that drift uncorrected would accumulate kilometers of positioning error within a single day.",
+    "howItWorks": "GPS satellite atomic clocks are tuned slightly slower before launch—and receive ongoing relativistic corrections—so their broadcast timestamps remain synchronized with Earthbound reference time, enabling receivers to triangulate position via signal travel times.",
+    "examples": [
+      "A timing discrepancy of just 1 microsecond corresponds to about 300 meters of light-travel distance error.",
+      "Combining -7 µs/day (orbital velocity, special relativity) and +45 µs/day (weaker gravity, general relativity) yields +38 µs/day."
+    ],
+    "applications": [
+      "Global satellite navigation (GPS, Galileo, GLONASS, BeiDou)",
+      "Precision time synchronization for telecommunications and power grids",
+      "Continuous real-world experimental test of spacetime physics"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "relativity",
+      "gps",
+      "physics",
+      "atomic clocks",
+      "einstein",
+      "spacetime"
+    ],
+    "relationshipIds": [
+      "rel-gps-applied-in-networks",
+      "rel-quantum-relates-relativity"
+    ],
+    "relatedPeople": [
+      "Albert Einstein",
+      "Neil Ashby"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-nist-gps-relativity",
+        "title": "Putting Einstein to the Test With the World's Most Accurate Clocks",
+        "url": "https://www.nist.gov/blogs/taking-measure/putting-einstein-test-worlds-most-accurate-clocks",
+        "publisher": "NIST",
+        "sourceType": "Institutional science article",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-nih-gps-relativity",
+        "title": "Relativity in the Global Positioning System",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/",
+        "publisher": "National Library of Medicine / PMC (Living Reviews in Relativity)",
+        "sourceType": "Peer-reviewed review",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "formal-logic",
+    "slug": "formal-logic",
+    "title": "Formal Logic",
+    "domainId": "philosophy",
+    "subdomainId": "logic-ethics",
+    "summary": "The study of deductive consequence and symbolic languages where the validity of arguments depends strictly on their structure.",
+    "beginnerExplanation": "Logic separates whether an argument's structure is valid from whether its topic sounds familiar. If every bird can fly is assumed true and a robin is a bird, the conclusion follows automatically by rule—even if we replace 'bird' and 'robin' with abstract symbols.",
+    "detailedExplanation": "As detailed in the Stanford Encyclopedia of Philosophy, classical formal logic consists of a symbolic language, a deductive proof system, and/or a model-theoretic semantics specifying truth conditions. Modern symbolic logic—shaped by George Boole, Gottlob Frege, and others—provided the exact vocabulary used to formalize mathematics, ask whether all mathematical truths are mechanically decidable, build digital switching circuits, and underpin programming language type systems and symbolic AI.",
+    "howItWorks": "Statements are translated into symbols connected by logical operators (¬, ∧, ∨, →) and quantifiers (∀, ∃). Inference rules transform premises step-by-step into conclusions that are guaranteed to preserve truth in every valid interpretation.",
+    "examples": [
+      "Modus ponens: from 'P → Q' and 'P', validly infer 'Q' regardless of what P and Q denote.",
+      "Type checkers in modern compilers verify logical consistency between how a function is declared and how it is called."
+    ],
+    "applications": [
+      "Foundations of mathematics, automated theorem proving, and formal verification",
+      "Hardware circuit design via Boolean algebra",
+      "Query languages, type systems, and knowledge representation in AI"
+    ],
+    "difficulty": "beginner",
+    "tags": [
+      "logic",
+      "philosophy",
+      "deduction",
+      "boolean",
+      "frege",
+      "boole"
+    ],
+    "relationshipIds": [
+      "rel-binary-developed-from-formal-logic",
+      "rel-turing-developed-from-formal-logic",
+      "rel-ai-developed-from-formal-logic"
+    ],
+    "relatedPeople": [
+      "George Boole",
+      "Gottlob Frege",
+      "Aristotle"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-sep-logic-classical",
+        "title": "Classical Logic",
+        "url": "https://plato.stanford.edu/entries/logic-classical/",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "sourceType": "Peer-reviewed encyclopedia",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-boole-1854",
+        "title": "An Investigation of the Laws of Thought (1854)",
+        "url": "https://www.gutenberg.org/ebooks/15114",
+        "publisher": "Project Gutenberg / George Boole",
+        "sourceType": "Primary treatise",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "ai-ethics-and-epistemology",
+    "slug": "ai-ethics-and-epistemology",
+    "title": "AI Ethics & Epistemology",
+    "domainId": "philosophy",
+    "subdomainId": "logic-ethics",
+    "summary": "Examining fairness, accountability, transparency, reliability, and how we justify trusting outputs produced by opaque AI systems.",
+    "beginnerExplanation": "When a computer program makes a prediction that affects a person's loan, diagnosis, or news feed, technical accuracy isn't the only question. AI ethics asks who is responsible when a system causes harm, while AI epistemology asks when—and why—it is reasonable to trust an answer from a model whose inner reasoning is hard to inspect.",
+    "detailedExplanation": "The Stanford Encyclopedia of Philosophy highlights both ethical concerns (bias, privacy, accountability, labor, power concentration, autonomous decision-making) and epistemological concerns (opacity, explainability, calibration, and testimonial trust in automated systems). On the governance side, the NIST AI Risk Management Framework (AI RMF 1.0, 2023) organizes trustworthy AI practice around four functions—Govern, Map, Measure, and Manage—highlighting characteristics such as validity, reliability, safety, security, accountability, transparency, privacy enhancement, and bias management.",
+    "howItWorks": "Responsible deployment couples technical evaluation (benchmarking accuracy, subgroup disparity, robustness, and provenance) with governance practices: documenting intended use and limitations, preserving human oversight on high-stakes choices, and enabling auditing and redress.",
+    "examples": [
+      "Using an ungrounded language model as a sole citation source risks hallucinated references; pairing answers with auditable Tier A/B sources directly addresses epistemic trust.",
+      "Evaluating a hiring or medical triage model across demographic subgroups checks whether aggregate accuracy conceals uneven error rates."
+    ],
+    "applications": [
+      "Organizational AI governance and risk frameworks such as NIST AI RMF 1.0",
+      "Explainability, interpretability, and source-grounding requirements",
+      "Policy standards covering privacy, safety testing, and accountability"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "ethics",
+      "epistemology",
+      "ai safety",
+      "trustworthy ai",
+      "nist",
+      "governance"
+    ],
+    "relationshipIds": [
+      "rel-ai-ethics-applied-in-ai",
+      "rel-ai-ethics-applied-in-llm"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-sep-ethics-ai",
+        "title": "Ethics of Artificial Intelligence and Robotics",
+        "url": "https://plato.stanford.edu/entries/ethics-ai/",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "sourceType": "Peer-reviewed encyclopedia",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-sep-epistemology-ai",
+        "title": "Epistemology of Artificial Intelligence",
+        "url": "https://plato.stanford.edu/entries/epistemology-ai/",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "sourceType": "Peer-reviewed encyclopedia",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-nist-ai-rmf",
+        "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+        "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10",
+        "publisher": "NIST",
+        "sourceType": "Institutional framework",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "working-memory-limits",
+    "slug": "working-memory-limits",
+    "title": "Human Working Memory & Chunking",
+    "domainId": "psychology",
+    "subdomainId": "cognition-memory",
+    "summary": "Cognitive limits on how many items humans can hold in immediate focus, and how grouping information into meaningful chunks extends comprehension.",
+    "beginnerExplanation": "Try remembering a random string of twelve letters—it feels overwhelming. Now group them into three familiar words or acronyms, and suddenly they stick. Psychologist George Miller observed in 1956 that human immediate memory can hold only a small handful of separate pieces at once, unless we bundle them into meaningful chunks.",
+    "detailedExplanation": "In his classic 1956 paper 'The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing Information,' George A. Miller connected concepts from Shannon's information theory to human perception and short-term memory, noting that immediate memory span holds roughly 7 ± 2 discrete items—and that recoding items into richer 'chunks' lets us carry far more total information per slot. Later cognitive psychology reviews (such as the 2015 retrospective archived at NIH/PMC) emphasize that when rehearsal and chunking are controlled, pure working-memory capacity is often even smaller (around 3–5 chunks).",
+    "howItWorks": "Because attention and immediate storage are tightly bounded, clear communication and interface design minimize simultaneous unrelated elements, expose progressive detail, and structure items into logical categories—allowing learners to form durable mental chunks.",
+    "examples": [
+      "Phone numbers are broken into short groups (e.g., 555-0199) so they act as fewer chunks in short-term memory.",
+      "Knowverse itself limits dense graph overload by offering domain filters, progressive labels, and focused concept previews rather than dumping every link at once."
+    ],
+    "applications": [
+      "Educational design, layered explanations, and progressive disclosure",
+      "Accessible user interface and navigation design (reducing cognitive load)",
+      "Comparing human working-memory limits with Transformer context windows"
+    ],
+    "difficulty": "beginner",
+    "tags": [
+      "psychology",
+      "working memory",
+      "chunking",
+      "miller",
+      "cognitive load",
+      "ux"
+    ],
+    "relationshipIds": [
+      "rel-working-memory-relates-info-theory",
+      "rel-nn-relates-to-working-memory",
+      "rel-biases-relates-working-memory"
+    ],
+    "relatedPeople": [
+      "George A. Miller"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-miller-1956",
+        "title": "The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing Information (1956)",
+        "url": "https://labs.la.utexas.edu/gilden/files/2016/04/MagicNumberSeven-Miller1956.pdf",
+        "publisher": "Psychological Review (archived at UT Austin)",
+        "sourceType": "Peer-reviewed paper",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-miller-retrospect-2015",
+        "title": "George Miller's Magical Number of Immediate Memory in Retrospect",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4486516/",
+        "publisher": "National Library of Medicine / PMC",
+        "sourceType": "Peer-reviewed review",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "birth-of-the-web",
+    "slug": "birth-of-the-web",
+    "title": "Birth of the World Wide Web",
+    "domainId": "history",
+    "subdomainId": "history-of-inventions",
+    "summary": "Tim Berners-Lee's 1989 CERN proposal for a linked information system and CERN's 1993 decision to release the Web software openly.",
+    "beginnerExplanation": "The Internet existed before the Web—connecting computers to exchange raw files and email. In 1989, scientist Tim Berners-Lee proposed something friendlier at CERN: linking documents across computers with clickable addresses so researchers anywhere could jump smoothly from one idea to the next.",
+    "detailedExplanation": "In March 1989, Tim Berners-Lee drafted 'Information Management: A Proposal' at CERN to solve the challenge of losing track of research information across rotating scientific teams. Together with Robert Cailliau, he formalized the core Web building blocks: URIs/URLs to address resources, HTML to structure hypertext documents, and HTTP to transfer them. The first website ran at CERN on a NeXT computer, and on 30 April 1993 CERN put the World Wide Web software into the public domain—accelerating open adoption around the globe.",
+    "howItWorks": "By decoupling document links (URLs/HTML) from proprietary operating systems and relying on open internet protocols (TCP/IP and DNS), any computer running a compatible browser could reach information hosted on any server worldwide.",
+    "examples": [
+      "The original proposal diagram linked people, projects, and documents in a non-hierarchical mesh—a historical precursor to modern interactive knowledge graphs.",
+      "CERN's restored archive of the first website (info.cern.ch) documents the early Web's plain, link-driven architecture."
+    ],
+    "applications": [
+      "Open global publishing, digital libraries, and encyclopedic knowledge platforms",
+      "Cross-platform web applications and open standards maintained by W3C and WHATWG",
+      "Foundational example of royalty-free public infrastructure driving innovation"
+    ],
+    "historicalContext": "Drafted March 1989, revised May 1990, publicly accessible in 1991, and placed in the public domain by CERN on 30 April 1993.",
+    "difficulty": "beginner",
+    "tags": [
+      "history",
+      "world wide web",
+      "cern",
+      "tim berners-lee",
+      "hypertext",
+      "open standards"
+    ],
+    "relationshipIds": [
+      "rel-http-developed-from-birth-of-web",
+      "rel-web-shares-principle-press"
+    ],
+    "relatedPeople": [
+      "Tim Berners-Lee",
+      "Robert Cailliau"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-berners-lee-1989",
+        "title": "Information Management: A Proposal (March 1989, May 1990)",
+        "url": "https://www.w3.org/History/1989/proposal.html",
+        "publisher": "W3C Archive / CERN",
+        "sourceType": "Primary archive",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-cern-web-history",
+        "title": "The Birth of the Web",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/",
+        "publisher": "CERN",
+        "sourceType": "Institutional history",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "calculus",
+    "slug": "calculus",
+    "title": "Calculus",
+    "domainId": "mathematics",
+    "subdomainId": "information-probability",
+    "summary": "The mathematics of continuous change—using derivatives for instantaneous rates and integrals for accumulation.",
+    "beginnerExplanation": "If you track a car on a trip, your odometer measures total distance while your speedometer measures how fast distance is changing right this instant. Calculus connects those two views: derivatives find the instant rate of change, and integrals add tiny slices back together to recover the total.",
+    "detailedExplanation": "As taught in MIT 18.01SC Single Variable Calculus, calculus rests on limits to define differentiation (slopes of tangent lines, velocities, sensitivities) and integration (areas under curves, accumulated quantities, infinite series). The Fundamental Theorem of Calculus links the two as inverse operations. It underpins physics, engineering, marginal analysis in economics, and gradient-based optimization in modern machine learning.",
+    "howItWorks": "A derivative takes the limit of the average change Δy/Δx as the interval Δx shrinks toward zero. An integral partitions an interval into infinitesimally thin rectangles, sums their areas, and takes the limit as rectangle widths approach zero.",
+    "examples": [
+      "Finding the steepest downhill direction on a loss surface using partial derivatives.",
+      "Computing total distance traveled by integrating a vehicle speed curve over time."
+    ],
+    "applications": [
+      "Gradient descent and backpropagation in neural networks",
+      "Orbital mechanics, fluid dynamics, and structural engineering",
+      "Marginal cost and elasticity analysis in economics"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "calculus",
+      "derivatives",
+      "integrals",
+      "rates of change",
+      "optimization"
+    ],
+    "relationshipIds": [
+      "rel-backprop-depends-on-calculus",
+      "rel-calculus-applied-in-economics"
+    ],
+    "relatedPeople": [
+      "Isaac Newton",
+      "Gottfried Wilhelm Leibniz"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-mit-1801",
+        "title": "MIT 18.01SC: Single Variable Calculus",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+        "publisher": "MIT OpenCourseWare",
+        "sourceType": "University courseware",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "quantum-wave-particle-duality",
+    "slug": "quantum-wave-particle-duality",
+    "title": "Wave–Particle Duality",
+    "domainId": "science",
+    "subdomainId": "physics",
+    "summary": "The quantum behavior whereby light and matter exhibit both discrete particle impacts and wave-like interference patterns.",
+    "beginnerExplanation": "In everyday life, ripples on a pond spread out like waves while marbles hit a wall one dot at a time. In the quantum world, a single photon or electron arrives like a dot—yet when you send many of them one by one through two narrow slits, the dots gradually draw the bright-and-dark stripes of interfering waves.",
+    "detailedExplanation": "As summarized in NIST experimental work on time-resolved double-slit interference, single quantum objects fired sequentially through two slits accumulate into a wave interference pattern on a detector screen, demonstrating properties that cannot be reproduced by purely classical corpuscular models. Quantum mechanics describes the system with a complex probability amplitude whose interference shapes where discrete detection events occur.",
+    "howItWorks": "A coherent quantum source sends single photons toward a double slit. Each individual photon triggers a single localized detector click, while the statistical distribution across many trials displays constructive and destructive interference fringes.",
+    "examples": [
+      "Single-photon double-slit experiments demonstrating buildup of interference stripes dot by dot.",
+      "Electron microscopes exploiting the short de Broglie wavelength of electrons to resolve tiny structures."
+    ],
+    "applications": [
+      "Semiconductor engineering and lasers",
+      "Quantum sensing, metrology, and quantum information science",
+      "Electron microscopy and medical imaging"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "quantum",
+      "double slit",
+      "wave-particle",
+      "photons",
+      "physics"
+    ],
+    "relationshipIds": [
+      "rel-quantum-shares-harmonic-waves",
+      "rel-quantum-relates-relativity"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-nist-double-slit",
+        "title": "Time-resolved double-slit interference pattern measurement of entangled photons",
+        "url": "https://www.nist.gov/publications/time-resolved-double-slit-interference-pattern-measurement-entangled-photons",
+        "publisher": "NIST",
+        "sourceType": "Peer-reviewed publication",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "dna-double-helix",
+    "slug": "dna-double-helix",
+    "title": "DNA Double Helix",
+    "domainId": "nature",
+    "subdomainId": "ecosystems-evolution",
+    "summary": "The two-stranded helical molecule storing biological hereditary information using four complementary chemical bases.",
+    "beginnerExplanation": "Every living organism carries instructions for building and maintaining itself inside a microscopic twisted ladder called DNA. The rungs are made from just four chemical letters—A paired with T, and C paired with G—so splitting the ladder down the middle lets a cell copy the code faithfully.",
+    "detailedExplanation": "As documented by the National Human Genome Research Institute (NIH), DNA consists of alternating sugar-phosphate backbones linked to four nitrogenous bases: adenine (A), thymine (T), cytosine (C), and guanine (G). Building on Erwin Chargaff's base-pairing ratios and X-ray diffraction evidence produced by Rosalind Franklin and Maurice Wilkins, James Watson and Francis Crick published the double-helix structural model in Nature in April 1953.",
+    "howItWorks": "Hydrogen bonds pair A specifically with T and C with G across antiparallel strands. During replication, enzymes unzip the strands and synthesize complementary partners using each original strand as a template.",
+    "examples": [
+      "A sequence ATCG on one strand always pairs with TAGC on its complementary strand.",
+      "Genetic mutation arises when copying errors or damage alter base sequences."
+    ],
+    "applications": [
+      "Modern genomics, forensics, and evolutionary phylogenetics",
+      "Targeted diagnostics and biotechnology",
+      "Molecular medicine and vaccine development"
+    ],
+    "historicalContext": "Published in Nature on 25 April 1953, integrating Chargaff's 1949 chemical ratios with X-ray crystallography conducted by Rosalind Franklin and Maurice Wilkins.",
+    "difficulty": "beginner",
+    "tags": [
+      "dna",
+      "genetics",
+      "biology",
+      "double helix",
+      "heredity"
+    ],
+    "relationshipIds": [
+      "rel-dna-relates-info-theory",
+      "rel-evolution-depends-on-dna"
+    ],
+    "relatedPeople": [
+      "Rosalind Franklin",
+      "Maurice Wilkins",
+      "Francis Crick",
+      "James Watson"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-nhgri-dna-1953",
+        "title": "1953: DNA Double Helix",
+        "url": "https://www.genome.gov/25520255/online-education-kit-1953-dna-double-helix",
+        "publisher": "National Human Genome Research Institute (NIH)",
+        "sourceType": "Institutional reference",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "evolution-by-natural-selection",
+    "slug": "evolution-by-natural-selection",
+    "title": "Evolution by Natural Selection",
+    "domainId": "nature",
+    "subdomainId": "ecosystems-evolution",
+    "summary": "The mechanism by which heritable variations affecting survival and reproduction become more or less common across generations.",
+    "beginnerExplanation": "When living things reproduce, offspring aren't exact photocopies—small differences appear. In any environment, individuals whose traits help them survive and leave more offspring pass those traits on more often. Over many generations, populations gradually adapt.",
+    "detailedExplanation": "Charles Darwin introduced evolution by natural selection in On the Origin of Species (1859). Modern evolutionary synthesis unites Darwinian selection with genetics: mutations and recombination create heritable variation in DNA, while natural selection acts non-randomly on differential survival and reproductive success alongside genetic drift and gene flow.",
+    "howItWorks": "Three ingredients drive natural selection: heritable variation within a population, competition or environmental pressures creating differences in reproductive output, and inheritance carrying advantageous alleles forward.",
+    "examples": [
+      "Antibiotic resistance emerging rapidly in bacteria when resistant mutants survive drug exposure.",
+      "Diverse beak shapes evolving among isolated bird populations adapted to different food sources."
+    ],
+    "applications": [
+      "Tracking viral and antimicrobial resistance in public health",
+      "Conservation biology and agricultural breeding",
+      "Inspiration (by analogy, not equivalence) for evolutionary optimization algorithms"
+    ],
+    "historicalContext": "Charles Darwin published On the Origin of Species in 1859, establishing the foundational organizing theory of modern biology.",
+    "difficulty": "beginner",
+    "tags": [
+      "evolution",
+      "natural selection",
+      "biology",
+      "darwin",
+      "adaptation"
+    ],
+    "relationshipIds": [
+      "rel-evolution-depends-on-dna",
+      "rel-evolution-shares-game-theory",
+      "rel-evolution-influences-ml",
+      "rel-plate-tectonics-influences-evolution"
+    ],
+    "relatedPeople": [
+      "Charles Darwin",
+      "Alfred Russel Wallace"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-britannica-origin-1859",
+        "title": "On the Origin of Species",
+        "url": "https://www.britannica.com/topic/Origin-of-Species",
+        "publisher": "Encyclopaedia Britannica",
+        "sourceType": "Reference encyclopedia",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "greenhouse-effect",
+    "slug": "greenhouse-effect",
+    "title": "The Greenhouse Effect",
+    "domainId": "geography",
+    "subdomainId": "earth-systems",
+    "summary": "The atmospheric process in which gases like CO2, methane, and water vapor absorb and re-emit infrared radiation, warming Earth's surface.",
+    "beginnerExplanation": "Sunlight warms the ground, and the warm ground glows back invisible heat (infrared radiation). Certain gases in the air act like a light blanket—catching some of that outgoing heat and radiating part of it back down—keeping Earth habitable, though thickening the blanket drives global warming.",
+    "detailedExplanation": "As explained by NASA Science, greenhouse gases including carbon dioxide, methane, nitrous oxide, and water vapor allow incoming visible solar radiation to pass through to Earth's surface while absorbing outgoing thermal infrared radiation. Re-emission of that energy in all directions reduces the rate at which heat escapes to space, raising the equilibrium surface temperature. Human-driven increases in atmospheric greenhouse gas concentrations amplify this radiative forcing.",
+    "howItWorks": "Solar shortwave light heats land and oceans. Earth emits longwave infrared energy upward; greenhouse gas molecules absorb specific infrared wavelengths and re-emit photons in random directions, including back toward the surface.",
+    "examples": [
+      "Without any natural greenhouse effect, Earth's average surface temperature would be far below freezing.",
+      "Satellite radiometers measure outgoing infrared spectra, showing reduced escape at CO2 absorption bands."
+    ],
+    "applications": [
+      "Climate modeling and Earth observation satellites",
+      "Atmospheric science and energy policy analysis",
+      "Planetary habitability comparisons (e.g., Venus vs. Mars vs. Earth)"
+    ],
+    "difficulty": "beginner",
+    "tags": [
+      "climate",
+      "greenhouse effect",
+      "atmosphere",
+      "earth science",
+      "nasa"
+    ],
+    "relationshipIds": [
+      "rel-plate-tectonics-relates-greenhouse"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-nasa-greenhouse",
+        "title": "What Is the Greenhouse Effect?",
+        "url": "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/",
+        "publisher": "NASA Science",
+        "sourceType": "Institutional science guide",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "plate-tectonics",
+    "slug": "plate-tectonics",
+    "title": "Plate Tectonics",
+    "domainId": "geography",
+    "subdomainId": "earth-systems",
+    "summary": "The geological theory explaining how Earth's rigid outer shell is divided into shifting plates that drive earthquakes, volcanoes, and mountain building.",
+    "beginnerExplanation": "Earth's rocky crust isn't one unbroken eggshell—it's cracked into giant puzzle pieces floating over slow-moving rock beneath. Where those pieces pull apart, grind past, or crash into each other, volcanoes erupt, earthquakes rumble, and mountain ranges slowly rise.",
+    "detailedExplanation": "As documented by the U.S. Geological Survey (USGS) in This Dynamic Earth, plate tectonics models Earth's lithosphere as rigid tectonic plates moving slowly over the ductile asthenosphere. Three primary boundary types—divergent (spreading ridges creating new oceanic crust), convergent (subduction or continental collision building ranges like the Himalayas), and transform (lateral slip faults)—account for the global distribution of earthquakes, volcanism, and continental drift over geologic time.",
+    "howItWorks": "Internal heat and gravity drive mantle convection and slab-pull forces. Plates typically move a few centimeters per year—comparable to fingernail growth—accumulating elastic strain along locked faults until released as earthquakes.",
+    "examples": [
+      "The Mid-Atlantic Ridge continuously creates new oceanic crust as the North American and Eurasian plates separate.",
+      "Collision between the Indian and Eurasian plates continues to uplift the Himalayas."
+    ],
+    "applications": [
+      "Seismic hazard mapping and early-warning engineering",
+      "Locating geothermal energy and mineral resources",
+      "Reconstructing ancient supercontinents and fossil biogeography"
+    ],
+    "difficulty": "beginner",
+    "tags": [
+      "geology",
+      "plate tectonics",
+      "earthquakes",
+      "volcanoes",
+      "geography",
+      "usgs"
+    ],
+    "relationshipIds": [
+      "rel-plate-tectonics-relates-greenhouse",
+      "rel-plate-tectonics-influences-evolution"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-usgs-plate-tectonics",
+        "title": "This Dynamic Earth: The Story of Plate Tectonics",
+        "url": "https://pubs.usgs.gov/gip/dynamic/dynamic.html",
+        "publisher": "U.S. Geological Survey (USGS)",
+        "sourceType": "Institutional geology reference",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "supply-and-demand",
+    "slug": "supply-and-demand",
+    "title": "Supply & Demand",
+    "domainId": "economics",
+    "subdomainId": "markets-trade",
+    "summary": "The core market framework describing how buyer willingness and seller availability interact to determine equilibrium prices and quantities.",
+    "beginnerExplanation": "When lots of people want an item that is scarce, sellers can charge more; when stores have plenty left over and buyers are hesitant, prices drop to clear the shelves. Supply and demand describe how those two tug-of-war forces settle around a market price.",
+    "detailedExplanation": "As covered by the International Monetary Fund and the Federal Reserve Bank of St. Louis, demand reflects the quantity buyers are willing and able to purchase at each price (generally sloping downward), while supply reflects the quantity producers offer (generally sloping upward). In competitive markets, equilibrium occurs where quantity demanded equals quantity supplied. Price elasticity measures how sharply quantity responds to price changes, though real-world markets frequently face frictions, information gaps, externalities, and monopoly power.",
+    "howItWorks": "If price sits above equilibrium, surplus supply pushes sellers to lower prices. If price sits below equilibrium, shortages prompt buyers to bid prices upward until quantity supplied meets quantity demanded.",
+    "examples": [
+      "Short-term energy demand is relatively inelastic because households cannot instantly swap heating or commuting systems.",
+      "A sudden harvest failure shifts supply left, raising equilibrium price and lowering traded quantity."
+    ],
+    "applications": [
+      "Pricing strategy, market analysis, and inventory forecasting",
+      "Evaluating taxes, subsidies, and price controls",
+      "Understanding labor and commodity markets"
+    ],
+    "difficulty": "beginner",
+    "tags": [
+      "economics",
+      "markets",
+      "supply",
+      "demand",
+      "prices",
+      "elasticity"
+    ],
+    "relationshipIds": [
+      "rel-calculus-applied-in-economics",
+      "rel-supply-demand-relates-game-theory",
+      "rel-biases-influence-markets"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-imf-supply-demand",
+        "title": "Supply and Demand: Why Markets Tick",
+        "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/supply-and-demand",
+        "publisher": "International Monetary Fund (IMF)",
+        "sourceType": "Institutional economics primer",
+        "accessedAt": "2026-12-29"
+      },
+      {
+        "sourceId": "src-stlouisfed-sd",
+        "title": "The Science of Supply and Demand",
+        "url": "https://www.stlouisfed.org/publications/page-one-economics/2021/03/01/the-science-of-supply-and-demand",
+        "publisher": "Federal Reserve Bank of St. Louis",
+        "sourceType": "Institutional publication",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "game-theory",
+    "slug": "game-theory",
+    "title": "Game Theory",
+    "domainId": "economics",
+    "subdomainId": "markets-trade",
+    "summary": "The mathematical analysis of strategic decision-making when each participant's best outcome depends on what others choose.",
+    "beginnerExplanation": "Choosing the fastest road alone is easy—until every other driver makes the exact same choice and creates a traffic jam. Game theory studies situations where the best move depends on what other people (or systems) are likely to do in response.",
+    "detailedExplanation": "As surveyed in the Stanford Encyclopedia of Philosophy, game theory formalizes strategic interaction among players with defined actions, preferences, and information structures (perfect vs. imperfect information). Key solution concepts such as Nash equilibrium describe strategy profiles where no player gains by unilaterally changing their choice. Game theory informs economics, mechanism design, political science, evolutionary biology, and multi-agent AI.",
+    "howItWorks": "Modelers specify players, available strategies, payoffs for each outcome combination, and what information each player knows when moving, then analyze stable equilibria or optimal mixed strategies.",
+    "examples": [
+      "In the Prisoner's Dilemma, two individuals acting strictly in self-interest can arrive at a worse joint outcome than mutual cooperation.",
+      "Auctions use game-theoretic rules to encourage bidders to reveal true valuations."
+    ],
+    "applications": [
+      "Spectrum auctions, marketplace design, and contract theory",
+      "Network routing, security protocols, and multi-agent AI",
+      "Modeling animal cooperation and competition in evolutionary biology"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "game theory",
+      "economics",
+      "strategy",
+      "nash equilibrium",
+      "decisions"
+    ],
+    "relationshipIds": [
+      "rel-supply-demand-relates-game-theory",
+      "rel-evolution-shares-game-theory",
+      "rel-game-theory-applied-in-ai"
+    ],
+    "relatedPeople": [
+      "John von Neumann",
+      "Oskar Morgenstern",
+      "John Nash"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-sep-game-theory",
+        "title": "Game Theory",
+        "url": "https://plato.stanford.edu/entries/game-theory/",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "sourceType": "Peer-reviewed encyclopedia",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "harmonic-series-music",
+    "slug": "harmonic-series-music",
+    "title": "Harmonic Series & Musical Tuning",
+    "domainId": "art-culture",
+    "subdomainId": "music-architecture",
+    "summary": "The integer-multiple overtone frequencies produced by vibrating strings and air columns that shape musical timbre and consonance.",
+    "beginnerExplanation": "When you pluck a guitar string, it doesn't vibrate at just one pitch—it shimmers at the main pitch plus quieter higher pitches spaced in simple whole-number ratios (2×, 3×, 4×). Those hidden overtones explain why a flute sounds different from a violin and why octaves and fifths feel naturally harmonious.",
+    "detailedExplanation": "As described in Encyclopaedia Britannica, the harmonic (overtone) series consists of frequencies that are integer multiples (f, 2f, 3f, 4f, …) of a fundamental pitch. The ratio 2:1 defines an octave and 3:2 defines a pure fifth. Historical tuning systems—including Pythagorean tuning built by stacking natural fifths—explore the subtle mathematical trade-off between pure integer ratios and being able to play seamlessly in every musical key.",
+    "howItWorks": "Standing waves fixed at both ends of a string oscillate in whole-number segments (1, 2, 3, 4 loops). Their combined amplitudes shape the sound's waveform and perceived timbre.",
+    "examples": [
+      "Middle A at 440 Hz has harmonics at 880 Hz (octave), 1320 Hz (octave + fifth), and 1760 Hz (two octaves).",
+      "Brass instruments produce different notes from the same tube length by exciting distinct harmonics."
+    ],
+    "applications": [
+      "Acoustic instrument design and concert hall architecture",
+      "Audio synthesis, compression, and Fourier analysis",
+      "Music theory, temperament, and digital signal processing"
+    ],
+    "difficulty": "beginner",
+    "tags": [
+      "music",
+      "harmonics",
+      "acoustics",
+      "art",
+      "ratios",
+      "sound"
+    ],
+    "relationshipIds": [
+      "rel-quantum-shares-harmonic-waves"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-britannica-harmonic",
+        "title": "Harmonic Series (Music)",
+        "url": "https://www.britannica.com/art/harmonic-series-music",
+        "publisher": "Encyclopaedia Britannica",
+        "sourceType": "Reference encyclopedia",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "cognitive-biases",
+    "slug": "cognitive-biases",
+    "title": "Heuristics & Cognitive Biases",
+    "domainId": "psychology",
+    "subdomainId": "cognition-memory",
+    "summary": "Predictable mental shortcuts that help people judge uncertainty rapidly—and systematically skew estimates when assumptions fail.",
+    "beginnerExplanation": "When we lack time or complete statistics, our brains lean on quick rules of thumb: guessing how common something is by how easily we remember an example, or leaning on the first number we hear. Those shortcuts work often, yet they can predictably steer us away from true probabilities.",
+    "detailedExplanation": "In their landmark 1974 Science paper Judgment under Uncertainty: Heuristics and Biases, Amos Tversky and Daniel Kahneman showed that people rely on heuristics such as representativeness, availability, and anchoring when judging uncertain quantities. Systematic departures from normative probability rules—like neglecting base rates or letting irrelevant anchor numbers sway estimates—explain recurring errors in everyday judgment, medicine, finance, and policy.",
+    "howItWorks": "Mental shortcuts substitute an easier question (e.g., how vivid is an example in memory?) for a harder probabilistic question (what is the true underlying frequency?), creating fast answers that diverge from Bayes' theorem when vividness and reality mismatch.",
+    "examples": [
+      "Availability bias: dramatic news events feel more frequent than quieter statistical risks.",
+      "Anchoring: an arbitrary starting number biases subsequent numerical estimates even when participants know it was random."
+    ],
+    "applications": [
+      "Debiasing checklists in medicine, aviation, and engineering reviews",
+      "Behavioral economics and consumer decision research",
+      "Designing clearer data visualizations and AI uncertainty cues"
+    ],
+    "difficulty": "beginner",
+    "tags": [
+      "psychology",
+      "cognitive biases",
+      "heuristics",
+      "kahneman",
+      "tversky",
+      "judgment"
+    ],
+    "relationshipIds": [
+      "rel-biases-contrast-bayes",
+      "rel-biases-influence-markets",
+      "rel-biases-relates-working-memory"
+    ],
+    "relatedPeople": [
+      "Daniel Kahneman",
+      "Amos Tversky"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-tversky-kahneman-1974",
+        "title": "Judgment under Uncertainty: Heuristics and Biases (1974)",
+        "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Tversky_Kahneman_Heuristics_and_Biases.pdf",
+        "publisher": "Science (archived at MIT)",
+        "sourceType": "Peer-reviewed paper",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  },
+  {
+    "id": "printing-press",
+    "slug": "printing-press",
+    "title": "Movable-Type Printing Press",
+    "domainId": "history",
+    "subdomainId": "history-of-inventions",
+    "summary": "Johannes Gutenberg's 15th-century European mechanization of book production that slashed copying costs and transformed knowledge sharing.",
+    "beginnerExplanation": "Before the printing press, copying a single book in Europe meant writing every word by hand for months. Mechanizing movable metal type let printers produce hundreds of nearly identical copies rapidly—spreading science, literature, maps, and debate across continents.",
+    "detailedExplanation": "As documented by the Library of Congress, Johannes Gutenberg's mid-15th-century mechanical press in Mainz combined reusable movable metal type, oil-based ink, and a screw press to make accumulated knowledge broadly reproducible. (Earlier woodblock and movable-type printing traditions also developed centuries earlier in East Asia.) Gutenberg's press catalyzed rising literacy, standardized texts, and faster scientific collaboration—an early information revolution directly analogous in societal reach to the birth of the Web.",
+    "howItWorks": "Individual metal characters are composed into lines inside a locked frame (forme), coated with oil-based ink, aligned with paper, and pressed evenly beneath a mechanical platen to produce repeatable pages.",
+    "examples": [
+      "The Gutenberg Bible demonstrated high-volume, crisp printed typography in the 1450s.",
+      "Printed errata sheets allowed later editions of scientific books to correct shared errors reliably."
+    ],
+    "applications": [
+      "Historical precedent for open knowledge platforms and digital publishing",
+      "Standardization of scientific journals, dictionaries, and reference works",
+      "Understanding how lower distribution costs reshape public discourse"
+    ],
+    "historicalContext": "Developed in Mainz around the mid-1400s; the Gutenberg Bible was printed in the 1450s.",
+    "difficulty": "beginner",
+    "tags": [
+      "history",
+      "printing press",
+      "gutenberg",
+      "information revolution",
+      "books"
+    ],
+    "relationshipIds": [
+      "rel-web-shares-principle-press"
+    ],
+    "relatedPeople": [
+      "Johannes Gutenberg"
+    ],
+    "sources": [
+      {
+        "sourceId": "src-loc-gutenberg",
+        "title": "The Gutenberg Bible",
+        "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+        "publisher": "Library of Congress",
+        "sourceType": "Institutional archive",
+        "accessedAt": "2026-12-29"
+      }
+    ],
+    "status": "published",
+    "lastReviewed": "2026-12-29"
+  }
+]
