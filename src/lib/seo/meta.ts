@@ -8,7 +8,18 @@ export interface SeoMetaConfig {
   jsonLd?: Record<string, unknown>;
 }
 
+export interface HeadRenderOptions {
+  origin?: string;
+  basePath?: string;
+}
+
 const DEFAULT_ORIGIN = 'https://knowverse.app';
+
+export function normalizeBasePath(basePath = '/'): string {
+  if (!basePath || basePath === '/') return '';
+  const withLeading = basePath.startsWith('/') ? basePath : `/${basePath}`;
+  return withLeading.replace(/\/+$/, '');
+}
 
 export function buildFullTitle(title: string): string {
   return title.includes('Knowverse') ? title : `${title} | Knowverse`;
@@ -19,14 +30,18 @@ export function getCanonicalHref(canonicalPath: string): string {
     typeof window !== 'undefined' && window.location?.origin
       ? window.location.origin
       : DEFAULT_ORIGIN;
+  const basePrefix = normalizeBasePath(import.meta.env?.BASE_URL ?? '/');
   const clean = canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`;
-  return `${origin}${clean}`;
+  return `${origin}${basePrefix}${clean}`;
 }
 
-export function renderHeadTagsHtml(meta: SeoMetaConfig): string {
+export function renderHeadTagsHtml(meta: SeoMetaConfig, options?: HeadRenderOptions): string {
+  const origin = (options?.origin ?? DEFAULT_ORIGIN).replace(/\/+$/, '');
+  const basePrefix = normalizeBasePath(options?.basePath ?? '/');
   const fullTitle = escapeHtml(buildFullTitle(meta.title));
   const desc = escapeHtml(meta.description);
-  const canonical = escapeHtml(`${DEFAULT_ORIGIN}${meta.canonicalPath.startsWith('/') ? meta.canonicalPath : `/${meta.canonicalPath}`}`);
+  const cleanPath = meta.canonicalPath.startsWith('/') ? meta.canonicalPath : `/${meta.canonicalPath}`;
+  const canonical = escapeHtml(`${origin}${basePrefix}${cleanPath}`);
   const robots = meta.noindex ? 'noindex,nofollow' : 'index,follow';
   const ogType = meta.type ?? 'website';
 
@@ -40,7 +55,8 @@ export function renderHeadTagsHtml(meta: SeoMetaConfig): string {
   ];
 
   if (meta.ogImage) {
-    parts.push(`<meta property="og:image" content="${escapeHtml(`${DEFAULT_ORIGIN}${meta.ogImage}`)}" />`);
+    const cleanOg = meta.ogImage.startsWith('/') ? meta.ogImage : `/${meta.ogImage}`;
+    parts.push(`<meta property="og:image" content="${escapeHtml(`${origin}${basePrefix}${cleanOg}`)}" />`);
   }
 
   if (meta.jsonLd) {

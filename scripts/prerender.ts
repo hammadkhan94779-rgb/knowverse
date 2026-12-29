@@ -10,7 +10,13 @@ import {
 } from '../src/lib/content/repository.ts';
 import { buildFullTitle, renderHeadTagsHtml, type SeoMetaConfig } from '../src/lib/seo/meta.ts';
 
-const SITE_ORIGIN = 'https://knowverse.app';
+const SITE_ORIGIN = (process.env.SITE_ORIGIN || 'https://knowverse.app').replace(/\/+$/, '');
+const RAW_BASE = process.env.VITE_BASE_PATH || '/';
+const BASE_PATH =
+  RAW_BASE === '/'
+    ? '/'
+    : `${RAW_BASE.startsWith('/') ? RAW_BASE : `/${RAW_BASE}`}`.replace(/\/+$/, '') + '/';
+const BASE_PREFIX = BASE_PATH === '/' ? '' : BASE_PATH.replace(/\/+$/, '');
 const distDir = path.resolve(process.cwd(), 'dist');
 const serverEntryPath = path.resolve(process.cwd(), 'dist-server/entry-server.js');
 
@@ -250,7 +256,7 @@ async function run() {
   const templatePath = path.join(distDir, 'index.html');
   const template = fs.readFileSync(templatePath, 'utf8');
   const ssrModule = (await import(pathToFileURL(serverEntryPath).href)) as {
-    render: (url: string) => string;
+    render: (url: string, basename?: string) => string;
   };
 
   const ogDir = path.join(distDir, 'og');
@@ -277,8 +283,11 @@ async function run() {
     const ogImage = item.route.startsWith('/concepts/')
       ? `/og/${item.route.replace('/concepts/', '')}.svg`
       : '/og/default.svg';
-    const appHtml = ssrModule.render(item.route);
-    const headTags = renderHeadTagsHtml({ ...item.meta, ogImage });
+    const appHtml = ssrModule.render(item.route, BASE_PREFIX || undefined);
+    const headTags = renderHeadTagsHtml(
+      { ...item.meta, ogImage },
+      { origin: SITE_ORIGIN, basePath: BASE_PATH },
+    );
     const fullTitle = buildFullTitle(item.meta.title);
 
     let html = template
@@ -295,7 +304,7 @@ async function run() {
     fs.writeFileSync(outPath, html, 'utf8');
 
     if (item.includeInSitemap) {
-      sitemapUrls.push(`${SITE_ORIGIN}${item.route}`);
+      sitemapUrls.push(`${SITE_ORIGIN}${BASE_PREFIX}${item.route}`);
     }
   }
 
@@ -315,11 +324,11 @@ ${sitemapUrls
   fs.writeFileSync(path.join(distDir, 'sitemap.xml'), sitemapXml, 'utf8');
 
   const robotsTxt = `User-agent: *
-Allow: /
-Disallow: /search
-Disallow: /collections
+Allow: ${BASE_PATH}
+Disallow: ${BASE_PREFIX}/search
+Disallow: ${BASE_PREFIX}/collections
 
-Sitemap: ${SITE_ORIGIN}/sitemap.xml
+Sitemap: ${SITE_ORIGIN}${BASE_PREFIX}/sitemap.xml
 `;
   fs.writeFileSync(path.join(distDir, 'robots.txt'), robotsTxt, 'utf8');
 

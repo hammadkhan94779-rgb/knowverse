@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 import { getConceptById, getConceptBySlug, getDomainById } from '../lib/content/repository';
 import { localOnlySyncAdapter } from '../lib/storage/syncAdapter';
-import { copyTextToClipboard } from '../lib/sharing/share';
+import { buildCanonicalUrl, copyTextToClipboard } from '../lib/sharing/share';
 import { useUserState } from '../app/UserStateContext';
 import { useToast } from '../components/ui/ToastProvider';
 import { SeoHead } from '../components/layout/SeoHead';
@@ -112,7 +112,7 @@ export const CollectionsPage: React.FC = () => {
       showToast('Add at least one concept before sharing', 'info');
       return;
     }
-    const url = `${window.location.origin}/collections?list=${slugs.join(',')}`;
+    const url = buildCanonicalUrl(`/collections?list=${slugs.join(',')}`);
     const ok = await copyTextToClipboard(url);
     showToast(ok ? `Shareable link copied for “${name}”` : 'Could not copy link', ok ? 'success' : 'error');
   };

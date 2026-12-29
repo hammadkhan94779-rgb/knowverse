@@ -7,11 +7,13 @@ export interface SharePayload {
 export type ShareOutcome = 'shared' | 'copied' | 'cancelled' | 'failed';
 
 export function buildCanonicalUrl(pathname: string): string {
+  const rawBase = import.meta.env?.BASE_URL ?? '/';
+  const basePrefix = rawBase === '/' ? '' : rawBase.replace(/\/+$/, '');
   const cleanPath = pathname.startsWith('/') ? pathname : `/${pathname}`;
   if (typeof window !== 'undefined' && window.location?.origin) {
-    return `${window.location.origin}${cleanPath}`;
+    return `${window.location.origin}${basePrefix}${cleanPath}`;
   }
-  return `https://knowverse.app${cleanPath}`;
+  return `https://knowverse.app${basePrefix}${cleanPath}`;
 }
 
 export async function shareContent(payload: SharePayload): Promise<ShareOutcome> {

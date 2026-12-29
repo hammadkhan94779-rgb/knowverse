@@ -1,9 +1,22 @@
-const CACHE_NAME = 'knowverse-offline-v1';
-const CORE_ASSETS = ['/', '/universe', '/domains', '/paths', '/manifest.webmanifest'];
+const CACHE_NAME = 'knowverse-offline-v2';
+
+function getScopeUrl() {
+  return new URL(self.registration.scope);
+}
+
+function getCoreAssets() {
+  const scope = getScopeUrl();
+  return ['./', './universe/', './domains/', './paths/', './manifest.webmanifest'].map((p) =>
+    new URL(p, scope).toString(),
+  );
+}
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS)).then(() => self.skipWaiting()),
+    caches
+      .open(CACHE_NAME)
+      .then((cache) => Promise.allSettled(getCoreAssets().map((asset) => cache.add(asset))))
+      .then(() => self.skipWaiting()),
   );
 });
 
@@ -24,14 +37,17 @@ self.addEventListener('fetch', (event) => {
 
   // Network-first for HTML pages, cache-first for static assets
   if (request.mode === 'navigate') {
+    const fallbackUrl = new URL('./', getScopeUrl()).toString();
     event.respondWith(
       fetch(request)
         .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          }
           return res;
         })
-        .catch(() => caches.match(request).then((hit) => hit || caches.match('/'))),
+        .catch(() => caches.match(request).then((hit) => hit || caches.match(fallbackUrl))),
     );
     return;
   }
